@@ -8,9 +8,10 @@ function el(tag,text,parent=scene,cls=''){
   const node=document.createElement(tag); node.textContent=text; node.className=cls; parent.append(node); return node;
 }
 function button(label,fn,parent=scene){const b=el('button',label,parent); b.onclick=()=>{fn(); update();}; return b;}
+let playing=false;
 function update(){
   if(storageOK) try{writeSave(state);}catch{storageOK=false;}
-  render();
+  if(!playing) render();
 }
 function objective(){
   if(state.finished) return 'Abgeschlossen · Ein Körper mit Vergangenheit';
@@ -41,7 +42,7 @@ function showParty() {
   }
 }
 function explore(){
-  el('h2','Am Friedhofstor'); el('p','Wähle ein Feld zum Gehen. Orte lassen sich vor Ort untersuchen.',scene,'hint');
+  el('h2','Am Friedhofstor'); el('p','W A S D zum Gehen · E zum Ansprechen oder Öffnen.',scene,'hint');
   const grid=el('div','',scene,'map');
   [...map.tiles].forEach((tile,i)=>{
     const place=map.places[i]?.[0] || 'Weg';
@@ -81,6 +82,61 @@ function talk(){
     if(!state.node)state.note=state.flags[stolen]?'Marta hängt einen Steckbrief ans Tor. Am gestohlenen Gürtel klimpert der Schlüssel zum Beinhaus. Drinnen ruft Emil um Hilfe.':state.flags[promised]?'Marta schließt das Beinhaus auf. „Bring Emil heil zurück.“':'Marta bleibt bei ihrem Schubkarren.';
   },group);
 }
+function drawLane(team,u,fallen=null,lane=el('div','',scene,'lane')){
+  lane.replaceChildren();
+  for(let i=0;i<7;i++){
+    const a=team.find(unit=>unit.x===i && (unit.hp>0 || unit===fallen));
+    const cell=el('span','',lane,a===u?'active':a?.side || '');
+    if(a){
+      const look={'Nekromant':'necromancer','Knochen-Klaus':'klaus','Kalkbeißer':'beisser','Kluftassel':'assel'};
+      sprite(cell,look[a.name]);
+      el('small',a.name+' · '+a.hp+' LP',cell);
+    }
+
+  }
+  return lane;
+}
+async function replay(frames){
+  const lane=scene.querySelector('.lane');
+  const log=scene.querySelector('.story');
+  scene.inert=true;
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  try {
+    for(const frame of frames){
+      const actor=frame.team[frame.actor],victim=frame.action==='hit'?frame.team[frame.target]:null;
+      drawLane(frame.team,actor,victim?.hp===0?victim:null,lane);
+      log.textContent=frame.log;
+      if(reduced)continue;
+      const source=lane.children[actor.x].querySelector('.sprite');
+      if(!victim){
+        await source.animate([{opacity:.55},{opacity:1}],{duration:75}).finished;
+        continue;
+      }
+      const target=lane.children[victim.x].querySelector('.sprite');
+      const dx=target.getBoundingClientRect().x-source.getBoundingClientRect().x;
+      if(actor.name==='Nekromant'){
+        const spark=el('i','',lane.children[actor.x],'grave-spark');
+        await spark.animate([{transform:'translateX(0)'},{transform:'translateX('+dx+'px)'}],{duration:230}).finished;
+        spark.remove();
+      }else{
+        const reach=Math.sign(dx)*Math.min(34,Math.abs(dx)*.45);
+        await source.animate([{transform:'none'},{transform:'translateX('+reach+'px) rotate('+Math.sign(dx)*14+'deg)'},{transform:'none'}],{duration:230}).finished;
+      }
+      await target.animate([{filter:'brightness(2)'},{transform:'translateX('+Math.sign(dx)*5+'px)'},{transform:'none'}],{duration:140}).finished;
+      if(victim.hp===0){
+        await target.animate([{opacity:1},{transform:'translateY(6px) rotate(65deg)',opacity:.75},{transform:'translateY(12px) rotate(84deg)',opacity:0}],{duration:420,fill:'forwards'}).finished;
+      }
+    }
+  }finally{scene.inert=false;playing=false;render();}
+}
+function takeTurn(kind,target){
+  if(playing)return;
+  const f=state.fight,frames=[],record=frame=>frames.push(frame);
+  if(!Rules.act(f,kind,target,record))return;
+  const log=Rules.enemies(f,record);
+  if(log.length)f.log=log.join(' ');
+  if(frames.length){playing=true;void replay(frames);}
+}
 function combat(){
   const f=state.fight;
   if(f.result){
@@ -93,21 +149,11 @@ function combat(){
   }
   const u=f.team[f.turn];
   el('h2','Im Beinhaus');el('p','Runde '+f.round+' · '+u.name+' am Zug · '+u.ap+' AP');
-  const lane=el('div','',scene,'lane');
-  for(let i=0;i<7;i++){
-    const a=f.team.find(unit=>unit.x===i && unit.hp>0);
-    const cell=el('span','',lane,a===u?'active':a?.side || '');
-    if(a){
-      const look={'Nekromant':'necromancer','Knochen-Klaus':'klaus','Kalkbeißer':'beisser','Kluftassel':'assel'};
-      sprite(cell,look[a.name]);
-      el('small',a.name+' · '+a.hp+' LP',cell);
-    }
-
-  }
-  el('p',f.log,scene,'story');el('p','Schritt 1 AP · Angriff 2 AP · Reichweite '+u.range+' Felder · Schaden '+u.damage+' LP',scene,'hint');
+  drawLane(f.team,u);
+  el('p',f.log,scene,'story');el('p','A/D: Schritt für 1 AP · Angriff 2 AP · Reichweite '+u.range+' Felder · Schaden '+u.damage+' LP',scene,'hint');
   function action(label,kind,target){
     const possible=Rules.act(structuredClone(f),kind,target);
-    const b=button(label,()=>{if(Rules.act(f,kind,target)){const log=Rules.enemies(f);if(log.length)f.log=log.join(' ');}});b.disabled=!possible; if(!possible)b.title='Prüfe Reichweite, freie Felder und verbleibende AP.';
+    const b=button(label,()=>takeTurn(kind,target));b.disabled=!possible; if(!possible)b.title='Prüfe Reichweite, freie Felder und verbleibende AP.';
   }
   action('← Schritt','step',u.x-1);action('Schritt →','step',u.x+1);
   f.team.forEach((a,i)=>{if(a.side==='enemy' && a.hp>0)action((u.range>1?'Grabfunke':'Spatenhieb')+' gegen '+a.name,'hit',i);});
@@ -122,5 +168,24 @@ function render(){
   document.querySelector('#ledger').textContent=state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
   document.querySelector('#save').textContent=storageOK?'Fortschritt wird in diesem Browser gespeichert.':'Browser-Speicher nicht verfügbar. Fortschritt gilt für diese Sitzung.';
 }
-document.querySelector('#restart').onclick=()=>{if(confirm('Gespeicherten Fortschritt durch eine neue Episode ersetzen?')){state=Rules.fresh(chapter);storageOK=true;update();}};
+document.addEventListener('keydown',event=>{
+  if(playing || event.ctrlKey || event.altKey || event.metaKey || event.target.closest('input,textarea,select,[contenteditable=true],details'))return;
+  const key=event.key.toLowerCase(),dirs={w:[0,-1],a:[-1,0],s:[0,1],d:[1,0]};
+  if(state.finished || state.node)return;
+  if(state.fight){
+    if(!state.fight.result && (key==='a'||key==='d') && !event.repeat){
+      event.preventDefault();
+      takeTurn('step',state.fight.team[state.fight.turn].x+(key==='a'?-1:1));update();
+    }
+    return;
+  }
+  if(key==='e' && !event.repeat){scene.querySelector(':scope > button')?.click();return;}
+  if(!dirs[key])return;
+  event.preventDefault();
+  const [dx,dy]=dirs[key],col=state.pos%map.width+dx,row=Math.floor(state.pos/map.width)+dy;
+  const to=row*map.width+col;
+  if(col<0 || col>=map.width || row<0 || to>=map.tiles.length || map.tiles[to]==='#')return;
+  arrive(to);update();
+});
+document.querySelector('#restart').onclick=()=>{if(!playing && confirm('Gespeicherten Fortschritt durch eine neue Episode ersetzen?')){state=Rules.fresh(chapter);storageOK=true;update();}};
 render();

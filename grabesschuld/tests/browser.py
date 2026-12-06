@@ -9,10 +9,16 @@ from playwright.sync_api import sync_playwright, expect
 def play(page, theft):
     def click(name):
         page.get_by_role('button',name=name,exact=True).click()
+        page.wait_for_function("!document.querySelector('#scene').inert")
     def sees(text):
         expect(page.get_by_text(text,exact=False).first).to_be_visible()
-    click('Marta · Feld 5')
-    click('Mit Marta sprechen')
+    if not theft:
+        for key in ['a','w','s']: page.keyboard.press(key)
+        expect(page.locator('.here')).to_have_attribute('aria-label','Gruft · Feld 1')
+        for key in ['d','d','s','d','d','w']: page.keyboard.press(key)
+        expect(page.locator('.here')).to_have_attribute('aria-label','Marta · Feld 5')
+    else: click('Marta · Feld 5')
+    page.keyboard.press('e')
     if theft:
         click('Ich nehme einfach den Körper hinter dir.')
         click('Klaus, wir gehen.')
@@ -47,6 +53,7 @@ def play(page, theft):
             label=attacks.first.inner_text()
             used.add(label.split()[0])
             attacks.first.click()
+            page.wait_for_function("!document.querySelector('#scene').inert")
         elif page.get_by_role('button',name='Schritt →',exact=True).is_enabled(): click('Schritt →')
         else: click('Zug beenden')
     assert used=={'Grabfunke','Spatenhieb'}, used

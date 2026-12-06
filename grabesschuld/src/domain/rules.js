@@ -26,7 +26,7 @@ const Rules = (() => {
   function battle(spec) {
     return {team:spec.map(unit=>({...unit, ap:4})),turn:0,round:1,result:null,log:'Unter den Platten kratzt etwas.'};
   }
-  function act(f,action,target) {
+  function act(f,action,target,record) {
     if(f.result) return false;
     const u=f.team[f.turn], v=f.team[target], distance=v?Math.abs(u.x-v.x):0;
     if(action==='end'){
@@ -38,6 +38,7 @@ const Rules = (() => {
       if(!v || v.hp<=0 || v.side===u.side || distance>u.range || u.ap<2) return false;
       v.hp=Math.max(0,v.hp-u.damage); u.ap-=2; f.log=u.name+' trifft '+v.name+' für '+u.damage+' LP.';
     } else return false;
+    if(record && action!=='end') record({action,actor:f.turn,target,team:structuredClone(f.team),log:f.log});
     if(!f.team.some(a=>a.side!==u.side && a.hp>0)) f.result=u.side==='party'?'win':'loss';
     if(!u.ap && !f.result){
       do { f.turn=(f.turn+1)%f.team.length; if(!f.turn) f.round++; } while(f.team[f.turn].hp===0);
@@ -45,11 +46,11 @@ const Rules = (() => {
     }
     return true;
   }
-  function enemies(f){
+  function enemies(f,record){
     const lines=[];
     while(!f.result && f.team[f.turn].side==='enemy'){
       const u=f.team[f.turn], prey=f.team.filter(a=>a.side==='party' && a.hp>0).sort((a,b)=>Math.abs(a.x-u.x)-Math.abs(b.x-u.x))[0];
-      if(act(f,'hit',f.team.indexOf(prey)) || act(f,'step',u.x+Math.sign(prey.x-u.x))) lines.push(f.log);
+      if(act(f,'hit',f.team.indexOf(prey),record) || act(f,'step',u.x+Math.sign(prey.x-u.x),record)) lines.push(f.log);
       else act(f,'end');
     }
     return lines;

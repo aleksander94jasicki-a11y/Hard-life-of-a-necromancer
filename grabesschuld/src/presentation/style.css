@@ -72,3 +72,5 @@ aside{background:#c9c694;border:3px double #6d806a;box-shadow:4px 4px #101a20}
 .actor-emil{background-image:url('../../assets/pixel/emil.gif')}
 .actor-beisser{background-image:url('../../assets/pixel/beisser.gif')}
 .actor-assel{background-image:url('../../assets/pixel/assel.gif')}
+
+.lane>span{position:relative}.grave-spark{position:absolute;z-index:5;left:45%;top:40%;width:9px;height:7px;background:#ffe5ff;box-shadow:-4px 0 #af68f1,0 -3px #ab75dc,0 3px #cf91fa;pointer-events:none}

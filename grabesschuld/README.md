@@ -14,6 +14,8 @@ Am fertigen Leuchtfeuer wartet Jorin am Turmtor. Beim ausgebauten Regenbeet find
 
 Nach dem Turmhof-Ausbau kann Jorin einen Brief an Veit mitgeben. Du findest ihn am Turmtor, an der Rastbank oder am Seitendurchlass.
 
+Im fertigen Leuchtgarten lassen sich einmalig zwei Leuchtwurzeln ernten. Auf der Leuchtfeuer-Route gibt Jorin eine einzelne Wurzel mit. Am Pegelsteg an der Schleuse kann eine davon dauerhaft die Pegelkammer erhellen und zugänglich machen.
+
 ## Entwicklung
 
 Dialoge, Begegnung und Karte stehen in `content/core/chapter01.json` sowie in `content/core/werkhof.json` und `content/core/schleuse.json`. Nach Änderungen `python tools/bundle.py` ausführen und die generierte `src/content.js` mit einchecken. Danach `python tools/standalone.py` ausführen, um die eigenständige `RUN.html` im übergeordneten Ordner zu erzeugen. Die Spiellogik steht in `src/domain/rules.js`, der Szenenablauf in `src/application/game.js`, der Browserspeicher in `src/persistence/save.js`.

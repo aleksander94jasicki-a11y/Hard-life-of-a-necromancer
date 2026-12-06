@@ -109,6 +109,7 @@ const Turmhof = {
     if(home.built){
       this.discovery();
       Brief.towerActions();
+      Ernte.towerActions();
     }
     if (state.pos === 0) button('Mit der Turmwache sprechen', () => {
       if (home.route === 'tunnel') {

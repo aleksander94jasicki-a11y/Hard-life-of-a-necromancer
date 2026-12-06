@@ -33,6 +33,14 @@
         "active",
         "resolved"
       ]
+    },
+    {
+      "id": "core.quest.glow_harvest",
+      "name": "Licht unter dem Pegelsteg",
+      "states": [
+        "active",
+        "resolved"
+      ]
     }
   ],
   "dialogues": [],

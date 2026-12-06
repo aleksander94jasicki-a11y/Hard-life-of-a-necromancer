@@ -202,6 +202,10 @@ function render(){
   else if(state.node)talk();else explore();
   document.querySelector('#objective').textContent=objective();
   document.querySelector('#ledger').textContent=state.region==='turmhof'?Turmhof.ledger():state.region==='schleuse'?Schleuse.ledger():state.yard?Werkhof.ledger():state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
+  if(state.harvest){
+    document.querySelector('#ledger').textContent+=' · '+Ernte.stock();
+    if(!state.harvest.lit)document.querySelector('#objective').textContent+=' · Bring eine Wurzel zum Pegelsteg an der Schleuse.';
+  }
   document.querySelector('#save').textContent=storageOK?'Fortschritt wird in diesem Browser gespeichert.':'Browser-Speicher nicht verfügbar. Fortschritt gilt für diese Sitzung.';
 }
 document.addEventListener('keydown',event=>{

@@ -103,7 +103,11 @@ const VoxelWorld = (() => {
   }
   function scenery(r,name,x,y,time) {
     const c=(a,b,z,w,d,h,p)=>r.cube(x+a,y+b,z,w,d,h,p);
-    if(name==='Wachpfad'){
+    if(name==='Pegelsteg'||name==='Pegelkammer'){
+      c(.1,.15,0,.8,.65,.12,stone);
+      c(.2,.25,.12,.12,.12,.55,wood);
+      if(name==='Pegelkammer')c(.2,.25,.67,.12,.12,.1,['#dcffce','#9ed9a5','#659c85']);
+    }else if(name==='Wachpfad'){
       c(.12,.12,.02,.76,.76,.045,wood);
       for(const y of [.18,.36,.54,.72])c(.15,y,.066,.7,.025,.02,stone);
     }else if(name==='Rastbank'){
@@ -179,6 +183,7 @@ const VoxelWorld = (() => {
             if(['Gruft','Esse','Leuchtfeuer'].includes(name)){
               glow(r,x+.5,y+.5,.04,80*strength,'rgba(255,191,98,.28)');
             }
+            if(state.harvest?.lit && (name==='Pegelsteg'||name==='Pegelkammer'))glow(r,x+.4,y+.4,.5,60,'rgba(158,243,179,.4)');
             if(name==='Leuchtgarten')glow(r,x+.5,y+.5,.08,65,'rgba(153,237,174,.25)');
             scenery(r,name,x,y,t);
             if(name==='Gruft')glow(r,x+.47,y+.12,.36,36*strength,'rgba(255,203,112,.42)');

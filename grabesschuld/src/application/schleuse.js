@@ -17,14 +17,14 @@ const Schleuse = {
   map() {
     const map = this.content.map;
     if (state.sluice.route === 'tunnel') {
-      return Brief.map({...map, places:{...map.places, 14:['Freier Stollen','Das Gitter steht offen. Hier fließt der Bach wieder ab.']}});
+      return Ernte.map(Brief.map({...map, places:{...map.places, 14:['Freier Stollen','Das Gitter steht offen. Hier fließt der Bach wieder ab.']}}));
     }
     if (!state.sluice.repaired) return map;
-    return Brief.map({
+    return Ernte.map(Brief.map({
       ...map,
       tiles: map.tiles.slice(0,7) + '.' + map.tiles.slice(8),
       places: {...map.places, 7:['Schleusensteg','Der reparierte Steg verbindet Winde und Ufer.']}
-    });
+    }));
   },
 
   goal() {
@@ -121,6 +121,7 @@ const Schleuse = {
       state.note = 'Hinter euch hört ihr den Bach an der Dorfmauer.';
     });
     if (gate.route) {
+      Ernte.sluiceActions();
       Brief.sluiceActions();
       button('Zum Turmhof aufbrechen', () => Turmhof.enter());
       if (state.pos === 2) button('Mit Veit sprechen', () => {

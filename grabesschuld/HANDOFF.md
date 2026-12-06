@@ -79,3 +79,15 @@ Selbstbewertung. Der Auftrag nutzt bestehende Orte und beide Turmhofwege. Die Ko
 tests/letter.py prüft über HTTP alle vier Kombinationen der zwei Routen und zwei Siegelentscheidungen. Es verwendet alte Turmhofspielstände mit und ohne abgeschlossene Hofentdeckung, prüft Reload, Tastatur, Touch, die Pfadänderung sowie einmalige Rufänderung. Die Inhalts- und Regelprüfungen, tests/light.py und tests/tower.py sind bestanden.
 
 Der nächste kleine Schritt wäre eine Ernte im Leuchtgarten, die das Leuchten auch außerhalb des Hofs nutzbar macht.
+
+## Erste Leuchtwurzel-Ernte
+
+src/application/ernte.js enthält die begrenzte Ernte und den einzigen Einsatzort. Nach der Leuchtgarten-Entdeckung können auf Feld 8 zwei reife Wurzeln geerntet werden. Auf der Leuchtfeuer-Route hat Jorin eine einzelne Reisewurzel, unabhängig von seiner Briefquest und dem Stand der Rastbank. Das optionale Feld harvest speichert roots, collected und lit. Ältere Spielstände benötigen keine Migration.
+
+Der Vorrat steht im Reisebuch. Eine Wurzel kann am neuen Pegelsteg (Schleuse, Feld 12) eingesetzt werden. Sie macht die bisher blockierte Pegelkammer auf Feld 11 begehbar, dort lässt sich eine alte Pegeltafel untersuchen. Alle wiederholten Handlungen prüfen ihre einmaligen Zustände vor einer Änderung. Eine zweite Ernte ist in diesem Meilenstein noch nicht verfügbar.
+
+Selbstbewertung. Der Garten behält durch zwei statt einer Wurzel einen eigenen Vorteil. Jorins Alternative verhindert eine Sackgasse für die andere Route. Der Verbrauch ist auf genau einen Ort begrenzt und die Kartenänderung bleibt sichtbar. Die zusätzliche Wurzel aus dem Garten bleibt für einen späteren Ausbau im Vorrat.
+
+tests/harvest.py prüft beide Routen aus älteren Turmhof-Saves über HTTP. Es deckt leeren Vorrat, Erntezahl, einmalige Ausgabe, einmaligen Verbrauch, Kartenfreigabe, Tastatur, Touch, Regionenwechsel und Wiederholung nach Reload ab. tests/letter.py, tests/light.py und tests/tower.py sind ebenfalls bestanden. Inhaltsvalidator, negative Inhaltstests und Regeltests bestanden. Visuell wurden Lampe, Kammer und Vorratsanzeige im Chromium geprüft.
+
+Nächster kleiner Schritt ist eine Begegnung an der alten Pegeltafel, die auf den abgeschriebenen Hochwasserstand reagiert.

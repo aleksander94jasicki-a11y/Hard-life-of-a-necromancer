@@ -85,3 +85,16 @@ h1{font-size:clamp(2.6rem,6vw,4rem)}
 
 .actor-veit{background-image:url('../../assets/pixel/veit.gif')}
 .map .actor-veit{right:1%;bottom:22%}
+/* Fixed isometric block world and upright character models. */
+.voxel-map{display:block;aspect-ratio:3/2;max-width:none;background:radial-gradient(ellipse at 50% 70%,#405d59,#21383e 70%);border:1px solid #718c7c;overflow:hidden}
+.voxel-scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.map.voxel-map button,.map.voxel-map .rock{position:absolute;z-index:2;background:none;border:0;box-shadow:none;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);overflow:visible}
+.map.voxel-map .rock{pointer-events:none}
+.map.voxel-map button.here:after{display:none}
+.map.voxel-map button:hover,.map.voxel-map button:focus-visible{background:#ffe4a83d}
+.map.voxel-map button span{bottom:35%;font-size:clamp(.55rem,1vw,.8rem);padding:0 .2rem!important;background:#18272ddd!important;border:0!important;max-width:95%;overflow:hidden;text-overflow:ellipsis}
+.sprite{background-image:none!important}
+.sprite canvas{width:100%;height:100%;object-fit:contain}
+.portrait{background:linear-gradient(145deg,#526a6d,#263c46)!important}
+body{background:radial-gradient(ellipse at 50% 0,#3f5d62,#15232c 65%)}
+#scene{box-shadow:0 6px 0 #0c1a22,0 12px 24px #09171b66}

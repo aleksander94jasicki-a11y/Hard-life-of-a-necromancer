@@ -41,3 +41,9 @@ Selbstbewertung. Die Belohnungen sind im Hof sichtbar und durch wiederholbare Ge
 tests/tower.py prüft beide tatsächlichen Schleusenausgänge bis zur Heimkehr, fehlende Materialien, Ausbau, Figurenreaktionen, Regionswechsel und Neuladen bei 390 und 1280 Pixeln. Zusätzlich wird ein älterer Schleusenabschluss ohne tower-Feld geladen. Die bisherigen Kapitel werden mit tests/browser.py geprüft.
 
 Nächster kleiner Schritt ist eine konkrete Verwendung des Leuchtfeuers beziehungsweise des Regenbeets bei einer neuen Besucherbegegnung am Turm.
+
+## Räumliche Blockästhetik
+
+Die Karten verwenden jetzt src/presentation/voxel.js. Ein fester isometrischer Projektionswinkel zeichnet Gelände, Bauwerke, Pflanzen und Figuren aus Original-Quadern auf Canvas. Die logischen Felder, Tastaturbewegung und zugänglichen Ortsknöpfe bleiben mit den Spielzuständen verbunden. Porträts und Kampffiguren verwenden dieselben Quader-Figuren und animieren ihre Haltung. Rückkehrorte und die beiden Ausbauten werden mit denselben Modellen dargestellt. Der Blickwinkel ist fest. Eine frei steuerbare Kamera ist ein möglicher späterer Ausbau.
+
+Die Sichtprüfung im Chromium zeigte den ganzen Friedhof mit klaren Gebäudeformen und Gruppenfiguren. Die bisherigen DOM-GIF-Prüfungen für die Gruppe wurden durch die zugängliche Gruppenbeschreibung am aktuellen Feld und die sichtbare Welt-Canvas ersetzt. Die Spielpfade werden weiterhin über Tastatur und Ortsknöpfe geprüft.

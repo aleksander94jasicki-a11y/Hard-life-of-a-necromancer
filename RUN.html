@@ -85,6 +85,19 @@ h1{font-size:clamp(2.6rem,6vw,4rem)}
 
 .actor-veit{background-image:var(--art-7)}
 .map .actor-veit{right:1%;bottom:22%}
+/* Fixed isometric block world and upright character models. */
+.voxel-map{display:block;aspect-ratio:3/2;max-width:none;background:radial-gradient(ellipse at 50% 70%,#405d59,#21383e 70%);border:1px solid #718c7c;overflow:hidden}
+.voxel-scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.map.voxel-map button,.map.voxel-map .rock{position:absolute;z-index:2;background:none;border:0;box-shadow:none;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);overflow:visible}
+.map.voxel-map .rock{pointer-events:none}
+.map.voxel-map button.here:after{display:none}
+.map.voxel-map button:hover,.map.voxel-map button:focus-visible{background:#ffe4a83d}
+.map.voxel-map button span{bottom:35%;font-size:clamp(.55rem,1vw,.8rem);padding:0 .2rem!important;background:#18272ddd!important;border:0!important;max-width:95%;overflow:hidden;text-overflow:ellipsis}
+.sprite{background-image:none!important}
+.sprite canvas{width:100%;height:100%;object-fit:contain}
+.portrait{background:linear-gradient(145deg,#526a6d,#263c46)!important}
+body{background:radial-gradient(ellipse at 50% 0,#3f5d62,#15232c 65%)}
+#scene{box-shadow:0 6px 0 #0c1a22,0 12px 24px #09171b66}
 </style><header><span>Hard to Be a Necromancer</span><h1>Grabesschuld</h1></header><main><section id="scene"></section><aside><div id="party" aria-label="Deine Gruppe"></div><h2>Reisebuch</h2><p id="objective"></p><p id="ledger"></p><small id="save"></small><details><summary>Spielstand verwalten</summary><button id="restart">Neue Episode beginnen</button></details></aside></main><script>const chapters = [{"id": "core.chapter.grave_debt", "flags": {"core.flag.body_stolen": false, "core.flag.body_promised": false}, "factions": [{"id": "core.faction.gravekeepers", "name": "Friedhofswache"}], "characters": [{"id": "core.character.klaus", "name": "Knochen-Klaus", "role": "companion"}, {"id": "core.character.gravedigger", "name": "Marta, die Totengräberin", "role": "npc"}], "quests": [{"id": "core.quest.body", "name": "Ein Körper mit Vergangenheit", "states": ["unseen", "active", "resolved"]}], "dialogues": [{"id": "core.dialogue.gravedigger", "speaker": "core.character.gravedigger", "entry": "greeting", "nodes": [{"id": "greeting", "text": "Der Friedhof ist geschlossen. Für Lebende. Bei dir bin ich mir noch unsicher.", "choices": [{"text": "Du könntest Hilfe gebrauchen. Ich auch.", "next": "offer", "conditions": [{"type": "flag_equals", "id": "core.flag.body_stolen", "value": false}, {"type": "flag_equals", "id": "core.flag.body_promised", "value": false}]}, {"text": "Ich nehme einfach den Körper hinter dir.", "next": "theft", "conditions": [{"type": "flag_equals", "id": "core.flag.body_stolen", "value": false}, {"type": "flag_equals", "id": "core.flag.body_promised", "value": false}], "effects": [{"type": "set_flag", "id": "core.flag.body_stolen", "value": true}, {"type": "add_reputation", "id": "core.faction.gravekeepers", "amount": -10}]}, {"text": "Du erinnerst dich an mich?", "next": "remember", "conditions": [{"type": "flag_equals", "id": "core.flag.body_stolen", "value": true}]}, {"text": "Ich komme später wieder.", "end": true}]}, {"id": "offer", "text": "Bring meinen verschwundenen Gehilfen zurück. Dann reden wir über einen Körper, den wirklich niemand vermisst.", "choices": [{"text": "Abgemacht.", "end": true, "effects": [{"type": "set_flag", "id": "core.flag.body_promised", "value": true}, {"type": "set_quest_state", "id": "core.quest.body", "value": "active"}]}, {"text": "Das klingt nach Arbeit. Ich überlege es mir.", "end": true}]}, {"id": "theft", "text": "Ich werde mich an dein Gesicht erinnern. An das geliehene und an das darunter.", "choices": [{"text": "Klaus, wir gehen.", "end": true}]}, {"id": "remember", "text": "Natürlich. Die Wache auch. Wir könnten über Wiedergutmachung reden.", "choices": [{"text": "Vielleicht ist das eine gute Idee.", "end": true}]}]}], "map": {"width": 5, "tiles": "...#.#.......#...#..", "places": {"0": ["Gruft", "Ein Ofen für kalte Hände. Klaus hält nur die linke darüber."], "2": ["Brunnen", "Am Haken hängt eine Schürze. Auf der Tasche steht: Emil."], "4": ["Marta", "Marta steht am Tor zum Dorf."], "14": ["Beinhaus", "Die Tür bebt. Dahinter ruft jemand um Hilfe."], "15": ["Glocke", "Im Sprung der Glocke nistet ein sehr wacher Spatz."]}}, "encounter": [{"name": "Nekromant", "side": "party", "hp": 9, "x": 0, "range": 3, "damage": 3}, {"name": "Knochen-Klaus", "side": "party", "hp": 12, "x": 2, "range": 1, "damage": 4}, {"name": "Kalkbeißer", "side": "enemy", "hp": 7, "x": 4, "range": 1, "damage": 2}, {"name": "Kluftassel", "side": "enemy", "hp": 6, "x": 6, "range": 2, "damage": 2}]}, {"id": "core.chapter.werkhof", "flags": {}, "characters": [{"id": "core.character.gunther", "name": "Günther", "role": "companion"}], "quests": [{"id": "core.quest.heart", "name": "Günthers erster Herzschlag", "states": ["active", "resolved"]}], "factions": [], "dialogues": [], "map": {"width": 5, "tiles": "......#.#........#..", "places": {"0": ["Hoftor", "Eine Eisenspur führt über die Schwelle."], "4": ["Magazin", "Auf einem Regal glänzen Kupferspulen."], "12": ["Esse", "Unter der Asche glimmt noch Kohle."], "15": ["Schrottlager", "Kupfer blitzt unter einem zerbeulten Kessel."], "19": ["Werkbank", "Ein steinerner Riese liegt auf der Werkbank."]}}, "encounter": [{"name": "Nekromant", "side": "party", "hp": 10, "x": 1, "range": 3, "damage": 3}, {"name": "Knochen-Klaus", "side": "party", "hp": 13, "x": 2, "range": 1, "damage": 4}, {"name": "Günther", "sprite": "gunther", "side": "party", "hp": 16, "x": 0, "range": 4, "damage": 4, "attackName": "Glutwurf"}, {"name": "Kesselkriecher", "sprite": "beisser", "side": "enemy", "hp": 11, "x": 4, "range": 1, "damage": 2}, {"name": "Schlackenkäfer", "sprite": "assel", "side": "enemy", "hp": 9, "x": 6, "range": 2, "damage": 2}]}, {"id": "core.chapter.schleuse", "flags": {}, "characters": [{"id": "core.character.wache_veit", "name": "Veit", "role": "npc"}], "quests": [{"id": "core.quest.schleuse", "name": "Wasser unter der Mauer", "states": ["active", "resolved"]}], "dialogues": [], "factions": [], "map": {"width": 5, "tiles": "....#..#...#........", "places": {"0": ["Werkhof", "Der Rückweg führt durch Günthers Hoftor."], "2": ["Wachsteg", "Veit steht auf einem Steg. Das Wasser reicht bis an seine Stiefel."], "6": ["Winde", "Die Winde ächzt. Das Schütz hält den Bach vor der Dorfmauer auf."], "9": ["Gerätekiste", "Unter nassem Tauwerk liegt ein Satz Ersatzbolzen."], "14": ["Wasserstollen", "Unter dem Gitter kratzen Krallen über den Stein."], "17": ["Unterlauf", "An den Steinen siehst du, wie tief das Wasser normalerweise steht."]}}, "encounter": [{"name": "Nekromant", "side": "party", "hp": 10, "x": 1, "range": 3, "damage": 3}, {"name": "Knochen-Klaus", "side": "party", "hp": 13, "x": 2, "range": 1, "damage": 4}, {"name": "Günther", "sprite": "gunther", "side": "party", "hp": 16, "x": 0, "range": 4, "damage": 4, "attackName": "Glutwurf"}, {"name": "Grabenkriecher", "sprite": "beisser", "side": "enemy", "hp": 12, "x": 4, "range": 1, "damage": 3}, {"name": "Schleusenassel", "sprite": "assel", "side": "enemy", "hp": 10, "x": 6, "range": 2, "damage": 2}]}, {"id": "core.chapter.turmhof", "flags": {}, "characters": [], "factions": [], "quests": [{"id": "core.quest.homecoming", "name": "Ein Licht im Turmhof", "states": ["active", "resolved"]}], "dialogues": [], "map": {"width": 5, "tiles": "......#.#........#..", "places": {"0": ["Turmtor", "Die Wache hat ihr Buch bereits aufgeschlagen."], "4": ["Seitendurchlass", "Neben dem alten Ablauf liegt Treibgut vom Bach."], "12": ["Arbeitstisch", "Klaus hat Werkzeug sortiert. Nach Lautstärke."], "15": ["Regenbeet", "Ein leeres Beet liegt unter einer gebrochenen Rinne."], "19": ["Turmdach", "Die Laternenhalterung klappert im Wind."]}}}];
 </script><script>const Rules = (() => {
   const fresh = chapter => ({version:1, pos:0, flags:{...chapter.flags}, reputation:{}, quests:{}, node:null, fight:null, won:false, finished:false, note:'Klaus rückt seinen Kiefer zurecht. „Wenn Marta fragt: Ich bin dein Assistent.“'});
@@ -246,6 +259,131 @@ const PixelTiles = (() => {
     else if(index%3===1)tree(6,1);
   }
   return {paint};
+})();
+</script><script>// Original cuboid models rendered with a fixed isometric camera.
+const VoxelWorld = (() => {
+  function renderer(canvas, scale=60, origin=[300,100]) {
+    const ctx=canvas.getContext('2d');
+    const project=(x,y,z)=>[origin[0]+(x-y)*scale,origin[1]+(x+y)*scale/2-z*scale];
+    function face(points,color) {
+      ctx.fillStyle=color;ctx.beginPath();
+      points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.fill();
+    }
+    function cube(x,y,z,w,d,h,color) {
+      const p=(a,b,c)=>project(a,b,c);
+      face([p(x,y+d,z),p(x+w,y+d,z),p(x+w,y+d,z+h),p(x,y+d,z+h)],color[1]);
+      face([p(x+w,y,z),p(x+w,y+d,z),p(x+w,y+d,z+h),p(x+w,y,z+h)],color[2]);
+      face([p(x,y,z+h),p(x+w,y,z+h),p(x+w,y+d,z+h),p(x,y+d,z+h)],color[0]);
+    }
+    return {ctx,project,cube,face};
+  }
+  const stone=['#b4b6a0','#737f7b','#536369'];
+  const wood=['#b68b59','#7d533f','#513c35'];
+  const grass=['#79966d','#526a51','#344c43'];
+  const dark=['#4c626a','#293d46','#1e2f36'];
+  function character(r,key,x,y,z,time,heart) {
+    const bob=Math.sin(time*2.6)*.025;
+    const cloth=key==='klaus'?['#eadbb1','#adac95','#7b8e87']:key==='necromancer'?['#b084c2','#71527f','#493d61']:key==='gunther'?stone:key==='marta'?['#c78f68','#94674d','#674a41']:dark;
+    const box=(a,b,c,w,d,h,p=cloth)=>r.cube(x+a,y+b,z+c,w,d,h,p);
+    if(['beisser','assel'].includes(key)){
+      box(-.17,-.18,.08,.34,.36,.17,key==='assel'?['#b76e58','#7d4b45','#503d42']:dark);
+      for(const a of [-.2,.15])for(const b of [-.15,.1])box(a,b,0,.06,.08,.12,dark);
+      return;
+    }
+    box(-.12,-.1,0,.08,.13,.15,dark);box(.04,-.1,0,.08,.13,.15,dark);
+    box(-.13,-.1,.15+bob,.26,.19,.26);
+    box(-.19,-.08,.18+bob,.06,.12,.19);box(.13,-.08,.18-bob,.06,.12,.19);
+    const skin=key==='klaus'?['#f8ebc8','#d0c6a7','#9ba999']:key==='gunther'?stone:['#f5c89e','#cd9a7f','#a07970'];
+    box(-.12,-.11,.43+bob,.24,.22,.22,skin);
+    box(-.07,-.125,.54+bob,.04,.02,.04,dark);box(.04,-.125,.54+bob,.04,.02,.04,dark);
+    if(key==='necromancer'||key==='veit')box(-.14,-.12,.64+bob,.28,.24,.07);
+    if(key==='klaus')box(-.14,-.12,.36+bob,.28,.23,.06,['#9dcbb1','#629e8d','#3e6f6c']);
+    if(key==='gunther')box(-.055,-.12,.29+bob,.11,.035,.1,heart==='moss'?['#bce6a1','#79bd8a','#4d8c72']:['#ffe6a2','#e69b5b','#a56943']);
+  }
+  function scenery(r,name,x,y,time) {
+    const c=(a,b,z,w,d,h,p)=>r.cube(x+a,y+b,z,w,d,h,p);
+    if(['Gruft','Beinhaus','Magazin','Turmdach','Leuchtfeuer'].includes(name)){
+      const tower=['Turmdach','Leuchtfeuer'].includes(name);
+      c(.15,.15,0,.65,.65,tower?1.05:.65,stone);
+      c(.12,.12,tower?1.05:.65,.71,.71,.14,dark);
+      c(.4,.12,.04,.19,.04,.34,dark);
+      if(name==='Leuchtfeuer'){c(.36,.35,1.2,.25,.25,.22,['#fff0b4','#e3ac60','#aa784b']);}
+    }else if(['Turmtor','Hoftor','Marta','Seitendurchlass','Wasserstollen','Freier Stollen'].includes(name)){
+      for(const a of [.12,.74])c(a,.25,0,.15,.3,.72,stone);
+      c(.1,.25,.72,.8,.3,.13,stone);
+      if(name!=='Freier Stollen')for(const a of [.35,.5,.65])c(a,.27,.05,.025,.1,.55,dark);
+    }else if(name==='Winde'||name==='Glocke'){
+      for(const a of [.17,.73])c(a,.2,0,.08,.45,.7,wood);
+      c(.12,.2,.67,.72,.15,.09,wood);
+      c(.35,.3,.28,.3,.27,.3,['#e9c982','#ae8e54','#816745']);
+    }else if(['Regenbeet','Grünes Regenbeet'].includes(name)){
+      c(.1,.12,0,.8,.7,.12,wood);
+      if(name==='Grünes Regenbeet')for(const a of [.25,.55])for(const b of [.3,.6])c(a,b,.12,.12,.12,.2,grass);
+    }else if(['Esse','Brunnen'].includes(name)){
+      for(const a of [.18,.62])c(a,.2,0,.18,.6,.4,stone);
+      c(.18,.2,0,.62,.15,.4,stone);c(.18,.65,0,.62,.15,.4,stone);
+      c(.36,.36,.1,.25,.25,.12,name==='Esse'?['#ffd390','#f0985d','#bc6948']:['#90c8d1','#518b9c','#366578']);
+    }else if(['Arbeitstisch','Werkbank','Gerätekiste','Schrottlager'].includes(name)){
+      c(.12,.2,0,.12,.12,.25,wood);c(.7,.6,0,.12,.12,.25,wood);c(.1,.15,.25,.76,.62,.12,wood);
+      c(.25,.3,.37,.2,.18,.1,stone);
+    }
+  }
+  function mount(grid,map,state) {
+    grid.classList.add('voxel-map');
+    const canvas=document.createElement('canvas');canvas.width=660;canvas.height=440;canvas.className='voxel-scene';canvas.setAttribute('aria-hidden','true');grid.append(canvas);
+    const r=renderer(canvas);
+    const buttons=[...grid.querySelectorAll('button,.rock')];
+    buttons.forEach((button,i)=>{
+      const [cx,cy]=r.project(i%map.width+.5,Math.floor(i/map.width)+.5,0);
+      Object.assign(button.style,{left:(cx-55)/660*100+'%',top:(cy-27)/440*100+'%',width:110/660*100+'%',height:54/440*100+'%'});
+    });
+    const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function frame(time) {
+      if(!canvas.isConnected)return;
+      r.ctx.clearRect(0,0,660,440);
+      const t=reduced?0:time/1000;
+      for(let depth=0;depth<map.width+map.tiles.length/map.width;depth++){
+        for(let i=0;i<map.tiles.length;i++){
+          const x=i%map.width,y=Math.floor(i/map.width);
+          if(x+y!==depth)continue;
+          const blocked=map.tiles[i]==='#',name=map.places[i]?.[0];
+          r.cube(x,y,-.32,1,1,.32,grass);
+          if(!blocked)r.cube(x+.08,y+.08,0,.84,.84,.025,['#baa886','#948262','#756c53']);
+          if(blocked){
+            r.cube(x+.4,y+.4,0,.12,.12,.6,wood);
+            for(let n=0;n<3;n++)r.cube(x+.15+n*.07,y+.15+n*.07,.35+n*.24,.7-n*.14,.7-n*.14,.27,['#6c9474','#466d60','#345345']);
+          }else{
+            if(i===state.pos){
+              const a=r.project(x,y,.04),b=r.project(x+1,y,.04),c=r.project(x+1,y+1,.04),d=r.project(x,y+1,.04);
+              r.ctx.strokeStyle='#ffe0a0';r.ctx.lineWidth=3;r.ctx.beginPath();[a,b,c,d,a].forEach(([px,py],k)=>k?r.ctx.lineTo(px,py):r.ctx.moveTo(px,py));r.ctx.stroke();
+            }
+            scenery(r,name,x,y,t);
+            if(!state.yard && i===4)character(r,'marta',x+.7,y+.7,0,t);
+            if((state.region==='turmhof' && i===0)||(state.region==='schleuse'&&i===2))character(r,'veit',x+.7,y+.3,0,t);
+            if(state.yard && !state.yard.won && i===19)character(r,'gunther',x+.65,y+.5,.4,t,state.yard.heart);
+            if(i===state.pos){
+              character(r,'klaus',x+.25,y+.7,.04,t);
+              character(r,'necromancer',x+.55,y+.65,.04,t);
+              if(state.yard?.won)character(r,'gunther',x+.8,y+.75,.04,t,state.yard.heart);
+            }
+          }
+        }
+      }
+      if(!reduced)requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+  function actor(node,key,heart) {
+    const canvas=document.createElement('canvas');canvas.width=100;canvas.height=120;canvas.setAttribute('aria-hidden','true');node.append(canvas);
+    const r=renderer(canvas,105,[50,100]),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function frame(time){
+      if(!canvas.isConnected)return;
+      r.ctx.clearRect(0,0,100,120);character(r,key,0,0,0,reduced?0:time/1000,heart);
+      if(!reduced)requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+  return {mount,actor};
 })();
 </script><script>const Werkhof = {
   content: chapters.find(chapter => chapter.id === 'core.chapter.werkhof'),
@@ -641,6 +779,7 @@ function arrive(p){
 function sprite(parent,key) {
   const node=el('i','',parent,'sprite actor-'+key);
   node.setAttribute('aria-hidden','true');
+  VoxelWorld.actor(node,key,state.yard?.heart);
   return node;
 }
 function portrait(parent, key, name) {
@@ -667,18 +806,11 @@ function drawMap(map){
   [...map.tiles].forEach((tile,i)=>{
     const place=map.places[i]?.[0] || 'Weg';
     const b=tile==='#'?el('span','',grid,'rock'):button('',()=>arrive(i),grid);
-    const ground=el('canvas','',b,'ground');
-    ground.setAttribute('aria-hidden','true');
-    PixelTiles.paint(ground,map,i);
     if(tile==='#')return;
-    if(!state.yard && i===4)sprite(b,'marta');
-    if(state.yard && i===19 && !state.yard.won)sprite(b,'gunther');
-    if(state.region==='turmhof' && i===0)sprite(b,'veit');
-    if(state.region==='schleuse' && i===2)sprite(b,'veit');
-    if(i===state.pos){sprite(b,'klaus');sprite(b,'necromancer');if(state.yard?.won)sprite(b,'gunther');}
     el('span',place,b);
-    b.setAttribute('aria-label',place+' · Feld '+(i+1)); b.classList.toggle('landmark', Boolean(map.places[i])); if(i===state.pos){b.classList.add('here');b.setAttribute('aria-current','location');}
+    b.setAttribute('aria-label',place+' · Feld '+(i+1)); b.classList.toggle('landmark', Boolean(map.places[i])); if(i===state.pos){b.classList.add('here');b.setAttribute('aria-current','location');b.setAttribute('aria-description',state.yard?.won?'Nekromant, Knochen-Klaus und Günther':'Nekromant und Knochen-Klaus');}
   });
+  VoxelWorld.mount(grid,map,state);
 }
 function cemeteryActions(){
   el('p',state.note,scene,'story');

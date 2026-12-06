@@ -35,6 +35,7 @@ function arrive(p){
 function sprite(parent,key) {
   const node=el('i','',parent,'sprite actor-'+key);
   node.setAttribute('aria-hidden','true');
+  VoxelWorld.actor(node,key,state.yard?.heart);
   return node;
 }
 function portrait(parent, key, name) {
@@ -61,18 +62,11 @@ function drawMap(map){
   [...map.tiles].forEach((tile,i)=>{
     const place=map.places[i]?.[0] || 'Weg';
     const b=tile==='#'?el('span','',grid,'rock'):button('',()=>arrive(i),grid);
-    const ground=el('canvas','',b,'ground');
-    ground.setAttribute('aria-hidden','true');
-    PixelTiles.paint(ground,map,i);
     if(tile==='#')return;
-    if(!state.yard && i===4)sprite(b,'marta');
-    if(state.yard && i===19 && !state.yard.won)sprite(b,'gunther');
-    if(state.region==='turmhof' && i===0)sprite(b,'veit');
-    if(state.region==='schleuse' && i===2)sprite(b,'veit');
-    if(i===state.pos){sprite(b,'klaus');sprite(b,'necromancer');if(state.yard?.won)sprite(b,'gunther');}
     el('span',place,b);
-    b.setAttribute('aria-label',place+' · Feld '+(i+1)); b.classList.toggle('landmark', Boolean(map.places[i])); if(i===state.pos){b.classList.add('here');b.setAttribute('aria-current','location');}
+    b.setAttribute('aria-label',place+' · Feld '+(i+1)); b.classList.toggle('landmark', Boolean(map.places[i])); if(i===state.pos){b.classList.add('here');b.setAttribute('aria-current','location');b.setAttribute('aria-description',state.yard?.won?'Nekromant, Knochen-Klaus und Günther':'Nekromant und Knochen-Klaus');}
   });
+  VoxelWorld.mount(grid,map,state);
 }
 function cemeteryActions(){
   el('p',state.note,scene,'story');

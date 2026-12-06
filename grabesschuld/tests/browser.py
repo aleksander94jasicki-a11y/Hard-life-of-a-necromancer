@@ -115,7 +115,8 @@ def play(page, theft):
     click('Werkhof mit Günther erkunden')
     page.keyboard.press('a')
     expect(page.locator('.here')).to_have_attribute('aria-label','Weg · Feld 19')
-    expect(page.locator('.here .actor-gunther')).to_have_count(1)
+    expect(page.locator('.here')).to_have_attribute('aria-description','Nekromant, Knochen-Klaus und Günther')
+    expect(page.locator('.voxel-scene')).to_be_visible()
     page.reload()
     sees('Abgeschlossen · Günthers erster Herzschlag')
 

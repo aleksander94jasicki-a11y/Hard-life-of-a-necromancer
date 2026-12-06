@@ -25,6 +25,14 @@
         "active",
         "resolved"
       ]
+    },
+    {
+      "id": "core.quest.first_letter",
+      "name": "Jorins erste Zustellung",
+      "states": [
+        "active",
+        "resolved"
+      ]
     }
   ],
   "dialogues": [],

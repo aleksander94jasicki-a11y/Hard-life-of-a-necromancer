@@ -34,8 +34,12 @@ const Turmhof = {
 
   goal() {
     const home = state.tower;
+    if (home.letter && !home.letter.delivered)return Brief.goal();
     if (home.built) {
-      if(home.discovery==='done')return 'Abgeschlossen · Ein Zuhause für die Gruppe · Was das Licht findet';
+      if(home.discovery==='done'){
+        const delivery=home.letter?.delivered?' · Jorins erste Zustellung erledigt':' · Jorin hat einen Brief.';
+        return 'Abgeschlossen · Ein Zuhause für die Gruppe · Was das Licht findet'+delivery;
+      }
       if(home.discovery==='ready')return home.route==='repair'?'Stelle die Rastbank am Arbeitstisch auf.':'Lege am Arbeitstisch den Leuchtgarten an.';
       if(home.discovery==='materials')return 'Bringe das neue Material zu Klaus am Arbeitstisch.';
       return 'Abgeschlossen · Ein Zuhause für die Gruppe · '+(home.route==='repair'?'Ein Besucher wartet am Turmtor.':'Am Regenbeet schimmert etwas.');
@@ -49,10 +53,10 @@ const Turmhof = {
 
   ledger() {
     const home = state.tower;
-    if (home.discovery==='done')return home.route==='repair'?'Jorin bleibt als Bote · Rastbank offen':'Leuchtwurzeln kultiviert · Leuchtgarten offen';
+    if (home.discovery==='done')return (home.route==='repair'?'Jorin bleibt als Bote · Rastbank offen':'Leuchtwurzeln kultiviert · Leuchtgarten offen')+Brief.ledger();
     if (home.built) return home.route === 'repair'
-      ? 'Turmhof · Leuchtfeuer entzündet · Wache grüßt'
-      : 'Turmhof · Regenbeet bewässert · Seitendurchlass offen';
+      ? 'Turmhof · Leuchtfeuer entzündet · Wache grüßt'+Brief.ledger()
+      : 'Turmhof · Regenbeet bewässert · Seitendurchlass offen'+Brief.ledger();
     return (home.route === 'repair' ? 'Veits Wachenlaterne' : 'Bachfilter aus dem Stollen') +
       ' · Material ' + (home.supplies ? '✓' : '–') + ' · vorbereitet ' + (home.prepared ? '✓' : '–');
   },
@@ -102,7 +106,10 @@ const Turmhof = {
     el('p','W A S D zum Gehen · E zum Untersuchen.',scene,'hint');
     drawMap(this.map());
     el('p',state.note,scene,'story');
-    if(home.built)this.discovery();
+    if(home.built){
+      this.discovery();
+      Brief.towerActions();
+    }
     if (state.pos === 0) button('Mit der Turmwache sprechen', () => {
       if (home.route === 'tunnel') {
         state.note = 'Die Wache blättert im Buch. „Veit meldet einen offenen Stollen und ein aufgebrochenes Gitter. Der Dienstweg bleibt zu. Euren Hof könnt ihr über den Seitendurchlass betreten.“';

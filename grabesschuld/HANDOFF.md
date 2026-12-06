@@ -67,3 +67,15 @@ Selbstbewertung. Licht markiert die aktiven Orte. Die Veränderung ist auf der K
 Chromium über HTTP prüft beide Entdeckungen auf 390 und 1280 Pixeln, Tastatur und Touch, bestehende Turmhofspielstände, beide Kartenänderungen, Rückreise und Laden. Vor und nach Reload wurde der gespeicherte Zustand verglichen. Kein Rücksprung im HTTP-Test. tests/tower.py, tests/walking.py und der komplette HTTP-Durchlauf von tests/browser.py bestanden ebenfalls. Eine Ursache des früheren einmaligen lokalen Rücksprungs ist damit weiterhin nicht belegt.
 
 Nächster kleiner Schritt ist ein konkreter erster Brief für Jorin oder eine erste nutzbare Ernte der Leuchtwurzeln.
+
+## Jorins erste Zustellung
+
+Am ausgebauten Turmhof bietet Jorin den ersten Brief an. Auf der Leuchtfeuer-Route steht er am Tor oder nach dem Bankbau an der Rastbank. Auf der Leuchtgarten-Route steht er am Seitendurchlass, auch wenn der Garten noch nicht angelegt ist. Das Blockmodell hat einen breiten Hut und eine Ledertasche. Die Questlogik liegt in src/application/brief.js. Das optionale Feld tower.letter speichert Siegelentscheidung und Zustellung. Es gibt keine Spielstandmigration.
+
+Ein unversehrtes Siegel öffnet den Wachpfad zur Gerätekiste und bringt zwei Rufpunkte bei der Friedhofswache. Beim Öffnen wird der Bericht über die Hochwassermarke lesbar, der Pfad bleibt gesperrt und zwei Rufpunkte gehen verloren. Beide Zustellungen beenden die Quest. Geöffnete Post erlaubt eine zusätzliche Untersuchung am Unterlauf. Wiederholtes Ansprechen zeigt Veits Reaktion ohne erneute Rufänderung.
+
+Selbstbewertung. Der Auftrag nutzt bestehende Orte und beide Turmhofwege. Die Konsequenz ist unmittelbar begehbar oder in Dialog und Reisebuch sichtbar. Die Entscheidung erfordert einen ausdrücklichen Klick oder die Bedienung des fokussierten Knopfes. Eine einzelne Zustellung ist vollständig spielbar. Weitere Briefe können später daraus entstehen.
+
+tests/letter.py prüft über HTTP alle vier Kombinationen der zwei Routen und zwei Siegelentscheidungen. Es verwendet alte Turmhofspielstände mit und ohne abgeschlossene Hofentdeckung, prüft Reload, Tastatur, Touch, die Pfadänderung sowie einmalige Rufänderung. Die Inhalts- und Regelprüfungen, tests/light.py und tests/tower.py sind bestanden.
+
+Der nächste kleine Schritt wäre eine Ernte im Leuchtgarten, die das Leuchten auch außerhalb des Hofs nutzbar macht.

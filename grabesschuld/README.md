@@ -12,6 +12,8 @@ Nach Abschluss der Schleuse führt „Zum Turmhof aufbrechen“ zur Heimatbasis.
 
 Am fertigen Leuchtfeuer wartet Jorin am Turmtor. Beim ausgebauten Regenbeet findest du Leuchtwurzeln. Das Material beider Entdeckungen wird am Arbeitstisch weiterverarbeitet und öffnet eine neue Hofnische.
 
+Nach dem Turmhof-Ausbau kann Jorin einen Brief an Veit mitgeben. Du findest ihn am Turmtor, an der Rastbank oder am Seitendurchlass.
+
 ## Entwicklung
 
 Dialoge, Begegnung und Karte stehen in `content/core/chapter01.json` sowie in `content/core/werkhof.json` und `content/core/schleuse.json`. Nach Änderungen `python tools/bundle.py` ausführen und die generierte `src/content.js` mit einchecken. Danach `python tools/standalone.py` ausführen, um die eigenständige `RUN.html` im übergeordneten Ordner zu erzeugen. Die Spiellogik steht in `src/domain/rules.js`, der Szenenablauf in `src/application/game.js`, der Browserspeicher in `src/persistence/save.js`.

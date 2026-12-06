@@ -17,18 +17,19 @@ const Schleuse = {
   map() {
     const map = this.content.map;
     if (state.sluice.route === 'tunnel') {
-      return {...map, places:{...map.places, 14:['Freier Stollen','Das Gitter steht offen. Hier fließt der Bach wieder ab.']}};
+      return Brief.map({...map, places:{...map.places, 14:['Freier Stollen','Das Gitter steht offen. Hier fließt der Bach wieder ab.']}});
     }
     if (!state.sluice.repaired) return map;
-    return {
+    return Brief.map({
       ...map,
       tiles: map.tiles.slice(0,7) + '.' + map.tiles.slice(8),
       places: {...map.places, 7:['Schleusensteg','Der reparierte Steg verbindet Winde und Ufer.']}
-    };
+    });
   },
 
   goal() {
     const gate = state.sluice;
+    if (state.tower?.letter) return Brief.goal();
     if (gate.route) return 'Abgeschlossen · Wasser unter der Mauer';
     if (state.fight) return 'Öffne den Durchlass im Wasserstollen.';
     if (gate.repaired) return 'Melde die Reparatur am Wachsteg.';
@@ -40,8 +41,8 @@ const Schleuse = {
   ledger() {
     const gate = state.sluice;
     const core = state.yard.heart === 'ember' ? 'Glutkern' : 'Mooskern';
-    if (gate.route === 'repair') return core + ' · Schleuse offen · Wache gewährt Durchgang';
-    if (gate.route === 'tunnel') return core + ' · Wasserstollen frei · Dienstweg gesperrt';
+    if (gate.route === 'repair') return core + ' · Schleuse offen · Wache gewährt Durchgang'+Brief.ledger();
+    if (gate.route === 'tunnel') return core + ' · Wasserstollen frei · Dienstweg gesperrt'+Brief.ledger();
     return core + (state.flags[stolen] ? ' · Steckbrief bei der Wache' : ' · Martas Lieferschein');
   },
 
@@ -120,6 +121,7 @@ const Schleuse = {
       state.note = 'Hinter euch hört ihr den Bach an der Dorfmauer.';
     });
     if (gate.route) {
+      Brief.sluiceActions();
       button('Zum Turmhof aufbrechen', () => Turmhof.enter());
       if (state.pos === 2) button('Mit Veit sprechen', () => {
         state.note = gate.route === 'repair'

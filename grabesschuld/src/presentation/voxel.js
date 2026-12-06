@@ -68,7 +68,7 @@ const VoxelWorld = (() => {
     const stride=active?Math.sin(progress*Math.PI*2)*.08:0;
     const bob=active?Math.sin(progress*Math.PI)**2*.05:Math.sin(time*2.6)*.025;
     const [dx,dy]=direction;
-    const cloth=key==='klaus'?['#eadbb1','#adac95','#7b8e87']:key==='necromancer'?['#b084c2','#71527f','#493d61']:key==='gunther'?stone:key==='marta'?['#c78f68','#94674d','#674a41']:dark;
+    const cloth=key==='jorin'?['#d4aa6d','#a0744b','#6f503b']:key==='klaus'?['#eadbb1','#adac95','#7b8e87']:key==='necromancer'?['#b084c2','#71527f','#493d61']:key==='gunther'?stone:key==='marta'?['#c78f68','#94674d','#674a41']:dark;
     const box=(a,b,c,w,d,h,p=cloth)=>{
       const x1=a*dy+b*dx, x2=(a+w)*dy+(b+d)*dx;
       const y1=-a*dx+b*dy, y2=-(a+w)*dx+(b+d)*dy;
@@ -86,6 +86,12 @@ const VoxelWorld = (() => {
     box(-.12,-.11,.43+bob,.24,.22,.22,skin);
     box(-.07,.106,.54+bob,.04,.023,.04,dark);box(.04,.106,.54+bob,.04,.023,.04,dark);
     if(key==='necromancer'||key==='veit')box(-.14,-.12,.64+bob,.28,.24,.07);
+    if(key==='jorin'){
+      box(-.19,-.15,.63+bob,.38,.3,.055,['#ac7451','#784c3c','#583b34']);
+      box(-.12,-.09,.68+bob,.24,.18,.1);
+      box(.07,.08,.16+bob,.17,.11,.18,wood);
+      box(.08,.165,.26+bob,.14,.025,.055,['#e7be74','#ac7b47','#7d5840']);
+    }
     if(key==='klaus')box(-.14,-.12,.36+bob,.28,.23,.06,['#9dcbb1','#629e8d','#3e6f6c']);
     if(key==='gunther')box(-.055,.086,.29+bob,.11,.035,.1,heart==='moss'?['#bce6a1','#79bd8a','#4d8c72']:['#ffe6a2','#e69b5b','#a56943']);
   }
@@ -97,7 +103,10 @@ const VoxelWorld = (() => {
   }
   function scenery(r,name,x,y,time) {
     const c=(a,b,z,w,d,h,p)=>r.cube(x+a,y+b,z,w,d,h,p);
-    if(name==='Rastbank'){
+    if(name==='Wachpfad'){
+      c(.12,.12,.02,.76,.76,.045,wood);
+      for(const y of [.18,.36,.54,.72])c(.15,y,.066,.7,.025,.02,stone);
+    }else if(name==='Rastbank'){
       c(.15,.25,0,.1,.5,.24,wood);c(.72,.25,0,.1,.5,.24,wood);c(.12,.2,.24,.74,.6,.1,wood);
     }else if(name==='Leuchtgarten'){
       c(.15,.2,0,.65,.6,.15,stone);
@@ -177,12 +186,11 @@ const VoxelWorld = (() => {
             if(name==='Leuchtfeuer')glow(r,x+.48,y+.48,1.3,65*strength,'rgba(255,218,133,.5)');
             if(state.region==='turmhof' && state.tower?.built){
               const home=state.tower;
-              if(i===0 && home.route==='repair' && home.discovery!=='done'){
-                character(r,'emil',x+.28,y+.72,0,t);
-                glow(r,x+.28,y+.72,.7,25,'rgba(255,222,153,.38)');
+              if(i===Brief.courierTile(home)){
+                character(r,'jorin',x+.28,y+.72,0,t);
+                if(!home.letter)glow(r,x+.28,y+.72,.7,23,'rgba(255,222,153,.32)');
               }
               if(i===15 && home.route==='tunnel' && home.discovery!=='done')glow(r,x+.5,y+.5,.2,45,'rgba(160,244,180,.38)');
-              if(i===6 && home.route==='repair' && home.discovery==='done')character(r,'emil',x+.5,y+.5,.34,t);
             }
             if(!state.yard && i===4)character(r,'marta',x+.7,y+.7,0,t);
             if((state.region==='turmhof' && i===0)||(state.region==='schleuse'&&i===2))character(r,'veit',x+.7,y+.3,0,t);

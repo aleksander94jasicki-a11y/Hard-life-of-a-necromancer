@@ -22,6 +22,19 @@ function arrive(p){
   if(!Rules.route(map,state.pos,p)) return;
   state.pos=p; state.note=map.places[p]?.[1] || 'Feuchter Kies knirscht unter euren Schuhen.';
 }
+function portrait(parent, key, name) {
+  const figure = el('figure', '', parent, 'portrait ' + key);
+  el('figcaption', name, figure);
+}
+function showParty() {
+  const party = document.querySelector('#party');
+  party.replaceChildren();
+  portrait(party, 'necromancer', 'Nekromant');
+  portrait(party, 'klaus', 'Knochen-Klaus');
+  if (state.fight && !state.fight.result) {
+    party.children[state.fight.turn]?.classList.add('current');
+  }
+}
 function explore(){
   el('h2','Am Friedhofstor'); el('p','Wähle ein Feld zum Gehen. Orte lassen sich vor Ort untersuchen.',scene,'hint');
   const grid=el('div','',scene,'map');
@@ -52,7 +65,7 @@ function explore(){
 }
 function talk(){
   const node=dialogue.nodes.find(n=>n.id===state.node);
-  el('h2','Marta, die Totengräberin');el('p',node.text,scene,'story');
+  portrait(scene, 'marta', 'Marta'); el('h2','Marta, die Totengräberin');el('p',node.text,scene,'story');
   const group=el('div','',scene,'choices');
   for(const c of Rules.choices(state,node)) button(c.text,()=>{
     Rules.choose(state,c);
@@ -86,7 +99,7 @@ function combat(){
   action('Zug beenden','end');
 }
 function render(){
-  scene.replaceChildren();
+  scene.replaceChildren(); showParty();
   if(state.finished){el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');}
   else if(state.fight)combat();else if(state.node)talk();else explore();
   document.querySelector('#objective').textContent=objective();

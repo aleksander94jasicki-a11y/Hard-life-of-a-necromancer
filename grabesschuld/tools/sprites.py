@@ -36,6 +36,8 @@ def frame(key,k):
  return im
 faces['gunther']=['....pppppppp....','...pqggqgggqp...','..pqTggqqgTggp..','..pggppggppggp..','..pqpxpggpxpqp..','...pgggqqgggp...','...pqggggggqp...','....pqqppqqp....','.....ppqqpp.....']
 bodies['gunther']=['..pppggggggppp..','.pqTTggqqggTTqp.','pqqTgggxxgggTTqp','pgggpggxxggpgggp','pgggpqggggqpgggp','.pqqppggggppqqp.','..pppqggggqppp..','....pqgppgqp....','....pggppggp....','...pqqqp pqqp...','...ppppp ppppp..']
+faces['veit']=['.....pppppp.....','....pqggggqp....','...pqqggggqqp...','...pqqqqqqqqp...','...pqbbqqbbqp...','...pqsffffsqp...','....pspffpsp....','....phsssshp....','.....phhhhp.....']
+bodies['veit']=['...ppqqggqqpp...','..pggqqTTqqggp..','..pqpggTTggpqp..','..pqpggggggpqp..','..pqpggxxggpqp..','...pphhhhhhpp...','....pggggggp....','....pggppggp....','....pggppggp....','...pppppppppp...']
 for key in [*faces,'beisser','assel']:
  frames=[frame(key,i) for i in range(4)]
  frames[0].save(out/(key+'.gif'),save_all=True,append_images=frames[1:],duration=[420,160,320,180],loop=0,transparency=0,disposal=2,optimize=False)

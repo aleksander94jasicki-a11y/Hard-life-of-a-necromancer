@@ -21,8 +21,8 @@ const Werkhof = {
     if (y.heart) items.push(y.heart === 'ember' ? 'Glutkern · Glutwurf' : 'Mooskern · Mooshand');
     return (y.ticket ? 'Martas Lieferschein · ' : 'Steckbrief · Magazin gesperrt · ') + items.join(' · ');
   },
-  encounter() {
-    const team = structuredClone(this.content.encounter);
+  encounter(spec = this.content.encounter) {
+    const team = structuredClone(spec);
     if (state.yard.heart === 'moss') {
       Object.assign(team[2], {range: 1, damage: 3, heal: 4, healRange: 3, attackName: 'Steinfaust'});
     }
@@ -42,6 +42,7 @@ const Werkhof = {
         ? 'Oranges Licht läuft durch Günthers Finger. Er hebt den festgerosteten Kessel von der Esse. Darunter wächst ein bleicher Löwenzahn. Günther stellt den Kessel einen Schritt daneben. „Da war jemand zuerst.“'
         : 'Ein grüner Funke kriecht über Günthers Brust. Er legt die Hand auf Emils aufgeschürftes Knie. Der Schmerz lässt nach. „Ich glaube“, sagt Günther, „das war meine Hand.“', scene, 'story');
       el('p', 'Klaus hält ihm die Tür auf. „Und jetzt langsam. Die letzte war tragend.“');
+      button('Zur alten Schleuse', () => Schleuse.enter());
       button('Werkhof mit Günther erkunden', () => {
         y.exploring = true;
         state.note = 'Günther stapft neben euch über den Hof. Sein Herz summt im Takt eurer Schritte.';
@@ -58,6 +59,7 @@ const Werkhof = {
     drawMap(this.content.map);
     el('p', state.note, scene, 'story');
     if (y.won) {
+      if (state.pos === 0) button('Zur alten Schleuse', () => Schleuse.enter());
       if (state.pos === 19) button('Mit Günther sprechen', () => {
         state.note = y.heart === 'ember'
           ? 'Günther hält die Hände über die Esse. „Wenn ich selbst warm bin, friert die Suppe dann schneller?“ Klaus holt einen Topf.'

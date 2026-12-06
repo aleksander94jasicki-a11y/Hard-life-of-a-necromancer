@@ -5,6 +5,7 @@
   "dependencies": [],
   "files": [
     "chapter01.json",
-    "werkhof.json"
+    "werkhof.json",
+    "schleuse.json"
   ]
 }

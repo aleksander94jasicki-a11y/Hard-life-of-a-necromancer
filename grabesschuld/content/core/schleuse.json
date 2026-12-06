@@ -1,0 +1,99 @@
+{
+  "id": "core.chapter.schleuse",
+  "flags": {},
+  "characters": [
+    {
+      "id": "core.character.wache_veit",
+      "name": "Veit",
+      "role": "npc"
+    }
+  ],
+  "quests": [
+    {
+      "id": "core.quest.schleuse",
+      "name": "Wasser unter der Mauer",
+      "states": [
+        "active",
+        "resolved"
+      ]
+    }
+  ],
+  "dialogues": [],
+  "factions": [],
+  "map": {
+    "width": 5,
+    "tiles": "....#..#...#........",
+    "places": {
+      "0": [
+        "Werkhof",
+        "Der Rückweg führt durch Günthers Hoftor."
+      ],
+      "2": [
+        "Wachsteg",
+        "Veit steht auf einem Steg. Das Wasser reicht bis an seine Stiefel."
+      ],
+      "6": [
+        "Winde",
+        "Die Winde ächzt. Das Schütz hält den Bach vor der Dorfmauer auf."
+      ],
+      "9": [
+        "Gerätekiste",
+        "Unter nassem Tauwerk liegt ein Satz Ersatzbolzen."
+      ],
+      "14": [
+        "Wasserstollen",
+        "Unter dem Gitter kratzen Krallen über den Stein."
+      ],
+      "17": [
+        "Unterlauf",
+        "An den Steinen siehst du, wie tief das Wasser normalerweise steht."
+      ]
+    }
+  },
+  "encounter": [
+    {
+      "name": "Nekromant",
+      "side": "party",
+      "hp": 10,
+      "x": 1,
+      "range": 3,
+      "damage": 3
+    },
+    {
+      "name": "Knochen-Klaus",
+      "side": "party",
+      "hp": 13,
+      "x": 2,
+      "range": 1,
+      "damage": 4
+    },
+    {
+      "name": "Günther",
+      "sprite": "gunther",
+      "side": "party",
+      "hp": 16,
+      "x": 0,
+      "range": 4,
+      "damage": 4,
+      "attackName": "Glutwurf"
+    },
+    {
+      "name": "Grabenkriecher",
+      "sprite": "beisser",
+      "side": "enemy",
+      "hp": 12,
+      "x": 4,
+      "range": 1,
+      "damage": 3
+    },
+    {
+      "name": "Schleusenassel",
+      "sprite": "assel",
+      "side": "enemy",
+      "hp": 10,
+      "x": 6,
+      "range": 2,
+      "damage": 2
+    }
+  ]
+}

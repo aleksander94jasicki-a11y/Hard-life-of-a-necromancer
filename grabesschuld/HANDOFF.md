@@ -19,3 +19,13 @@ Bestanden am 6. Dezember 2026 mit Chromium über die ausgelieferte RUN.html bei 
 ## Nächster kleiner Schritt
 
 Spieltest des Werkhofs, besonders Orientierung und Günthers Reichweite. Anschließend die auffälligste Rückmeldung bearbeiten.
+
+## Die alte Schleuse
+
+Nach dem Werkhofkampf ist die Schleuse vom Schlussbild und später vom Hoftor aus erreichbar. Die Region verwendet content/core/schleuse.json und src/application/schleuse.js. Das optionale Feld sluice speichert Freigabe, Ersatzbolzen, Reparatur und Lösungsweg. Das optionale Feld region wählt die aktive Karte. Der bestehende Spielstandschlüssel und Version 1 bleiben gültig.
+
+Die Reparatur öffnet einen begehbaren Steg. Der Lieferschein erspart die Suche nach Bolzen. Nach einem Diebstahl verlangt Veit die Ersatzteile, und eine erfolgreiche Reparatur verbessert den Ruf von −10 auf −5. Glutkern und Mooskern lösen die Winde auf unterschiedliche Weise. Der rundenbasierte Kampf unter dem Gitter verwendet Günthers bereits gewählte Fähigkeit. Nach dem Sieg öffnet sich der Stollen und der Dienstweg bleibt gesperrt. Ein verlorener Kampf erlaubt Wiederholung oder Rückkehr an die Oberfläche. Ausgang und Kartenänderung überleben die Rückreise zum Werkhof und erneutes Laden.
+
+Der neue Durchlauf nutzt die vorhandene Kampfoberfläche und erfordert keine Änderung am Kampfsystem. Reisenden erklärt Veit den zuständigen nächsten Handgriff. Der Steg und das offene Gitter zeigen den dauerhaften Unterschied unmittelbar auf der Karte. Als nächster kleiner Schritt bietet sich ein erster Rückkehrort am Turm an, an dem die Wache auf die gewählte Lösung reagiert.
+
+Die Chromium-Prüfung in tests/sluice.py verwendet bestehende Werkhof-Abschlussspielstände und läuft auf 390 und 1280 Pixeln. Sie prüft Reparatur mit beiden Kernen, Diebstahl und Lieferschein, Stollensieg und Niederlage mit Rückkehr, sichtbare Kartenänderungen, Regionswechsel und Neuladen. tests/browser.py deckt die vorherigen Kapitel und einen älteren Friedhofsabschlussspielstand ab.

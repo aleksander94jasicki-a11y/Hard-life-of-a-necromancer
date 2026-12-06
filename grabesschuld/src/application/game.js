@@ -14,13 +14,17 @@ function update(){
   if(!playing) render();
 }
 function objective(){
+  if(state.region==='schleuse')return Schleuse.goal();
   if(state.yard)return Werkhof.goal(state.yard);
   if(state.finished) return 'Abgeschlossen · Ein Körper mit Vergangenheit';
   if(state.won) return 'Bring Emil zurück zu Marta am Dorftor.';
   if(state.flags[stolen] || state.flags[promised]) return 'Befreie Emil aus dem Beinhaus.';
   return 'Finde Marta am Dorftor. Klaus braucht einen Körper für Günthers Werkbank.';
 }
-function currentMap(){return state.yard?Werkhof.content.map:map;}
+function currentMap(){
+  if(state.region==='schleuse')return Schleuse.map();
+  return state.yard?Werkhof.content.map:map;
+}
 function arrive(p){
   const map=currentMap();
   if(!Rules.route(map,state.pos,p)) return;
@@ -61,6 +65,7 @@ function drawMap(map){
     if(tile==='#')return;
     if(!state.yard && i===4)sprite(b,'marta');
     if(state.yard && i===19 && !state.yard.won)sprite(b,'gunther');
+    if(state.region==='schleuse' && i===2)sprite(b,'veit');
     if(i===state.pos){sprite(b,'klaus');sprite(b,'necromancer');if(state.yard?.won)sprite(b,'gunther');}
     el('span',place,b);
     b.setAttribute('aria-label',place+' · Feld '+(i+1)); b.classList.toggle('landmark', Boolean(map.places[i])); if(i===state.pos){b.classList.add('here');b.setAttribute('aria-current','location');}
@@ -153,6 +158,7 @@ function takeTurn(kind,target){
   if(frames.length){playing=true;void replay(frames);}
 }
 function combat(){
+  if(state.region==='schleuse' && state.fight.result){Schleuse.battleResult();return;}
   const f=state.fight;
   if(f.result){
     el('h2',f.result==='win'?(state.yard?'Die Esse wird still':'Das Beinhaus schweigt'):'Die Laterne erlischt');
@@ -164,7 +170,7 @@ function combat(){
     });return;
   }
   const u=f.team[f.turn];
-  el('h2',state.yard?'Unter der Esse':'Im Beinhaus');el('p','Runde '+f.round+' · '+u.name+' am Zug · '+u.ap+' AP');
+  el('h2',state.region==='schleuse'?'Im Wasserstollen':state.yard?'Unter der Esse':'Im Beinhaus');el('p','Runde '+f.round+' · '+u.name+' am Zug · '+u.ap+' AP');
   drawLane(f.team,u);
   el('p',f.log,scene,'story');el('p','A/D: Schritt für 1 AP · Angriff 2 AP · Reichweite '+u.range+' Felder · Schaden '+u.damage+' LP',scene,'hint');
   function action(label,kind,target){
@@ -183,11 +189,12 @@ function render(){
   scene.replaceChildren(); showParty();
   scene.dataset.view=state.fight?'battle':state.node?'dialogue':(state.finished && !state.yard || state.yard?.won && !state.yard.exploring)?'ending':'explore';
   if(state.fight)combat();
+  else if(state.region==='schleuse')Schleuse.scene();
   else if(state.yard)Werkhof.scene();
   else if(state.finished){portrait(scene,'emil','Emil');el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');button('Weiter zu Günthers Werkhof',Werkhof.start);}
   else if(state.node)talk();else explore();
   document.querySelector('#objective').textContent=objective();
-  document.querySelector('#ledger').textContent=state.yard?Werkhof.ledger():state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
+  document.querySelector('#ledger').textContent=state.region==='schleuse'?Schleuse.ledger():state.yard?Werkhof.ledger():state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
   document.querySelector('#save').textContent=storageOK?'Fortschritt wird in diesem Browser gespeichert.':'Browser-Speicher nicht verfügbar. Fortschritt gilt für diese Sitzung.';
 }
 document.addEventListener('keydown',event=>{

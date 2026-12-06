@@ -32,7 +32,21 @@ const PixelTiles = (() => {
     }
     if(blocked){tree(11,7);tree(32,1);tree(23,19);return;}
     const place=map.places[index]?.[0];
-    if(place==='Esse'){
+    if(['Wachsteg','Schleusensteg','Unterlauf','Wasserstollen','Freier Stollen'].includes(place)){
+      box(0,7,48,16,'#31586b');
+      for(let i=0;i<14;i++)box(rand(46),8+rand(14),2,1,'#527c8e');
+      if(place==='Wasserstollen'||place==='Freier Stollen'){
+        box(13,5,23,21,ink);box(16,8,17,15,shadow);
+        if(place==='Wasserstollen')for(let x=17;x<33;x+=4)box(x,7,2,16,light);
+      }else if(place!=='Unterlauf'){
+        box(3,12,42,8,wood);
+        for(let x=4;x<45;x+=5)box(x,12,1,8,'#a48157');
+      }
+    }else if(place==='Winde'||place==='Gerätekiste'){
+      box(13,10,24,16,shadow);box(15,11,20,13,wood);
+      box(15,12,20,2,gold);box(23,17,4,4,stone);
+      if(place==='Winde'){box(17,4,3,14,stone);box(17,4,12,3,stone);}
+    }else if(place==='Esse'){
       box(9,10,27,19,ink); box(11,12,23,14,stone);box(15,17,14,8,'#ce6943');box(18,19,8,6,gold);box(26,3,7,10,shadow);
     }else if(place==='Werkbank'){
       box(4,17,39,7,wood);box(7,24,4,8,ink);box(36,24,4,8,ink);box(7,14,8,3,stone);

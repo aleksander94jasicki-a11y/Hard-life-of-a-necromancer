@@ -47,3 +47,11 @@ Nächster kleiner Schritt ist eine konkrete Verwendung des Leuchtfeuers beziehun
 Die Karten verwenden jetzt src/presentation/voxel.js. Ein fester isometrischer Projektionswinkel zeichnet Gelände, Bauwerke, Pflanzen und Figuren aus Original-Quadern auf Canvas. Die logischen Felder, Tastaturbewegung und zugänglichen Ortsknöpfe bleiben mit den Spielzuständen verbunden. Porträts und Kampffiguren verwenden dieselben Quader-Figuren und animieren ihre Haltung. Rückkehrorte und die beiden Ausbauten werden mit denselben Modellen dargestellt. Der Blickwinkel ist fest. Eine frei steuerbare Kamera ist ein möglicher späterer Ausbau.
 
 Die Sichtprüfung im Chromium zeigte den ganzen Friedhof mit klaren Gebäudeformen und Gruppenfiguren. Die bisherigen DOM-GIF-Prüfungen für die Gruppe wurden durch die zugängliche Gruppenbeschreibung am aktuellen Feld und die sichtbare Welt-Canvas ersetzt. Die Spielpfade werden weiterhin über Tastatur und Ortsknöpfe geprüft.
+
+## Laufanimation in der Blockwelt
+
+src/domain/rules.js liefert den kürzesten begehbaren Feldweg. src/presentation/voxel.js interpoliert die gültigen Schritte, richtet die Figuren entlang der Route aus und zeichnet alternierende Bein- und Armbewegungen. Die Ankunft erhält einen kräftigeren Rahmen. Die Spiellogik und der gespeicherte Zielort werden bei Eingabe direkt gesetzt. Schnelle Eingaben kürzen die restliche Wiedergabe, ohne Ecken oder Kollisionen zu überspringen. Regionenwechsel, Kampf und Dialog löschen den Bewegungspuffer. Die Systemeinstellung für reduzierte Bewegung schaltet die Animation ab.
+
+tests/walking.py prüft WASD, gehaltene Tasten, Hindernisse, mehrteilige Klickpfade, E während des Weges, Kampfbeginn, Neuladen, Touch und reduzierte Bewegung. tests/tower.py prüft Regionswechsel und einen älteren Abschluss. tests/browser.py deckt Friedhof und Werkhof ab. Die Animation gilt für die Erkundung. Kampfschritte verwenden weiterhin ihre vorhandene Darstellung.
+
+Als nächster kleiner visueller Schritt bietet sich eine klarere Ausleuchtung der aktuellen Region an, etwa warmes Licht an Gruft und Esse.

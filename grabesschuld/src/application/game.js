@@ -9,6 +9,8 @@ function el(tag,text,parent=scene,cls=''){
 }
 function button(label,fn,parent=scene){const b=el('button',label,parent); b.onclick=()=>{fn(); update();}; return b;}
 let playing=false;
+const walk=VoxelWorld.walk();
+let movementScene;
 function update(){
   if(storageOK) try{writeSave(state);}catch{storageOK=false;}
   if(!playing) render();
@@ -27,9 +29,11 @@ function currentMap(){
   if(state.region==='schleuse')return Schleuse.map();
   return state.yard?Werkhof.content.map:map;
 }
-function arrive(p){
+function arrive(p,repeated=false){
   const map=currentMap();
-  if(!Rules.route(map,state.pos,p)) return;
+  const path=Rules.route(map,state.pos,p);
+  if(!path)return;
+  walk.move(path,map.width,repeated);
   state.pos=p; state.note=map.places[p]?.[1] || 'Feuchter Kies knirscht unter euren Schuhen.';
 }
 function sprite(parent,key) {
@@ -66,7 +70,7 @@ function drawMap(map){
     el('span',place,b);
     b.setAttribute('aria-label',place+' · Feld '+(i+1)); b.classList.toggle('landmark', Boolean(map.places[i])); if(i===state.pos){b.classList.add('here');b.setAttribute('aria-current','location');b.setAttribute('aria-description',state.yard?.won?'Nekromant, Knochen-Klaus und Günther':'Nekromant und Knochen-Klaus');}
   });
-  VoxelWorld.mount(grid,map,state);
+  VoxelWorld.mount(grid,map,state,walk);
 }
 function cemeteryActions(){
   el('p',state.note,scene,'story');
@@ -185,6 +189,11 @@ function combat(){
 function render(){
   scene.replaceChildren(); showParty();
   scene.dataset.view=state.fight?'battle':state.node?'dialogue':(state.finished && !state.yard || state.yard?.won && !state.yard.exploring)?'ending':'explore';
+  const currentScene=scene.dataset.view+' / '+(state.region || (state.yard?'werkhof':'friedhof'));
+  if(movementScene!==currentScene){
+    walk.reset();
+    movementScene=currentScene;
+  }
   if(state.fight)combat();
   else if(state.region==='turmhof')Turmhof.scene();
   else if(state.region==='schleuse')Schleuse.scene();
@@ -213,7 +222,7 @@ document.addEventListener('keydown',event=>{
   const [dx,dy]=dirs[key],col=state.pos%map.width+dx,row=Math.floor(state.pos/map.width)+dy;
   const to=row*map.width+col;
   if(col<0 || col>=map.width || row<0 || to>=map.tiles.length || map.tiles[to]==='#')return;
-  arrive(to);update();
+  arrive(to,event.repeat);update();
 });
-document.querySelector('#restart').onclick=()=>{if(!playing && confirm('Gespeicherten Fortschritt durch eine neue Episode ersetzen?')){state=Rules.fresh(chapter);storageOK=true;update();}};
+document.querySelector('#restart').onclick=()=>{if(!playing && confirm('Gespeicherten Fortschritt durch eine neue Episode ersetzen?')){state=Rules.fresh(chapter);walk.reset();storageOK=true;update();}};
 render();

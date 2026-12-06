@@ -40,3 +40,7 @@ healerFight.team[1].x=2;
 assert(rules.act(healerFight,'heal',1));
 assert.equal(healerFight.turn,1);
 console.log('PASS healing: AP, team, health cap, range and fallen allies');
+
+// A click past the blocked top-row tile must follow the corridor around it.
+assert.deepEqual(rules.route(chapter.map,2,4),[2,7,8,9,4]);
+assert.equal(rules.route(chapter.map,2,3),null);

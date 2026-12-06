@@ -12,16 +12,23 @@ const Rules = (() => {
     state.node=choice.next || null;
   }
   function route(map,start,end) {
-    const queue=[start], visited=new Set(queue);
-    while(queue.length){
-      const p=queue.shift(); if(p===end) return true;
-      for(const n of [p-1,p+1,p-map.width,p+map.width]){
-        if(n<0 || n>=map.tiles.length || visited.has(n) || map.tiles[n]==='#') continue;
-        if(Math.abs(n%map.width-p%map.width)+Math.abs(Math.floor(n/map.width)-Math.floor(p/map.width))!==1) continue;
-        visited.add(n); queue.push(n);
+    const queue=[start], previous=new Map([[start,null]]);
+    for(let i=0;i<queue.length;i++){
+      const position=queue[i];
+      if(position===end){
+        const path=[];
+        for(let tile=end;tile!==null;tile=previous.get(tile))path.push(tile);
+        return path.reverse();
+      }
+      for(const next of [position-1,position+1,position-map.width,position+map.width]){
+        if(next<0 || next>=map.tiles.length || previous.has(next) || map.tiles[next]==='#')continue;
+        const distance=Math.abs(next%map.width-position%map.width)+Math.abs(Math.floor(next/map.width)-Math.floor(position/map.width));
+        if(distance!==1)continue;
+        previous.set(next,position);
+        queue.push(next);
       }
     }
-    return false;
+    return null;
   }
   function battle(spec) {
     return {team:spec.map(unit=>({...unit, maxHp:unit.hp, ap:4})),turn:0,round:1,result:null,log:'Unter den Platten kratzt etwas.'};

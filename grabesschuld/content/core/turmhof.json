@@ -1,0 +1,43 @@
+{
+  "id": "core.chapter.turmhof",
+  "flags": {},
+  "characters": [],
+  "factions": [],
+  "quests": [
+    {
+      "id": "core.quest.homecoming",
+      "name": "Ein Licht im Turmhof",
+      "states": [
+        "active",
+        "resolved"
+      ]
+    }
+  ],
+  "dialogues": [],
+  "map": {
+    "width": 5,
+    "tiles": "......#.#........#..",
+    "places": {
+      "0": [
+        "Turmtor",
+        "Die Wache hat ihr Buch bereits aufgeschlagen."
+      ],
+      "4": [
+        "Seitendurchlass",
+        "Neben dem alten Ablauf liegt Treibgut vom Bach."
+      ],
+      "12": [
+        "Arbeitstisch",
+        "Klaus hat Werkzeug sortiert. Nach Lautstärke."
+      ],
+      "15": [
+        "Regenbeet",
+        "Ein leeres Beet liegt unter einer gebrochenen Rinne."
+      ],
+      "19": [
+        "Turmdach",
+        "Die Laternenhalterung klappert im Wind."
+      ]
+    }
+  }
+}

@@ -14,6 +14,7 @@ function update(){
   if(!playing) render();
 }
 function objective(){
+  if(state.region==='turmhof')return Turmhof.goal();
   if(state.region==='schleuse')return Schleuse.goal();
   if(state.yard)return Werkhof.goal(state.yard);
   if(state.finished) return 'Abgeschlossen · Ein Körper mit Vergangenheit';
@@ -22,6 +23,7 @@ function objective(){
   return 'Finde Marta am Dorftor. Klaus braucht einen Körper für Günthers Werkbank.';
 }
 function currentMap(){
+  if(state.region==='turmhof')return Turmhof.map();
   if(state.region==='schleuse')return Schleuse.map();
   return state.yard?Werkhof.content.map:map;
 }
@@ -65,6 +67,7 @@ function drawMap(map){
     if(tile==='#')return;
     if(!state.yard && i===4)sprite(b,'marta');
     if(state.yard && i===19 && !state.yard.won)sprite(b,'gunther');
+    if(state.region==='turmhof' && i===0)sprite(b,'veit');
     if(state.region==='schleuse' && i===2)sprite(b,'veit');
     if(i===state.pos){sprite(b,'klaus');sprite(b,'necromancer');if(state.yard?.won)sprite(b,'gunther');}
     el('span',place,b);
@@ -189,12 +192,13 @@ function render(){
   scene.replaceChildren(); showParty();
   scene.dataset.view=state.fight?'battle':state.node?'dialogue':(state.finished && !state.yard || state.yard?.won && !state.yard.exploring)?'ending':'explore';
   if(state.fight)combat();
+  else if(state.region==='turmhof')Turmhof.scene();
   else if(state.region==='schleuse')Schleuse.scene();
   else if(state.yard)Werkhof.scene();
   else if(state.finished){portrait(scene,'emil','Emil');el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');button('Weiter zu Günthers Werkhof',Werkhof.start);}
   else if(state.node)talk();else explore();
   document.querySelector('#objective').textContent=objective();
-  document.querySelector('#ledger').textContent=state.region==='schleuse'?Schleuse.ledger():state.yard?Werkhof.ledger():state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
+  document.querySelector('#ledger').textContent=state.region==='turmhof'?Turmhof.ledger():state.region==='schleuse'?Schleuse.ledger():state.yard?Werkhof.ledger():state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
   document.querySelector('#save').textContent=storageOK?'Fortschritt wird in diesem Browser gespeichert.':'Browser-Speicher nicht verfügbar. Fortschritt gilt für diese Sitzung.';
 }
 document.addEventListener('keydown',event=>{

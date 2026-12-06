@@ -32,7 +32,20 @@ const PixelTiles = (() => {
     }
     if(blocked){tree(11,7);tree(32,1);tree(23,19);return;}
     const place=map.places[index]?.[0];
-    if(['Wachsteg','Schleusensteg','Unterlauf','Wasserstollen','Freier Stollen'].includes(place)){
+    if(place==='Turmdach'||place==='Leuchtfeuer'){
+      box(9,2,28,28,shadow);box(11,3,24,25,stone);
+      for(let y=6;y<28;y+=6)box(12,y,22,1,light);
+      box(19,9,8,12,ink);box(21,10,4,10,place==='Leuchtfeuer'?gold:shadow);
+      box(7,0,7,5,stone);box(20,0,7,5,stone);box(32,0,7,5,stone);
+    }else if(place==='Regenbeet'||place==='Grünes Regenbeet'){
+      box(5,9,38,20,wood);box(7,11,34,16,'#524d3e');
+      if(place==='Grünes Regenbeet')for(let x=10;x<39;x+=7){box(x,16,2,8,'#76a96b');box(x-2,15,6,3,'#9ac078');}
+      box(4,4,4,13,stone);
+    }else if(place==='Arbeitstisch'){
+      box(5,16,37,7,wood);box(8,23,4,7,ink);box(34,23,4,7,ink);box(13,13,10,3,stone);
+    }else if(place==='Turmtor'||place==='Seitendurchlass'){
+      box(5,5,37,24,shadow);box(8,7,31,20,stone);box(18,11,12,18,ink);
+    }else if(['Wachsteg','Schleusensteg','Unterlauf','Wasserstollen','Freier Stollen'].includes(place)){
       box(0,7,48,16,'#31586b');
       for(let i=0;i<14;i++)box(rand(46),8+rand(14),2,1,'#527c8e');
       if(place==='Wasserstollen'||place==='Freier Stollen'){

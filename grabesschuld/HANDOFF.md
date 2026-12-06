@@ -29,3 +29,15 @@ Die Reparatur öffnet einen begehbaren Steg. Der Lieferschein erspart die Suche 
 Der neue Durchlauf nutzt die vorhandene Kampfoberfläche und erfordert keine Änderung am Kampfsystem. Reisenden erklärt Veit den zuständigen nächsten Handgriff. Der Steg und das offene Gitter zeigen den dauerhaften Unterschied unmittelbar auf der Karte. Als nächster kleiner Schritt bietet sich ein erster Rückkehrort am Turm an, an dem die Wache auf die gewählte Lösung reagiert.
 
 Die Chromium-Prüfung in tests/sluice.py verwendet bestehende Werkhof-Abschlussspielstände und läuft auf 390 und 1280 Pixeln. Sie prüft Reparatur mit beiden Kernen, Diebstahl und Lieferschein, Stollensieg und Niederlage mit Rückkehr, sichtbare Kartenänderungen, Regionswechsel und Neuladen. tests/browser.py deckt die vorherigen Kapitel und einen älteren Friedhofsabschlussspielstand ab.
+
+## Turmhof als Rückkehrort
+
+Nach Abschluss der Schleuse führt „Zum Turmhof aufbrechen“ in die neue Region. content/core/turmhof.json enthält Karte und Quest, src/application/turmhof.js die Rückkehrszene. Das optionale Feld tower speichert den übernommenen Lösungsweg, die einmalig erhaltenen Materialien, Vorbereitung und Ausbau. Bestehende Schleusenabschlüsse benötigen keine Migration.
+
+Nach Reparatur übergibt die Turmwache Veits Laterne. Nach dem Stollenkampf erinnert sie an den gesperrten Dienstweg, während am Seitendurchlass ein Filter geborgen werden kann. Beide Materialien werden am Arbeitstisch vorbereitet. Auf dem Turmdach entsteht ein sichtbares Leuchtfeuer oder am Regenbeet eine bewässerte Pflanzung. Beide erlauben eigene Gespräche und erhalten ihren Zustand nach Rückreise und Neuladen.
+
+Selbstbewertung. Die Belohnungen sind im Hof sichtbar und durch wiederholbare Gespräche erkundbar. Der Ausbau ist auf jeweils eine feste Verbesserung begrenzt. Eine frei gestaltbare Heimatbasis kann darauf aufbauen. Ein versehentlicher Druck auf E löst keine Rückreise aus. Die Wache verwendet die vorhandene originale Pixel-Figur.
+
+tests/tower.py prüft beide tatsächlichen Schleusenausgänge bis zur Heimkehr, fehlende Materialien, Ausbau, Figurenreaktionen, Regionswechsel und Neuladen bei 390 und 1280 Pixeln. Zusätzlich wird ein älterer Schleusenabschluss ohne tower-Feld geladen. Die bisherigen Kapitel werden mit tests/browser.py geprüft.
+
+Nächster kleiner Schritt ist eine konkrete Verwendung des Leuchtfeuers beziehungsweise des Regenbeets bei einer neuen Besucherbegegnung am Turm.

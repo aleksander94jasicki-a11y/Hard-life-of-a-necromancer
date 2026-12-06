@@ -85,13 +85,17 @@ def play(page, route, theft, heart):
     expect(page.locator('#objective')).to_contain_text('Abgeschlossen')
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
 
-with sync_playwright() as pw:
-    browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_BIN'), args=['--no-sandbox'])
-    for route, theft, heart in [('repair',False,'ember'),('repair',True,'moss'),('tunnel',True,'ember')]:
-        page = browser.new_page(viewport={'width':390 if theft else 1280,'height':800}, reduced_motion='reduce')
-        errors=[]
-        page.on('pageerror',lambda error: errors.append(str(error)))
-        play(page,route,theft,heart)
-        assert not errors,errors
-        page.close()
-        print('PASS',route,theft,heart)
+def main():
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_BIN'), args=['--no-sandbox'])
+        for route, theft, heart in [('repair',False,'ember'),('repair',True,'moss'),('tunnel',True,'ember')]:
+            page = browser.new_page(viewport={'width':390 if theft else 1280,'height':800}, reduced_motion='reduce')
+            errors=[]
+            page.on('pageerror',lambda error: errors.append(str(error)))
+            play(page,route,theft,heart)
+            assert not errors,errors
+            page.close()
+            print('PASS',route,theft,heart)
+
+if __name__ == '__main__':
+    main()

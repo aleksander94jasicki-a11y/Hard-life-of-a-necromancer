@@ -120,6 +120,7 @@ const Schleuse = {
       state.note = 'Hinter euch hört ihr den Bach an der Dorfmauer.';
     });
     if (gate.route) {
+      button('Zum Turmhof aufbrechen', () => Turmhof.enter());
       if (state.pos === 2) button('Mit Veit sprechen', () => {
         state.note = gate.route === 'repair'
           ? 'Veit streicht mit dem Finger über das Wachbuch. „Euer Name steht jetzt unter Helfern.“'

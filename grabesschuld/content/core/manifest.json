@@ -6,6 +6,7 @@
   "files": [
     "chapter01.json",
     "werkhof.json",
-    "schleuse.json"
+    "schleuse.json",
+    "turmhof.json"
   ]
 }

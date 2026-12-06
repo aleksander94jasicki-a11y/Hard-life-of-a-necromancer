@@ -8,8 +8,10 @@ Nach Emils Rückkehr erscheint „Weiter zu Günthers Werkhof“. Dort wirken Ma
 
 Nach dem Werkhofkampf liegt die alte Schleuse hinter dem Hoftor. Der Wachmann reagiert auf Lieferschein oder Steckbrief. Mit Günther kannst du die Winde reparieren oder den Wasserstollen freikämpfen.
 
+Nach Abschluss der Schleuse führt „Zum Turmhof aufbrechen“ zur Heimatbasis. Veits Laterne oder ein geborgener Wasserfilter lassen sich am Arbeitstisch vorbereiten und als Leuchtfeuer beziehungsweise Regenbeet einbauen.
+
 ## Entwicklung
 
 Dialoge, Begegnung und Karte stehen in `content/core/chapter01.json` sowie in `content/core/werkhof.json` und `content/core/schleuse.json`. Nach Änderungen `python tools/bundle.py` ausführen und die generierte `src/content.js` mit einchecken. Danach `python tools/standalone.py` ausführen, um die eigenständige `RUN.html` im übergeordneten Ordner zu erzeugen. Die Spiellogik steht in `src/domain/rules.js`, der Szenenablauf in `src/application/game.js`, der Browserspeicher in `src/persistence/save.js`.
 
-Prüfen mit `python tools/validate.py`, `python tools/test_content.py`, `node tests/rules.cjs` sowie mit `python tests/browser.py` und `python tests/sluice.py`. Der Browsertest benötigt Python mit Playwright und dessen Chromium oder einen Chromium-Pfad in der Umgebungsvariablen CHROMIUM_BIN. Ein ZIP als Argument prüft den entpackten Lieferstand. `python tools/checkpoint.py` erstellt und verifiziert das ZIP.
+Prüfen mit `python tools/validate.py`, `python tools/test_content.py`, `node tests/rules.cjs` sowie mit `python tests/browser.py` , `python tests/sluice.py` und `python tests/tower.py`. Der Browsertest benötigt Python mit Playwright und dessen Chromium oder einen Chromium-Pfad in der Umgebungsvariablen CHROMIUM_BIN. Ein ZIP als Argument prüft den entpackten Lieferstand. `python tools/checkpoint.py` erstellt und verifiziert das ZIP.

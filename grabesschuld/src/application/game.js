@@ -14,12 +14,15 @@ function update(){
   if(!playing) render();
 }
 function objective(){
+  if(state.yard)return Werkhof.goal(state.yard);
   if(state.finished) return 'Abgeschlossen · Ein Körper mit Vergangenheit';
   if(state.won) return 'Bring Emil zurück zu Marta am Dorftor.';
   if(state.flags[stolen] || state.flags[promised]) return 'Befreie Emil aus dem Beinhaus.';
   return 'Finde Marta am Dorftor. Klaus braucht einen Körper für Günthers Werkbank.';
 }
+function currentMap(){return state.yard?Werkhof.content.map:map;}
 function arrive(p){
+  const map=currentMap();
   if(!Rules.route(map,state.pos,p)) return;
   state.pos=p; state.note=map.places[p]?.[1] || 'Feuchter Kies knirscht unter euren Schuhen.';
 }
@@ -37,12 +40,17 @@ function showParty() {
   party.replaceChildren();
   portrait(party, 'necromancer', 'Nekromant');
   portrait(party, 'klaus', 'Knochen-Klaus');
+  if(state.yard?.heart)portrait(party,'gunther','Günther');
   if (state.fight && !state.fight.result) {
     party.children[state.fight.turn]?.classList.add('current');
   }
 }
 function explore(){
   el('h2','Am Friedhofstor'); el('p','W A S D zum Gehen · E zum Ansprechen oder Öffnen.',scene,'hint');
+  drawMap(map);
+  cemeteryActions();
+}
+function drawMap(map){
   const grid=el('div','',scene,'map');
   [...map.tiles].forEach((tile,i)=>{
     const place=map.places[i]?.[0] || 'Weg';
@@ -51,11 +59,14 @@ function explore(){
     ground.setAttribute('aria-hidden','true');
     PixelTiles.paint(ground,map,i);
     if(tile==='#')return;
-    if(i===4)sprite(b,'marta');
-    if(i===state.pos){sprite(b,'klaus');sprite(b,'necromancer');}
+    if(!state.yard && i===4)sprite(b,'marta');
+    if(state.yard && i===19 && !state.yard.won)sprite(b,'gunther');
+    if(i===state.pos){sprite(b,'klaus');sprite(b,'necromancer');if(state.yard?.won)sprite(b,'gunther');}
     el('span',place,b);
     b.setAttribute('aria-label',place+' · Feld '+(i+1)); b.classList.toggle('landmark', Boolean(map.places[i])); if(i===state.pos){b.classList.add('here');b.setAttribute('aria-current','location');}
   });
+}
+function cemeteryActions(){
   el('p',state.note,scene,'story');
   if(state.pos===4){
     button('Mit Marta sprechen',()=>{
@@ -89,7 +100,7 @@ function drawLane(team,u,fallen=null,lane=el('div','',scene,'lane')){
     const cell=el('span','',lane,a===u?'active':a?.side || '');
     if(a){
       const look={'Nekromant':'necromancer','Knochen-Klaus':'klaus','Kalkbeißer':'beisser','Kluftassel':'assel'};
-      sprite(cell,look[a.name]);
+      sprite(cell,a.sprite || look[a.name]);
       el('small',a.name+' · '+a.hp+' LP',cell);
     }
 
@@ -103,7 +114,7 @@ async function replay(frames){
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
   try {
     for(const frame of frames){
-      const actor=frame.team[frame.actor],victim=frame.action==='hit'?frame.team[frame.target]:null;
+      const actor=frame.team[frame.actor],victim=['hit','heal'].includes(frame.action)?frame.team[frame.target]:null;
       drawLane(frame.team,actor,victim?.hp===0?victim:null,lane);
       log.textContent=frame.log;
       if(reduced)continue;
@@ -114,8 +125,12 @@ async function replay(frames){
       }
       const target=lane.children[victim.x].querySelector('.sprite');
       const dx=target.getBoundingClientRect().x-source.getBoundingClientRect().x;
-      if(actor.name==='Nekromant'){
-        const spark=el('i','',lane.children[actor.x],'grave-spark');
+      if(frame.action==='heal'){
+        await target.animate([{filter:'drop-shadow(0 0 0 #83d6a5)'},{filter:'drop-shadow(0 0 10px #83d6a5) brightness(1.6)'},{filter:'none'}],{duration:420}).finished;
+        continue;
+      }
+      if(actor.name==='Nekromant' || actor.attackName==='Glutwurf'){
+        const spark=el('i','',lane.children[actor.x],'grave-spark'+(actor.attackName==='Glutwurf'?' ember-spark':''));
         await spark.animate([{transform:'translateX(0)'},{transform:'translateX('+dx+'px)'}],{duration:230}).finished;
         spark.remove();
       }else{
@@ -140,15 +155,16 @@ function takeTurn(kind,target){
 function combat(){
   const f=state.fight;
   if(f.result){
-    el('h2',f.result==='win'?'Das Beinhaus schweigt':'Die Laterne erlischt');
-    el('p',f.result==='win'?'Emil zieht die Knie unter dem Schubkarren hervor. „Darf ich jetzt kündigen?“':'Klaus fällt auseinander. Sein Kiefer klappert noch einmal: „Zweiter Versuch?“',scene,'story');
-    button(f.result==='win'?'Emil mitnehmen':'Kampf erneut beginnen',()=>{
-      if(f.result==='loss')state.fight=Rules.battle(chapter.encounter);
+    el('h2',f.result==='win'?(state.yard?'Die Esse wird still':'Das Beinhaus schweigt'):'Die Laterne erlischt');
+    el('p',f.result==='win' && state.yard?'Der letzte Käfer rollt ins Aschebett. Günther hält die Werkbank fest, als könnte sie sich noch einmal bewegen.':f.result==='win'?'Emil zieht die Knie unter dem Schubkarren hervor. „Darf ich jetzt kündigen?“':'Klaus fällt auseinander. Sein Kiefer klappert noch einmal: „Zweiter Versuch?“',scene,'story');
+    button(f.result==='win'?(state.yard?'Mit Günther zurück zur Werkbank':'Emil mitnehmen'):'Kampf erneut beginnen',()=>{
+      if(f.result==='loss')state.fight=Rules.battle(state.yard?Werkhof.encounter():chapter.encounter);
+      else if(state.yard){state.yard.won=true;state.fight=null;state.pos=19;state.quests['core.quest.heart']='resolved';}
       else{state.won=true;state.fight=null;state.note='Emil stützt sich auf Klaus. Gemeinsam könnt ihr zu Marta zurückkehren.';}
     });return;
   }
   const u=f.team[f.turn];
-  el('h2','Im Beinhaus');el('p','Runde '+f.round+' · '+u.name+' am Zug · '+u.ap+' AP');
+  el('h2',state.yard?'Unter der Esse':'Im Beinhaus');el('p','Runde '+f.round+' · '+u.name+' am Zug · '+u.ap+' AP');
   drawLane(f.team,u);
   el('p',f.log,scene,'story');el('p','A/D: Schritt für 1 AP · Angriff 2 AP · Reichweite '+u.range+' Felder · Schaden '+u.damage+' LP',scene,'hint');
   function action(label,kind,target){
@@ -156,22 +172,29 @@ function combat(){
     const b=button(label,()=>takeTurn(kind,target));b.disabled=!possible; if(!possible)b.title='Prüfe Reichweite, freie Felder und verbleibende AP.';
   }
   action('← Schritt','step',u.x-1);action('Schritt →','step',u.x+1);
-  f.team.forEach((a,i)=>{if(a.side==='enemy' && a.hp>0)action((u.range>1?'Grabfunke':'Spatenhieb')+' gegen '+a.name,'hit',i);});
+  f.team.forEach((a,i)=>{if(a.side==='enemy' && a.hp>0)action((u.attackName || (u.range>1?'Grabfunke':'Spatenhieb'))+' gegen '+a.name,'hit',i);});
+  if(u.heal)f.team.forEach((ally,i)=>{
+    if(ally.side==='party' && ally.hp>0)action('Mooshand · '+ally.name+' heilen','heal',i);
+  });
+  if(u.heal)el('p','Mooshand: bis zu '+u.heal+' LP für 2 AP · Reichweite '+u.healRange+' Felder',scene,'hint');
   action('Zug beenden','end');
 }
 function render(){
   scene.replaceChildren(); showParty();
-  scene.dataset.view=state.finished?'ending':state.fight?'battle':state.node?'dialogue':'explore';
-  if(state.finished){portrait(scene,'emil','Emil');el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');}
-  else if(state.fight)combat();else if(state.node)talk();else explore();
+  scene.dataset.view=state.fight?'battle':state.node?'dialogue':(state.finished && !state.yard || state.yard?.won && !state.yard.exploring)?'ending':'explore';
+  if(state.fight)combat();
+  else if(state.yard)Werkhof.scene();
+  else if(state.finished){portrait(scene,'emil','Emil');el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');button('Weiter zu Günthers Werkhof',Werkhof.start);}
+  else if(state.node)talk();else explore();
   document.querySelector('#objective').textContent=objective();
-  document.querySelector('#ledger').textContent=state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
+  document.querySelector('#ledger').textContent=state.yard?Werkhof.ledger():state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
   document.querySelector('#save').textContent=storageOK?'Fortschritt wird in diesem Browser gespeichert.':'Browser-Speicher nicht verfügbar. Fortschritt gilt für diese Sitzung.';
 }
 document.addEventListener('keydown',event=>{
   if(playing || event.ctrlKey || event.altKey || event.metaKey || event.target.closest('input,textarea,select,[contenteditable=true],details'))return;
   const key=event.key.toLowerCase(),dirs={w:[0,-1],a:[-1,0],s:[0,1],d:[1,0]};
-  if(state.finished || state.node)return;
+  if((state.finished && !state.yard) || (state.yard?.won && !state.yard.exploring) || state.node)return;
+  const map=currentMap();
   if(state.fight){
     if(!state.fight.result && (key==='a'||key==='d') && !event.repeat){
       event.preventDefault();
@@ -179,7 +202,7 @@ document.addEventListener('keydown',event=>{
     }
     return;
   }
-  if(key==='e' && !event.repeat){scene.querySelector(':scope > button')?.click();return;}
+  if(key==='e' && !event.repeat){scene.querySelector(':scope > button:not([data-choice])')?.click();return;}
   if(!dirs[key])return;
   event.preventDefault();
   const [dx,dy]=dirs[key],col=state.pos%map.width+dx,row=Math.floor(state.pos/map.width)+dy;

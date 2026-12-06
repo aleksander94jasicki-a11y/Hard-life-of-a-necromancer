@@ -64,6 +64,61 @@ def play(page, theft):
     page.reload()
     sees('Körper ohne Totenschein' if theft else 'unterschriebenen Totenschein')
 
+    click('Weiter zu Günthers Werkhof')
+    page.keyboard.press('d')
+    expect(page.locator('.here')).to_have_attribute('aria-label','Weg · Feld 2')
+    click('Magazin · Feld 5')
+    page.keyboard.press('e')
+    if theft:
+        sees('Magazinwart schiebt den Riegel')
+        click('Schrottlager · Feld 16')
+        page.keyboard.press('e')
+    click('Esse · Feld 13')
+    page.keyboard.press('e')
+    page.reload()
+    sees('Setze den Kern')
+    click('Werkbank · Feld 20')
+    page.keyboard.press('e')
+    sees('Was sollen diese Hände zuerst lernen?')
+    click('Glutkern · Lasten tragen' if theft else 'Mooskern · Wunden schließen')
+    page.reload()
+    sees('Unter der Esse')
+    if theft:
+        for _ in range(50):
+            if page.get_by_text('Die Laterne erlischt').count(): break
+            click('Zug beenden')
+        sees('Die Laterne erlischt')
+        page.reload()
+        click('Kampf erneut beginnen')
+    used_gunther = False
+    healed = False
+    for _ in range(80):
+        if page.get_by_text('Die Esse wird still').count(): break
+        healing = page.locator('button:enabled').filter(has_text='Mooshand ·')
+        attacks = page.locator('button:enabled').filter(has_text=' gegen ')
+        if not theft and not healed and healing.count():
+            healing.first.click()
+            page.wait_for_function("!document.querySelector('#scene').inert")
+            healed = True
+            page.reload()
+        elif attacks.count():
+            used_gunther |= 'Glutwurf' in attacks.first.inner_text()
+            attacks.first.click()
+            page.wait_for_function("!document.querySelector('#scene').inert")
+        elif page.get_by_role('button',name='Schritt →',exact=True).is_enabled(): click('Schritt →')
+        else: click('Zug beenden')
+    assert used_gunther if theft else healed
+    click('Mit Günther zurück zur Werkbank')
+    page.reload()
+    sees('festgerosteten Kessel' if theft else 'aufgeschürftes Knie')
+    expect(page.locator('#party .actor-gunther')).to_have_count(1)
+    click('Werkhof mit Günther erkunden')
+    page.keyboard.press('a')
+    expect(page.locator('.here')).to_have_attribute('aria-label','Weg · Feld 19')
+    expect(page.locator('.here .actor-gunther')).to_have_count(1)
+    page.reload()
+    sees('Abgeschlossen · Günthers erster Herzschlag')
+
 with TemporaryDirectory() as temp, sync_playwright() as pw:
     root=Path(__file__).resolve().parents[1]
     if len(sys.argv)>1:
@@ -74,9 +129,24 @@ with TemporaryDirectory() as temp, sync_playwright() as pw:
         page=browser.new_page(viewport={'width':390 if theft else 1280,'height':800})
         errors=[]
         page.on('pageerror',lambda error: errors.append(str(error)))
-        page.goto((root/'index.html').as_uri())
+        page.goto(Path(os.environ.get('GAME_ENTRY',root/'index.html')).resolve().as_uri())
         play(page,theft)
         assert not errors,errors
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         page.close()
+    page = browser.new_page()
+    page.goto(Path(os.environ.get('GAME_ENTRY',root/'index.html')).resolve().as_uri())
+    # A completed v1 save from the previous release has no yard state.
+    page.evaluate('''() => localStorage.setItem('hard-to-be-a-necromancer.grabesschuld.v1', JSON.stringify({
+        version:1,pos:4,flags:{'core.flag.body_stolen':false,'core.flag.body_promised':true},
+        reputation:{},quests:{'core.quest.body':'resolved'},node:null,fight:null,
+        won:true,finished:true,note:'Emil ist zurück.'
+    }))''')
+    page.reload()
+    page.get_by_role('button',name='Weiter zu Günthers Werkhof').click()
+    expect(page.get_by_text('Emil gibt dir Martas Lieferschein.',exact=False)).to_be_visible()
+    page.reload()
+    expect(page.locator('.here')).to_have_attribute('aria-label','Hoftor · Feld 1')
+    page.close()
+    print('PASS Werkhof: both inherited routes, both cores, Günther attack/heal, defeat, retry and reload, v1 completion save')
     print('PASS Chromium official file entry: both endings, memory, defeat, retry, AP reload, allies and victory')

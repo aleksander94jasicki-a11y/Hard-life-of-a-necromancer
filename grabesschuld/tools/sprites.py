@@ -34,6 +34,8 @@ def frame(key,k):
   for x in (8,12,16):d.line((x,y-2,x-1,y+3),fill=2)
   d.rectangle((2,y+2,7,y+6),fill=1);d.point((3,y+3),fill=16);d.point((6,y+3),fill=16)
  return im
+faces['gunther']=['....pppppppp....','...pqggqgggqp...','..pqTggqqgTggp..','..pggppggppggp..','..pqpxpggpxpqp..','...pgggqqgggp...','...pqggggggqp...','....pqqppqqp....','.....ppqqpp.....']
+bodies['gunther']=['..pppggggggppp..','.pqTTggqqggTTqp.','pqqTgggxxgggTTqp','pgggpggxxggpgggp','pgggpqggggqpgggp','.pqqppggggppqqp.','..pppqggggqppp..','....pqgppgqp....','....pggppggp....','...pqqqp pqqp...','...ppppp ppppp..']
 for key in [*faces,'beisser','assel']:
  frames=[frame(key,i) for i in range(4)]
  frames[0].save(out/(key+'.gif'),save_all=True,append_images=frames[1:],duration=[420,160,320,180],loop=0,transparency=0,disposal=2,optimize=False)

@@ -2,10 +2,12 @@
 
 Entpacke den gesamten Projektordner und öffne **index.html** in einem aktuellen Desktop-Browser. Das Spiel läuft offline ohne Installation. Lass die entpackten Dateien zusammen. Zum Fortsetzen öffne dieselbe Datei im selben Browserprofil. Browserdaten oder ein anderer Dateipfad können den Spielstand beeinflussen.
 
-Klicke auf freie Felder oder benannte Orte. Am Dorftor kannst du mit Marta sprechen. Im Beinhaus kämpfen der Nekromant und Knochen-Klaus nacheinander mit je vier Aktionspunkten. Ein Schritt kostet einen Punkt, ein Angriff zwei. Die Gegner ziehen automatisch. Unter „Spielstand verwalten“ kannst du nach Bestätigung den anderen Weg beginnen.
+Bewege dich mit WASD und untersuche Orte mit E. Freie Felder und benannte Orte sind zusätzlich anklickbar. Am Dorftor kannst du mit Marta sprechen. Im Beinhaus kämpfen der Nekromant und Knochen-Klaus nacheinander mit je vier Aktionspunkten. Ein Schritt kostet einen Punkt, ein Angriff zwei. Die Gegner ziehen automatisch. Unter „Spielstand verwalten“ kannst du nach Bestätigung den anderen Weg beginnen.
+
+Nach Emils Rückkehr erscheint „Weiter zu Günthers Werkhof“. Dort wirken Martas Lieferschein und der Steckbrief weiter. Baue einen Herzkern, wähle Glutwurf oder Mooshand und kämpfe mit Günther gegen die Käfer unter der Esse. Bestehende Spielstände können an dieser Stelle fortgesetzt werden.
 
 ## Entwicklung
 
-Dialoge, Begegnung und Karte stehen in `content/core/chapter01.json`. Nach Änderungen `python tools/bundle.py` ausführen und die generierte `src/content.js` mit einchecken. Die Spiellogik steht in `src/domain/rules.js`, der Szenenablauf in `src/application/game.js`, der Browserspeicher in `src/persistence/save.js`.
+Dialoge, Begegnung und Karte stehen in `content/core/chapter01.json` und `content/core/werkhof.json`. Nach Änderungen `python tools/bundle.py` ausführen und die generierte `src/content.js` mit einchecken. Danach `python tools/standalone.py` ausführen, um die eigenständige `RUN.html` im übergeordneten Ordner zu erzeugen. Die Spiellogik steht in `src/domain/rules.js`, der Szenenablauf in `src/application/game.js`, der Browserspeicher in `src/persistence/save.js`.
 
 Prüfen mit `python tools/validate.py`, `python tools/test_content.py`, `node tests/rules.cjs` und `python tests/browser.py`. Der Browsertest benötigt Python mit Playwright und dessen Chromium oder einen Chromium-Pfad in der Umgebungsvariablen CHROMIUM_BIN. Ein ZIP als Argument prüft den entpackten Lieferstand. `python tools/checkpoint.py` erstellt und verifiziert das ZIP.

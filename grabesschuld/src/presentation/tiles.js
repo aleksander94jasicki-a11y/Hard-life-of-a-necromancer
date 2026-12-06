@@ -32,7 +32,13 @@ const PixelTiles = (() => {
     }
     if(blocked){tree(11,7);tree(32,1);tree(23,19);return;}
     const place=map.places[index]?.[0];
-    if(place==='Gruft'||place==='Beinhaus'){
+    if(place==='Esse'){
+      box(9,10,27,19,ink); box(11,12,23,14,stone);box(15,17,14,8,'#ce6943');box(18,19,8,6,gold);box(26,3,7,10,shadow);
+    }else if(place==='Werkbank'){
+      box(4,17,39,7,wood);box(7,24,4,8,ink);box(36,24,4,8,ink);box(7,14,8,3,stone);
+    }else if(place==='Schrottlager'){
+      for(let j=0;j<12;j++){const x=8+rand(23),y=9+rand(13);box(x,y,9,6,shadow);box(x+1,y,6,2,j%2?stone:'#bd8461');}
+    }else if(place==='Gruft'||place==='Beinhaus'||place==='Magazin'){
       box(7,11,33,18,ink);box(9,12,29,15,stone);
       for(let j=0;j<3;j++)for(let i=0;i<4;i++)box(9+i*7+j%2*2,13+j*4,5,1,light);
       for(let y=0;y<8;y++)box(7-y,4+y,32+y*2,1,place==='Gruft'?'#41566a':'#854a4a');
@@ -40,7 +46,7 @@ const PixelTiles = (() => {
     }else if(place==='Brunnen'){
       box(12,18,24,9,shadow);box(10,17,28,5,stone);box(13,17,22,3,ink);
       box(12,9,2,12,wood);box(33,9,2,12,wood);box(10,7,27,3,wood);box(23,10,1,8,gold);
-    }else if(place==='Marta'){
+    }else if(place==='Marta'||place==='Hoftor'){
       for(const x of [6,35]){box(x,6,6,23,shadow);box(x,6,3,22,stone);box(x-1,4,8,4,light);}
       for(let x=14;x<34;x+=4)box(x,11,1,13,ink);
       box(12,14,23,2,ink);box(12,20,23,2,ink);

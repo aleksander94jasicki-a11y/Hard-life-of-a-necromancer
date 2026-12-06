@@ -74,3 +74,11 @@ aside{background:#c9c694;border:3px double #6d806a;box-shadow:4px 4px #101a20}
 .actor-assel{background-image:url('../../assets/pixel/assel.gif')}
 
 .lane>span{position:relative}.grave-spark{position:absolute;z-index:5;left:45%;top:40%;width:9px;height:7px;background:#ffe5ff;box-shadow:-4px 0 #af68f1,0 -3px #ab75dc,0 3px #cf91fa;pointer-events:none}
+
+.actor-gunther{background-image:url('../../assets/pixel/gunther.gif')}.map .actor-gunther{right:1%;bottom:21%}
+.ember-spark{background:#ffdf91;box-shadow:-4px 0 #f38140,0 -3px #cf5e3b,0 3px #fbbd65}
+.map button.here .actor-gunther{left:58%;right:auto;bottom:10%}
+/* Keep the current location and its interaction together on desktop screens. */
+.map{max-width:560px;margin-inline:auto}
+header{padding-top:1rem;padding-bottom:1rem}
+h1{font-size:clamp(2.6rem,6vw,4rem)}

@@ -24,7 +24,7 @@ const Rules = (() => {
     return false;
   }
   function battle(spec) {
-    return {team:spec.map(unit=>({...unit, ap:4})),turn:0,round:1,result:null,log:'Unter den Platten kratzt etwas.'};
+    return {team:spec.map(unit=>({...unit, maxHp:unit.hp, ap:4})),turn:0,round:1,result:null,log:'Unter den Platten kratzt etwas.'};
   }
   function act(f,action,target,record) {
     if(f.result) return false;
@@ -37,6 +37,11 @@ const Rules = (() => {
     } else if(action==='hit'){
       if(!v || v.hp<=0 || v.side===u.side || distance>u.range || u.ap<2) return false;
       v.hp=Math.max(0,v.hp-u.damage); u.ap-=2; f.log=u.name+' trifft '+v.name+' für '+u.damage+' LP.';
+    } else if(action==='heal'){
+      if(!u.heal || !v || v.side!==u.side || v.hp<=0 || v.hp>=v.maxHp || distance>u.healRange || u.ap<2) return false;
+      const restored=Math.min(u.heal,v.maxHp-v.hp);
+      v.hp+=restored; u.ap-=2;
+      f.log=u.name+' heilt '+v.name+' um '+restored+' LP.';
     } else return false;
     if(record && action!=='end') record({action,actor:f.turn,target,team:structuredClone(f.team),log:f.log});
     if(!f.team.some(a=>a.side!==u.side && a.hp>0)) f.result=u.side==='party'?'win':'loss';

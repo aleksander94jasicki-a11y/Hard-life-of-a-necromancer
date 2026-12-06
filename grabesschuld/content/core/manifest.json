@@ -3,5 +3,8 @@
   "version": "0.1.0",
   "formatVersion": 1,
   "dependencies": [],
-  "files": ["chapter01.json"]
+  "files": [
+    "chapter01.json",
+    "werkhof.json"
+  ]
 }

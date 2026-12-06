@@ -1,0 +1,95 @@
+{
+  "id": "core.chapter.werkhof",
+  "flags": {},
+  "characters": [
+    {
+      "id": "core.character.gunther",
+      "name": "Günther",
+      "role": "companion"
+    }
+  ],
+  "quests": [
+    {
+      "id": "core.quest.heart",
+      "name": "Günthers erster Herzschlag",
+      "states": [
+        "active",
+        "resolved"
+      ]
+    }
+  ],
+  "factions": [],
+  "dialogues": [],
+  "map": {
+    "width": 5,
+    "tiles": "......#.#........#..",
+    "places": {
+      "0": [
+        "Hoftor",
+        "Eine Eisenspur führt über die Schwelle."
+      ],
+      "4": [
+        "Magazin",
+        "Auf einem Regal glänzen Kupferspulen."
+      ],
+      "12": [
+        "Esse",
+        "Unter der Asche glimmt noch Kohle."
+      ],
+      "15": [
+        "Schrottlager",
+        "Kupfer blitzt unter einem zerbeulten Kessel."
+      ],
+      "19": [
+        "Werkbank",
+        "Ein steinerner Riese liegt auf der Werkbank."
+      ]
+    }
+  },
+  "encounter": [
+    {
+      "name": "Nekromant",
+      "side": "party",
+      "hp": 10,
+      "x": 1,
+      "range": 3,
+      "damage": 3
+    },
+    {
+      "name": "Knochen-Klaus",
+      "side": "party",
+      "hp": 13,
+      "x": 2,
+      "range": 1,
+      "damage": 4
+    },
+    {
+      "name": "Günther",
+      "sprite": "gunther",
+      "side": "party",
+      "hp": 16,
+      "x": 0,
+      "range": 4,
+      "damage": 4,
+      "attackName": "Glutwurf"
+    },
+    {
+      "name": "Kesselkriecher",
+      "sprite": "beisser",
+      "side": "enemy",
+      "hp": 11,
+      "x": 4,
+      "range": 1,
+      "damage": 2
+    },
+    {
+      "name": "Schlackenkäfer",
+      "sprite": "assel",
+      "side": "enemy",
+      "hp": 9,
+      "x": 6,
+      "range": 2,
+      "damage": 2
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+const Rules = (() => {
+  const fresh = chapter => ({version:1, pos:0, flags:{...chapter.flags}, reputation:{}, quests:{}, node:null, fight:null, won:false, finished:false, note:'Klaus rückt seinen Kiefer zurecht. „Wenn Marta fragt: Ich bin dein Assistent.“'});
+  function choices(state,node) {
+    return node.choices.filter(c => (c.conditions || []).every(k => state.flags[k.id] === k.value));
+  }
+  function choose(state,choice) {
+    for (const effect of choice.effects || []) {
+      if(effect.type==='set_flag') state.flags[effect.id]=effect.value;
+      if(effect.type==='add_reputation') state.reputation[effect.id]=(state.reputation[effect.id] || 0)+effect.amount;
+      if(effect.type==='set_quest_state') state.quests[effect.id]=effect.value;
+    }
+    state.node=choice.next || null;
+  }
+  function route(map,start,end) {
+    const queue=[start], visited=new Set(queue);
+    while(queue.length){
+      const p=queue.shift(); if(p===end) return true;
+      for(const n of [p-1,p+1,p-map.width,p+map.width]){
+        if(n<0 || n>=map.tiles.length || visited.has(n) || map.tiles[n]==='#') continue;
+        if(Math.abs(n%map.width-p%map.width)+Math.abs(Math.floor(n/map.width)-Math.floor(p/map.width))!==1) continue;
+        visited.add(n); queue.push(n);
+      }
+    }
+    return false;
+  }
+  function battle(spec) {
+    return {team:spec.map(unit=>({...unit, ap:4})),turn:0,round:1,result:null,log:'Unter den Platten kratzt etwas.'};
+  }
+  function act(f,action,target) {
+    if(f.result) return false;
+    const u=f.team[f.turn], v=f.team[target], distance=v?Math.abs(u.x-v.x):0;
+    if(action==='end'){
+      u.ap=0;
+    } else if(action==='step'){
+      if(u.ap<1 || Math.abs(u.x-target)!==1 || target<0 || target>6 || f.team.some(a=>a.hp>0 && a.x===target)) return false;
+      u.x=target; u.ap--; f.log=u.name+' rückt vor.';
+    } else if(action==='hit'){
+      if(!v || v.hp<=0 || v.side===u.side || distance>u.range || u.ap<2) return false;
+      v.hp=Math.max(0,v.hp-u.damage); u.ap-=2; f.log=u.name+' trifft '+v.name+' für '+u.damage+' LP.';
+    } else return false;
+    if(!f.team.some(a=>a.side!==u.side && a.hp>0)) f.result=u.side==='party'?'win':'loss';
+    if(!u.ap && !f.result){
+      do { f.turn=(f.turn+1)%f.team.length; if(!f.turn) f.round++; } while(f.team[f.turn].hp===0);
+      f.team[f.turn].ap=4;
+    }
+    return true;
+  }
+  function enemies(f){
+    const lines=[];
+    while(!f.result && f.team[f.turn].side==='enemy'){
+      const u=f.team[f.turn], prey=f.team.filter(a=>a.side==='party' && a.hp>0).sort((a,b)=>Math.abs(a.x-u.x)-Math.abs(b.x-u.x))[0];
+      if(act(f,'hit',f.team.indexOf(prey)) || act(f,'step',u.x+Math.sign(prey.x-u.x))) lines.push(f.log);
+      else act(f,'end');
+    }
+    return lines;
+  }
+  return {fresh,choices,choose,route,battle,act,enemies};
+})();
+if(typeof module!=='undefined') module.exports=Rules;

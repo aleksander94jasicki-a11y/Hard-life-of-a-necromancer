@@ -1,0 +1,216 @@
+{
+  "id": "core.chapter.grave_debt",
+  "flags": {
+    "core.flag.body_stolen": false,
+    "core.flag.body_promised": false
+  },
+  "factions": [
+    {
+      "id": "core.faction.gravekeepers",
+      "name": "Friedhofswache"
+    }
+  ],
+  "characters": [
+    {
+      "id": "core.character.klaus",
+      "name": "Knochen-Klaus",
+      "role": "companion"
+    },
+    {
+      "id": "core.character.gravedigger",
+      "name": "Marta, die Totengräberin",
+      "role": "npc"
+    }
+  ],
+  "quests": [
+    {
+      "id": "core.quest.body",
+      "name": "Ein Körper mit Vergangenheit",
+      "states": [
+        "unseen",
+        "active",
+        "resolved"
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "core.dialogue.gravedigger",
+      "speaker": "core.character.gravedigger",
+      "entry": "greeting",
+      "nodes": [
+        {
+          "id": "greeting",
+          "text": "Der Friedhof ist geschlossen. Für Lebende. Bei dir bin ich mir noch unsicher.",
+          "choices": [
+            {
+              "text": "Du könntest Hilfe gebrauchen. Ich auch.",
+              "next": "offer",
+              "conditions": [
+                {
+                  "type": "flag_equals",
+                  "id": "core.flag.body_stolen",
+                  "value": false
+                },
+                {
+                  "type": "flag_equals",
+                  "id": "core.flag.body_promised",
+                  "value": false
+                }
+              ]
+            },
+            {
+              "text": "Ich nehme einfach den Körper hinter dir.",
+              "next": "theft",
+              "conditions": [
+                {
+                  "type": "flag_equals",
+                  "id": "core.flag.body_stolen",
+                  "value": false
+                },
+                {
+                  "type": "flag_equals",
+                  "id": "core.flag.body_promised",
+                  "value": false
+                }
+              ],
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "id": "core.flag.body_stolen",
+                  "value": true
+                },
+                {
+                  "type": "add_reputation",
+                  "id": "core.faction.gravekeepers",
+                  "amount": -10
+                }
+              ]
+            },
+            {
+              "text": "Du erinnerst dich an mich?",
+              "next": "remember",
+              "conditions": [
+                {
+                  "type": "flag_equals",
+                  "id": "core.flag.body_stolen",
+                  "value": true
+                }
+              ]
+            },
+            {
+              "text": "Ich komme später wieder.",
+              "end": true
+            }
+          ]
+        },
+        {
+          "id": "offer",
+          "text": "Bring meinen verschwundenen Gehilfen zurück. Dann reden wir über einen Körper, den wirklich niemand vermisst.",
+          "choices": [
+            {
+              "text": "Abgemacht.",
+              "end": true,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "id": "core.flag.body_promised",
+                  "value": true
+                },
+                {
+                  "type": "set_quest_state",
+                  "id": "core.quest.body",
+                  "value": "active"
+                }
+              ]
+            },
+            {
+              "text": "Das klingt nach Arbeit. Ich überlege es mir.",
+              "end": true
+            }
+          ]
+        },
+        {
+          "id": "theft",
+          "text": "Ich werde mich an dein Gesicht erinnern. An das geliehene und an das darunter.",
+          "choices": [
+            {
+              "text": "Klaus, wir gehen.",
+              "end": true
+            }
+          ]
+        },
+        {
+          "id": "remember",
+          "text": "Natürlich. Die Wache auch. Wir könnten über Wiedergutmachung reden.",
+          "choices": [
+            {
+              "text": "Vielleicht ist das eine gute Idee.",
+              "end": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "map": {
+    "width": 5,
+    "tiles": "...#.#.......#...#..",
+    "places": {
+      "0": [
+        "Gruft",
+        "Ein Ofen für kalte Hände. Klaus hält nur die linke darüber."
+      ],
+      "2": [
+        "Brunnen",
+        "Am Haken hängt eine Schürze. Auf der Tasche steht: Emil."
+      ],
+      "4": [
+        "Marta",
+        "Marta steht am Tor zum Dorf."
+      ],
+      "14": [
+        "Beinhaus",
+        "Die Tür bebt. Dahinter ruft jemand um Hilfe."
+      ],
+      "15": [
+        "Glocke",
+        "Im Sprung der Glocke nistet ein sehr wacher Spatz."
+      ]
+    }
+  },
+  "encounter": [
+    {
+      "name": "Nekromant",
+      "side": "party",
+      "hp": 9,
+      "x": 0,
+      "range": 3,
+      "damage": 3
+    },
+    {
+      "name": "Knochen-Klaus",
+      "side": "party",
+      "hp": 12,
+      "x": 2,
+      "range": 1,
+      "damage": 4
+    },
+    {
+      "name": "Kalkbeißer",
+      "side": "enemy",
+      "hp": 7,
+      "x": 4,
+      "range": 1,
+      "damage": 2
+    },
+    {
+      "name": "Kluftassel",
+      "side": "enemy",
+      "hp": 6,
+      "x": 6,
+      "range": 2,
+      "damage": 2
+    }
+  ]
+}

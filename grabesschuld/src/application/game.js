@@ -44,7 +44,7 @@ function explore(){
     const place=map.places[i]?.[0] || 'Weg';
     const b=button('',()=>arrive(i),grid);
     el('b',i===state.pos?'◆':(symbols[i] || '·'),b); el('span',place,b);
-    b.setAttribute('aria-label',place+' · Feld '+(i+1)); if(i===state.pos)b.className='here';
+    b.setAttribute('aria-label',place+' · Feld '+(i+1)); b.classList.toggle('landmark', Boolean(map.places[i])); if(i===state.pos){b.classList.add('here');b.setAttribute('aria-current','location');}
   });
   el('p',state.note,scene,'story');
   if(state.pos===4){
@@ -100,6 +100,7 @@ function combat(){
 }
 function render(){
   scene.replaceChildren(); showParty();
+  scene.dataset.view=state.finished?'ending':state.fight?'battle':state.node?'dialogue':'explore';
   if(state.finished){el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');}
   else if(state.fight)combat();else if(state.node)talk();else explore();
   document.querySelector('#objective').textContent=objective();

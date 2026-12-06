@@ -1,0 +1,54 @@
+// Each map cell paints its own ground, connected path and optional landmark.
+const PixelTiles = (() => {
+  const size=48;
+  function paint(canvas,map,index) {
+    canvas.width=size;canvas.height=size;
+    const c=canvas.getContext('2d');
+    const box=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h);};
+    let seed=index+17;
+    const rand=n=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n;};
+    box(0,0,48,48,'#406454');
+    for(let i=0;i<95;i++){
+      const x=rand(47),y=rand(48);
+      box(x,y,1+rand(3),1,['#507c5e','#355548','#648666'][i%3]);
+      if(i%9===0)box(x+1,y-1,1,1,'#91a06c');
+    }
+    const blocked=map.tiles[index]==='#',w=map.width;
+    if(!blocked){
+      const neighbors=[[-1,0,0,20,25,11],[1,0,23,20,25,11],[0,-1,18,0,13,28],[0,1,18,23,13,25]];
+      for(const [dx,dy,x,y,b,h] of neighbors){
+        const col=index%w+dx,row=Math.floor(index/w)+dy;
+        if(col<0||row<0||col>=w||row*w+col>=map.tiles.length||map.tiles[row*w+col]==='#')continue;
+        box(x,y,b,h,'#988762');box(x+1,y+1,b-1,h-1,'#ad9a72');
+        for(let i=0;i<8;i++)box(x+rand(b),y+rand(h),2,1,'#84765e');
+      }
+    }
+    const stone='#899391',shadow='#43555a',ink='#26383e',light='#b8b8a0',wood='#735343',gold='#e4b45f';
+    function tree(x,y){
+      box(x-1,y+12,3,7,wood);
+      for(const [a,b,v] of [[0,0,3],[-2,3,7],[-4,7,11],[-6,11,15]]){
+        box(x+a-1,y+b,v,5,'#223e40');box(x+a,y+b,v-2,3,'#386453');box(x+a,y+b,2,2,'#63855d');
+      }
+    }
+    if(blocked){tree(11,7);tree(32,1);tree(23,19);return;}
+    const place=map.places[index]?.[0];
+    if(place==='Gruft'||place==='Beinhaus'){
+      box(7,11,33,18,ink);box(9,12,29,15,stone);
+      for(let j=0;j<3;j++)for(let i=0;i<4;i++)box(9+i*7+j%2*2,13+j*4,5,1,light);
+      for(let y=0;y<8;y++)box(7-y,4+y,32+y*2,1,place==='Gruft'?'#41566a':'#854a4a');
+      box(19,16,10,13,shadow);box(21,17,6,12,ink);box(12,21,2,3,gold);box(33,21,2,3,gold);
+    }else if(place==='Brunnen'){
+      box(12,18,24,9,shadow);box(10,17,28,5,stone);box(13,17,22,3,ink);
+      box(12,9,2,12,wood);box(33,9,2,12,wood);box(10,7,27,3,wood);box(23,10,1,8,gold);
+    }else if(place==='Marta'){
+      for(const x of [6,35]){box(x,6,6,23,shadow);box(x,6,3,22,stone);box(x-1,4,8,4,light);}
+      for(let x=14;x<34;x+=4)box(x,11,1,13,ink);
+      box(12,14,23,2,ink);box(12,20,23,2,ink);
+    }else if(place==='Glocke'){
+      box(10,6,4,23,wood);box(33,6,4,23,wood);box(8,4,31,4,wood);
+      box(21,9,6,3,gold);box(19,12,10,6,'#be8847');box(17,18,14,3,gold);box(23,21,2,2,ink);
+    }else if(index%3===0){box(3,8,7,7,shadow);box(4,6,5,7,stone);box(5,8,3,1,light);}
+    else if(index%3===1)tree(6,1);
+  }
+  return {paint};
+})();

@@ -7,15 +7,15 @@ root = Path(__file__).resolve().parents[1]
 sheet = root / 'src/presentation/style.css'
 def embed(match):
     path = sheet.parent / match[1]
-    return 'url(data:image/webp;base64,' + base64.b64encode(path.read_bytes()).decode() + ')'
-css = re.sub(r"url\('([^']+\.webp)'\)", embed, sheet.read_text())
+    return 'url(data:image/'+path.suffix[1:]+';base64,' + base64.b64encode(path.read_bytes()).decode() + ')'
+css = re.sub(r"url\('([^']+\.(?:webp|gif))'\)", embed, sheet.read_text())
 # Share repeated illustrations across selectors.
 assets = {}
 def variable(match):
     value = match[0]
     key = assets.setdefault(value, '--art-' + str(len(assets)))
     return 'var(' + key + ')'
-css = re.sub(r'url\(data:image/webp;base64,[^)]+\)', variable, css)
+css = re.sub(r'url\(data:image/(?:webp|gif);base64,[^)]+\)', variable, css)
 css = ':root{' + ''.join(k + ':' + v + ';' for v,k in assets.items()) + '}' + css
 html = (root / 'index.html').read_text()
 html = re.sub(r'<link rel="stylesheet" href="[^"]+">', lambda _: '<style>'+css+'</style>', html)

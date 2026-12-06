@@ -22,9 +22,14 @@ function arrive(p){
   if(!Rules.route(map,state.pos,p)) return;
   state.pos=p; state.note=map.places[p]?.[1] || 'Feuchter Kies knirscht unter euren Schuhen.';
 }
+function sprite(parent,key) {
+  const node=el('i','',parent,'sprite actor-'+key);
+  node.setAttribute('aria-hidden','true');
+  return node;
+}
 function portrait(parent, key, name) {
   const figure = el('figure', '', parent, 'portrait ' + key);
-  el('figcaption', name, figure);
+  sprite(figure,key); el('figcaption', name, figure);
 }
 function showParty() {
   const party = document.querySelector('#party');
@@ -38,12 +43,16 @@ function showParty() {
 function explore(){
   el('h2','Am Friedhofstor'); el('p','Wähle ein Feld zum Gehen. Orte lassen sich vor Ort untersuchen.',scene,'hint');
   const grid=el('div','',scene,'map');
-  const symbols={0:'⌂',2:'◉',4:'⚿',14:'♜',15:'♢'};
   [...map.tiles].forEach((tile,i)=>{
-    if(tile==='#'){el('span','',grid,'rock');return;}
     const place=map.places[i]?.[0] || 'Weg';
-    const b=button('',()=>arrive(i),grid);
-    el('b',i===state.pos?'◆':(symbols[i] || '·'),b); el('span',place,b);
+    const b=tile==='#'?el('span','',grid,'rock'):button('',()=>arrive(i),grid);
+    const ground=el('canvas','',b,'ground');
+    ground.setAttribute('aria-hidden','true');
+    PixelTiles.paint(ground,map,i);
+    if(tile==='#')return;
+    if(i===4)sprite(b,'marta');
+    if(i===state.pos){sprite(b,'klaus');sprite(b,'necromancer');}
+    el('span',place,b);
     b.setAttribute('aria-label',place+' · Feld '+(i+1)); b.classList.toggle('landmark', Boolean(map.places[i])); if(i===state.pos){b.classList.add('here');b.setAttribute('aria-current','location');}
   });
   el('p',state.note,scene,'story');
@@ -87,7 +96,13 @@ function combat(){
   const lane=el('div','',scene,'lane');
   for(let i=0;i<7;i++){
     const a=f.team.find(unit=>unit.x===i && unit.hp>0);
-    el('span',a?a.name+' · '+a.hp+' LP':'·',lane,a===u?'active':a?.side || '');
+    const cell=el('span','',lane,a===u?'active':a?.side || '');
+    if(a){
+      const look={'Nekromant':'necromancer','Knochen-Klaus':'klaus','Kalkbeißer':'beisser','Kluftassel':'assel'};
+      sprite(cell,look[a.name]);
+      el('small',a.name+' · '+a.hp+' LP',cell);
+    }
+
   }
   el('p',f.log,scene,'story');el('p','Schritt 1 AP · Angriff 2 AP · Reichweite '+u.range+' Felder · Schaden '+u.damage+' LP',scene,'hint');
   function action(label,kind,target){
@@ -101,7 +116,7 @@ function combat(){
 function render(){
   scene.replaceChildren(); showParty();
   scene.dataset.view=state.finished?'ending':state.fight?'battle':state.node?'dialogue':'explore';
-  if(state.finished){el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');}
+  if(state.finished){portrait(scene,'emil','Emil');el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');}
   else if(state.fight)combat();else if(state.node)talk();else explore();
   document.querySelector('#objective').textContent=objective();
   document.querySelector('#ledger').textContent=state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';

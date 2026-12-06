@@ -1,12 +1,26 @@
 {
   "id": "core.chapter.turmhof",
   "flags": {},
-  "characters": [],
+  "characters": [
+    {
+      "id": "core.character.jorin",
+      "name": "Jorin, der Bote",
+      "role": "npc"
+    }
+  ],
   "factions": [],
   "quests": [
     {
       "id": "core.quest.homecoming",
       "name": "Ein Licht im Turmhof",
+      "states": [
+        "active",
+        "resolved"
+      ]
+    },
+    {
+      "id": "core.quest.first_guest",
+      "name": "Was das Licht findet",
       "states": [
         "active",
         "resolved"

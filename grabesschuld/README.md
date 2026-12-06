@@ -10,6 +10,8 @@ Nach dem Werkhofkampf liegt die alte Schleuse hinter dem Hoftor. Der Wachmann re
 
 Nach Abschluss der Schleuse führt „Zum Turmhof aufbrechen“ zur Heimatbasis. Veits Laterne oder ein geborgener Wasserfilter lassen sich am Arbeitstisch vorbereiten und als Leuchtfeuer beziehungsweise Regenbeet einbauen.
 
+Am fertigen Leuchtfeuer wartet Jorin am Turmtor. Beim ausgebauten Regenbeet findest du Leuchtwurzeln. Das Material beider Entdeckungen wird am Arbeitstisch weiterverarbeitet und öffnet eine neue Hofnische.
+
 ## Entwicklung
 
 Dialoge, Begegnung und Karte stehen in `content/core/chapter01.json` sowie in `content/core/werkhof.json` und `content/core/schleuse.json`. Nach Änderungen `python tools/bundle.py` ausführen und die generierte `src/content.js` mit einchecken. Danach `python tools/standalone.py` ausführen, um die eigenständige `RUN.html` im übergeordneten Ordner zu erzeugen. Die Spiellogik steht in `src/domain/rules.js`, der Szenenablauf in `src/application/game.js`, der Browserspeicher in `src/persistence/save.js`.

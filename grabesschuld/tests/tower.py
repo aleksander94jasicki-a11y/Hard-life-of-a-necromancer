@@ -37,25 +37,29 @@ def home(page,repair):
     expect(page.get_by_role('button',name=marker,exact=True)).to_be_visible()
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
 
-with sync_playwright() as pw:
-    browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_BIN'),args=['--no-sandbox'])
-    for repair in [True,False]:
-        page=browser.new_page(viewport={'width':1280 if repair else 390,'height':844},reduced_motion='reduce')
-        errors=[]
-        page.on('pageerror',lambda e:errors.append(str(e)))
-        play(page,'repair' if repair else 'tunnel',not repair,'ember')
-        home(page,repair)
-        assert not errors,errors
-        page.close()
-        print('PASS Schleusenausgang bis Turmhof, Ausbau und Rückreise:',repair)
-    page=browser.new_page()
-    page.goto((Path(__file__).resolve().parents[2]/'RUN.html').as_uri())
-    page.evaluate("""key=>localStorage.setItem(key,JSON.stringify({
-        version:1,pos:2,flags:{'core.flag.body_stolen':false,'core.flag.body_promised':true},
-        reputation:{},quests:{},finished:true,won:true,fight:null,node:null,note:'Die Schleuse ist repariert.',
-        yard:{ticket:true,coil:true,seal:true,heart:'moss',won:true,exploring:true},
-        region:'schleuse',sluice:{permission:true,parts:false,repaired:true,route:'repair'}
-    }))""",KEY)
-    page.reload()
-    home(page,True)
-    print('PASS bestehender Schleusenabschlussspielstand ohne tower-Zustand')
+def main():
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_BIN'),args=['--no-sandbox'])
+        for repair in [True,False]:
+            page=browser.new_page(viewport={'width':1280 if repair else 390,'height':844},reduced_motion='reduce')
+            errors=[]
+            page.on('pageerror',lambda e:errors.append(str(e)))
+            play(page,'repair' if repair else 'tunnel',not repair,'ember')
+            home(page,repair)
+            assert not errors,errors
+            page.close()
+            print('PASS Schleusenausgang bis Turmhof, Ausbau und Rückreise:',repair)
+        page=browser.new_page()
+        page.goto((Path(__file__).resolve().parents[2]/'RUN.html').as_uri())
+        page.evaluate("""key=>localStorage.setItem(key,JSON.stringify({
+            version:1,pos:2,flags:{'core.flag.body_stolen':false,'core.flag.body_promised':true},
+            reputation:{},quests:{},finished:true,won:true,fight:null,node:null,note:'Die Schleuse ist repariert.',
+            yard:{ticket:true,coil:true,seal:true,heart:'moss',won:true,exploring:true},
+            region:'schleuse',sluice:{permission:true,parts:false,repaired:true,route:'repair'}
+        }))""",KEY)
+        page.reload()
+        home(page,True)
+        print('PASS bestehender Schleusenabschlussspielstand ohne tower-Zustand')
+
+if __name__ == '__main__':
+    main()

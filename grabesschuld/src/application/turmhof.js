@@ -21,12 +21,25 @@ const Turmhof = {
     const place = state.tower.route === 'repair'
       ? {19:['Leuchtfeuer','Die Wachenlaterne weist Reisenden den Weg zum Turm.']}
       : {15:['Grünes Regenbeet','Ein Filter führt klares Bachwasser zu jungen Trieben.']};
-    return {...map, places:{...map.places,...place}};
+    let tiles=map.tiles;
+    if(state.tower.discovery==='done'){
+      const tile=state.tower.route==='repair'?6:8;
+      tiles=tiles.slice(0,tile)+'.'+tiles.slice(tile+1);
+      place[tile]=state.tower.route==='repair'
+        ? ['Rastbank','Jorin hat seine Tasche unter die neue Bank gestellt.']
+        : ['Leuchtgarten','Leuchtwurzeln wachsen an der bewässerten Mauernische.'];
+    }
+    return {...map, tiles, places:{...map.places,...place}};
   },
 
   goal() {
     const home = state.tower;
-    if (home.built) return 'Abgeschlossen · Ein Zuhause für die Gruppe';
+    if (home.built) {
+      if(home.discovery==='done')return 'Abgeschlossen · Ein Zuhause für die Gruppe · Was das Licht findet';
+      if(home.discovery==='ready')return home.route==='repair'?'Stelle die Rastbank am Arbeitstisch auf.':'Lege am Arbeitstisch den Leuchtgarten an.';
+      if(home.discovery==='materials')return 'Bringe das neue Material zu Klaus am Arbeitstisch.';
+      return 'Abgeschlossen · Ein Zuhause für die Gruppe · '+(home.route==='repair'?'Ein Besucher wartet am Turmtor.':'Am Regenbeet schimmert etwas.');
+    }
     if (!home.supplies) return home.route === 'repair'
       ? 'Sprich am Turmtor mit der Wache über Veits Lieferung.'
       : 'Untersuche das Treibgut am Seitendurchlass.';
@@ -36,6 +49,7 @@ const Turmhof = {
 
   ledger() {
     const home = state.tower;
+    if (home.discovery==='done')return home.route==='repair'?'Jorin bleibt als Bote · Rastbank offen':'Leuchtwurzeln kultiviert · Leuchtgarten offen';
     if (home.built) return home.route === 'repair'
       ? 'Turmhof · Leuchtfeuer entzündet · Wache grüßt'
       : 'Turmhof · Regenbeet bewässert · Seitendurchlass offen';
@@ -51,12 +65,44 @@ const Turmhof = {
       : 'Klares Wasser tropft durch den Filter ins Beet. Zwischen den Steinen richtet sich ein Trieb auf. Klaus steckt ein Schild daneben. „Bitte nur einmal begraben.“';
   },
 
+
+  discovery() {
+    const home=state.tower,repair=home.route==='repair';
+    const source=repair?0:15;
+    if(state.pos===source && !home.discovery)button(repair?'Besucher im Lampenschein ansprechen':'Leuchten im Regenbeet untersuchen',()=>{
+      home.discovery='materials';
+      state.quests['core.quest.first_guest']='active';
+      state.note=repair
+        ? 'Ein durchnässter Bote hält eine Tasche hoch. „Eure Lampe hat mich aus dem Nebel geholt. Ich bin Jorin. Habt ihr Platz zum Trocknen? Bretter für eine Bank habe ich im Wagen.“ Klaus zeigt auf den Arbeitstisch.'
+        : 'Zwischen den Trieben glimmt eine Wurzel. Günther hebt die Hand. „Sie leuchtet auch ohne Feuer.“ Klaus löst einen Ableger mit Erde. Am Arbeitstisch könnt ihr eine Pflanzschale vorbereiten.';
+    });
+    if(state.pos===12 && home.discovery==='materials')button(repair?'Bretter zur Rastbank verbinden':'Leuchtwurzeln vorbereiten',()=>{
+      home.discovery='ready';
+      state.note=repair
+        ? 'Klaus setzt die Bretter zusammen. Günther hebt sie an die vermauerte Seitenterrasse. „Die losen Steine zuerst“, sagt Klaus.'
+        : 'Klaus legt den Ableger in eine Tonschale. Günther zieht das tote Gestrüpp aus der Mauernische. Die Pflanzen passen neben die Wasserleitung.';
+    });
+    if(state.pos===12 && home.discovery==='ready')button(repair?'Rastbank aufstellen':'Leuchtgarten anlegen',()=>{
+      home.discovery='done';
+      state.quests['core.quest.first_guest']='resolved';
+      state.note=repair
+        ? 'Günther räumt die losen Steine aus dem Weg. Jorin stellt die Rastbank auf die Seitenterrasse und hängt seine Tasche darunter. „Für eure Post nehme ich jetzt den Turm in meine Runde auf.“ Die Terrasse ist begehbar.'
+        : 'Günther entfernt das Gestrüpp aus der Mauernische. Klaus verbindet die Schale mit dem Regenbeet. Grüne Lichter breiten sich aus. Der neue Leuchtgarten ist begehbar.';
+    });
+    if(home.discovery==='done' && state.pos===(repair?6:8))button(repair?'Mit Jorin sprechen':'Leuchtwurzeln betrachten',()=>{
+      state.note=repair
+        ? 'Jorin trocknet einen Umschlag im Licht. „Briefe für Tote kann ich zustellen. Antworten dauern meistens länger.“'
+        : 'Günther stellt sich neben die Schale. Der grüne Schein fällt über seine Hände. Klaus liest sein Schild vor. „Licht braucht auch mal Wasser.“';
+    });
+  },
+
   scene() {
     const home = state.tower;
     el('h2','Heimkehr zum Turmhof');
     el('p','W A S D zum Gehen · E zum Untersuchen.',scene,'hint');
     drawMap(this.map());
     el('p',state.note,scene,'story');
+    if(home.built)this.discovery();
     if (state.pos === 0) button('Mit der Turmwache sprechen', () => {
       if (home.route === 'tunnel') {
         state.note = 'Die Wache blättert im Buch. „Veit meldet einen offenen Stollen und ein aufgebrochenes Gitter. Der Dienstweg bleibt zu. Euren Hof könnt ihr über den Seitendurchlass betreten.“';

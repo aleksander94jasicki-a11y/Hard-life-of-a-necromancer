@@ -55,3 +55,15 @@ src/domain/rules.js liefert den kürzesten begehbaren Feldweg. src/presentation/
 tests/walking.py prüft WASD, gehaltene Tasten, Hindernisse, mehrteilige Klickpfade, E während des Weges, Kampfbeginn, Neuladen, Touch und reduzierte Bewegung. tests/tower.py prüft Regionswechsel und einen älteren Abschluss. tests/browser.py deckt Friedhof und Werkhof ab. Die Animation gilt für die Erkundung. Kampfschritte verwenden weiterhin ihre vorhandene Darstellung.
 
 Als nächster kleiner visueller Schritt bietet sich eine klarere Ausleuchtung der aktuellen Region an, etwa warmes Licht an Gruft und Esse.
+
+## Was das Licht findet
+
+Gruftfackeln und Esse haben warme Lichtinseln. Leuchtfeuer und Leuchtgarten beleuchten die jeweilige Entdeckung. Die Systemeinstellung für reduzierte Bewegung hält die Lichtstärke konstant. Der Renderer nutzt farbige Lichtverläufe auf der bestehenden Canvas mit einem ruhigen Helligkeitswechsel.
+
+Bei abgeschlossenem Ausbau erscheint am Turmtor Jorin oder im Regenbeet ein leuchtender Ableger. Die erste Interaktion liefert Material. Am Arbeitstisch folgen Vorbereitung und Aufbau. Das optionale Feld tower.discovery enthält materials, ready oder done. Fehlt es in einem älteren Turmhofspielstand, kann die Begegnung unmittelbar gespielt werden. Jorin erhält eine Rastbank auf dem vorher blockierten Feld 6. Die Pflanzen öffnen das vorher blockierte Feld 8 als Leuchtgarten. Gespräche, Karte und Questabschluss bleiben nach Rückkehr bestehen. Die Quest heißt core.quest.first_guest.
+
+Selbstbewertung. Licht markiert die aktiven Orte. Die Veränderung ist auf der Karte begehbar, eine spätere Belohnung muss nicht abgewartet werden. Jorin verwendet vorerst ein bestehendes originales Figurenmodell. Er spricht über Post, ein Postsystem ist noch ein späterer Ausbau.
+
+Chromium über HTTP prüft beide Entdeckungen auf 390 und 1280 Pixeln, Tastatur und Touch, bestehende Turmhofspielstände, beide Kartenänderungen, Rückreise und Laden. Vor und nach Reload wurde der gespeicherte Zustand verglichen. Kein Rücksprung im HTTP-Test. tests/tower.py, tests/walking.py und der komplette HTTP-Durchlauf von tests/browser.py bestanden ebenfalls. Eine Ursache des früheren einmaligen lokalen Rücksprungs ist damit weiterhin nicht belegt.
+
+Nächster kleiner Schritt ist ein konkreter erster Brief für Jorin oder eine erste nutzbare Ernte der Leuchtwurzeln.

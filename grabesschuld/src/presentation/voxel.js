@@ -89,13 +89,27 @@ const VoxelWorld = (() => {
     if(key==='klaus')box(-.14,-.12,.36+bob,.28,.23,.06,['#9dcbb1','#629e8d','#3e6f6c']);
     if(key==='gunther')box(-.055,.086,.29+bob,.11,.035,.1,heart==='moss'?['#bce6a1','#79bd8a','#4d8c72']:['#ffe6a2','#e69b5b','#a56943']);
   }
+  function glow(r,x,y,z,size,color){
+    const [px,py]=r.project(x,y,z);
+    const light=r.ctx.createRadialGradient(px,py,0,px,py,size);
+    light.addColorStop(0,color);light.addColorStop(1,'rgba(255,180,80,0)');
+    r.ctx.fillStyle=light;r.ctx.fillRect(px-size,py-size,size*2,size*2);
+  }
   function scenery(r,name,x,y,time) {
     const c=(a,b,z,w,d,h,p)=>r.cube(x+a,y+b,z,w,d,h,p);
-    if(['Gruft','Beinhaus','Magazin','Turmdach','Leuchtfeuer'].includes(name)){
+    if(name==='Rastbank'){
+      c(.15,.25,0,.1,.5,.24,wood);c(.72,.25,0,.1,.5,.24,wood);c(.12,.2,.24,.74,.6,.1,wood);
+    }else if(name==='Leuchtgarten'){
+      c(.15,.2,0,.65,.6,.15,stone);
+      for(const a of [.25,.48,.67])c(a,.4,.15,.1,.1,.18,['#d0ffc0','#86b89a','#537e74']);
+    }else if(['Gruft','Beinhaus','Magazin','Turmdach','Leuchtfeuer'].includes(name)){
       const tower=['Turmdach','Leuchtfeuer'].includes(name);
       c(.15,.15,0,.65,.65,tower?1.05:.65,stone);
       c(.12,.12,tower?1.05:.65,.71,.71,.14,dark);
       c(.4,.12,.04,.19,.04,.34,dark);
+      if(name==='Gruft'){
+        for(const a of [.2,.68]){c(a,.08,.18,.06,.06,.16,wood);c(a,.08,.34,.06,.06,.07,['#fff1bd','#e5ad61','#a87548']);}
+      }
       if(name==='Leuchtfeuer'){c(.36,.35,1.2,.25,.25,.22,['#fff0b4','#e3ac60','#aa784b']);}
     }else if(['Turmtor','Hoftor','Marta','Seitendurchlass','Wasserstollen','Freier Stollen'].includes(name)){
       for(const a of [.12,.74])c(a,.25,0,.15,.3,.72,stone);
@@ -152,7 +166,24 @@ const VoxelWorld = (() => {
               const a=r.project(x,y,.04),b=r.project(x+1,y,.04),c=r.project(x+1,y+1,.04),d=r.project(x,y+1,.04);
               r.ctx.strokeStyle=moving?'#d8b981':'#ffe0a0';r.ctx.lineWidth=moving?2:4;r.ctx.beginPath();[a,b,c,d,a].forEach(([px,py],k)=>k?r.ctx.lineTo(px,py):r.ctx.moveTo(px,py));r.ctx.stroke();
             }
+            const strength=reduced?1:1+Math.sin(t*2)*.05;
+            if(['Gruft','Esse','Leuchtfeuer'].includes(name)){
+              glow(r,x+.5,y+.5,.04,80*strength,'rgba(255,191,98,.28)');
+            }
+            if(name==='Leuchtgarten')glow(r,x+.5,y+.5,.08,65,'rgba(153,237,174,.25)');
             scenery(r,name,x,y,t);
+            if(name==='Gruft')glow(r,x+.47,y+.12,.36,36*strength,'rgba(255,203,112,.42)');
+            if(name==='Esse')glow(r,x+.5,y+.5,.24,45*strength,'rgba(255,160,77,.45)');
+            if(name==='Leuchtfeuer')glow(r,x+.48,y+.48,1.3,65*strength,'rgba(255,218,133,.5)');
+            if(state.region==='turmhof' && state.tower?.built){
+              const home=state.tower;
+              if(i===0 && home.route==='repair' && home.discovery!=='done'){
+                character(r,'emil',x+.28,y+.72,0,t);
+                glow(r,x+.28,y+.72,.7,25,'rgba(255,222,153,.38)');
+              }
+              if(i===15 && home.route==='tunnel' && home.discovery!=='done')glow(r,x+.5,y+.5,.2,45,'rgba(160,244,180,.38)');
+              if(i===6 && home.route==='repair' && home.discovery==='done')character(r,'emil',x+.5,y+.5,.34,t);
+            }
             if(!state.yard && i===4)character(r,'marta',x+.7,y+.7,0,t);
             if((state.region==='turmhof' && i===0)||(state.region==='schleuse'&&i===2))character(r,'veit',x+.7,y+.3,0,t);
             if(state.yard && !state.yard.won && i===19)character(r,'gunther',x+.65,y+.5,.4,t,state.yard.heart);

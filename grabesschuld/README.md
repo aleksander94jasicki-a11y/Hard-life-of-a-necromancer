@@ -25,3 +25,5 @@ Dialoge, Begegnung und Karte stehen in `content/core/chapter01.json` sowie in `c
 Prüfen mit `python tools/validate.py`, `python tools/test_content.py`, `node tests/rules.cjs` sowie mit `python tests/browser.py` , `python tests/sluice.py` und `python tests/tower.py`. Der Browsertest benötigt Python mit Playwright und dessen Chromium oder einen Chromium-Pfad in der Umgebungsvariablen CHROMIUM_BIN. Ein ZIP als Argument prüft den entpackten Lieferstand. `python tools/checkpoint.py` erstellt und verifiziert das ZIP.
 
 Die detaillierteren Originalfiguren und Materialien sind in `src/presentation/voxel.js` definiert, mit Herkunft und Animationszuständen in `assets/models.json`. `python tests/art.py` prüft die animierte Darstellung, Kampfposen, unveränderte Speicherdaten und reduzierte Bewegung über HTTP.
+
+Nach Emils Rückkehr lässt sich mit „Zu Fuß zum Werkhof“ der alte Friedhofsweg betreten. Die Tore führen beim Hingehen weiter. Am Hoftor kann die Gruppe über denselben Weg zum Friedhof zurückkehren. Der Weg und die Reaktionen am Bildstock werden in alten und neuen Spielständen gespeichert. Mit `python tests/road.py` lässt sich der Rundweg über HTTP prüfen.

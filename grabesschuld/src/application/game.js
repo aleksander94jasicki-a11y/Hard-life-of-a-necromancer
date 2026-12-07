@@ -16,6 +16,7 @@ function update(){
   if(!playing) render();
 }
 function objective(){
+  if(state.region==='road')return Road.goal();
   if(state.region==='turmhof')return Turmhof.goal();
   if(state.region==='schleuse')return Schleuse.goal();
   if(state.yard)return Werkhof.goal(state.yard);
@@ -25,6 +26,8 @@ function objective(){
   return 'Finde Marta am Dorftor. Klaus braucht einen Körper für Günthers Werkbank.';
 }
 function currentMap(){
+  if(state.region==='road')return Road.content.map;
+  if(state.region==='friedhof')return map;
   if(state.region==='turmhof')return Turmhof.map();
   if(state.region==='schleuse')return Schleuse.map();
   return state.yard?Werkhof.content.map:map;
@@ -35,6 +38,7 @@ function arrive(p,repeated=false){
   if(!path)return;
   walk.move(path,map.width,repeated);
   state.pos=p; state.note=map.places[p]?.[1] || 'Feuchter Kies knirscht unter euren Schuhen.';
+  if(state.region==='road')Road.arrive();
 }
 function sprite(parent,key) {
   const node=el('i','',parent,'sprite actor-'+key);
@@ -75,7 +79,9 @@ function drawMap(map){
 function cemeteryActions(){
   el('p',state.note,scene,'story');
   if(state.pos===4){
+    if(state.finished)button('Zum Friedhofsweg',()=>Road.enter('cemetery'));
     button('Mit Marta sprechen',()=>{
+      if(state.finished){state.note=state.flags[stolen]?'Marta verschränkt die Arme. „Der Steckbrief bleibt hängen.“':'Marta lächelt. „Emil ist zu Hause. Passt auf euch auf.“';return;}
       if(state.won){
         state.finished=true;state.quests['core.quest.body']='resolved';
       }else if(state.flags[promised]) state.note='Marta drückt dir eine Laterne in die Hand. „Emil fürchtet das Dunkel. Sag ihm, ich warte.“';
@@ -202,13 +208,15 @@ function render(){
     movementScene=currentScene;
   }
   if(state.fight)combat();
+  else if(state.region==='road')Road.scene();
+  else if(state.region==='friedhof')explore();
   else if(state.region==='turmhof')Turmhof.scene();
   else if(state.region==='schleuse')Schleuse.scene();
   else if(state.yard)Werkhof.scene();
-  else if(state.finished){portrait(scene,'emil','Emil');el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');button('Weiter zu Günthers Werkhof',Werkhof.start);}
+  else if(state.finished){portrait(scene,'emil','Emil');el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');button('Zu Fuß zum Werkhof',()=>Road.enter('cemetery'));button('Weiter zu Günthers Werkhof',Werkhof.start);}
   else if(state.node)talk();else explore();
   document.querySelector('#objective').textContent=objective();
-  document.querySelector('#ledger').textContent=state.region==='turmhof'?Turmhof.ledger():state.region==='schleuse'?Schleuse.ledger():state.yard?Werkhof.ledger():state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
+  document.querySelector('#ledger').textContent=state.region==='road'?(state.flags[stolen]?'Steckbrief am Bildstock · Der Weg bleibt begehbar':'Martas Zeichen am Bildstock · Der Weg nach Hause'):state.region==='turmhof'?Turmhof.ledger():state.region==='schleuse'?Schleuse.ledger():state.yard?Werkhof.ledger():state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
   if(state.harvest){
     document.querySelector('#ledger').textContent+=' · '+Ernte.stock();
     if(!state.harvest.lit)document.querySelector('#objective').textContent+=' · Bring eine Wurzel zum Pegelsteg an der Schleuse.';
@@ -218,7 +226,7 @@ function render(){
 document.addEventListener('keydown',event=>{
   if(playing || event.ctrlKey || event.altKey || event.metaKey || event.target.closest('input,textarea,select,[contenteditable=true],details'))return;
   const key=event.key.toLowerCase(),dirs={w:[0,-1],a:[-1,0],s:[0,1],d:[1,0]};
-  if((state.finished && !state.yard) || (state.yard?.won && !state.yard.exploring) || state.node)return;
+  if((state.finished && !state.yard && !['road','friedhof'].includes(state.region)) || (state.yard?.won && !state.yard.exploring) || state.node)return;
   const map=currentMap();
   if(state.fight){
     if(!state.fight.result && (key==='a'||key==='d') && !event.repeat){

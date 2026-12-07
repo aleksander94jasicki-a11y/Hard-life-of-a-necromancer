@@ -343,7 +343,24 @@ const VoxelWorld = (() => {
 
   function scenery(r,name,x,y,time) {
     const c=(a,b,z,w,d,h,p)=>r.cube(x+a,y+b,z,w,d,h,p);
-    if(name==='Wachsteg'){
+    if(name==='Friedhofstor'||name==='Werkhoftor'){
+      for(const a of [.12,.74])c(a,.23,0,.14,.27,.72,stone);
+      c(.10,.23,.72,.80,.28,.08,wood);
+      if(name==='Werkhoftor')c(.73,.20,.81,.18,.32,.08,dark);
+    }else if(name==='Bildstock'){
+      c(.18,.23,0,.61,.54,.12,stone);
+      c(.30,.30,.12,.37,.34,.50,stone);
+      c(.35,.25,.37,.26,.04,.19,dark);
+      c(.24,.24,.62,.48,.43,.095,stone);
+      c(.31,.29,.715,.34,.32,.09,dark);
+      for(const a of [.23,.65])c(a,.27,.02,.045,.07,.20,grass);
+    }else if(name==='Weglicht'){
+      c(.87,.15,0,.07,.07,1.20,wood);
+      c(.74,.08,1.11,.23,.22,.07,dark);
+      for(const a of [.76,.91])c(a,.12,.86,.025,.14,.26,iron);
+      c(.79,.13,.89,.10,.10,.18,['#ffe1a0','#b88c53','#745b40']);
+      c(.74,.08,.85,.23,.22,.04,dark);
+    }else if(name==='Wachsteg'){
       footbridge(c,.23,.70);
       for(const b of [.34,.74])c(.12,b,.22,.07,.07,.43,wood);
       c(.10,.32,.58,.08,.50,.065,wood);
@@ -415,7 +432,7 @@ const VoxelWorld = (() => {
     }
   }
   function terrain(r,map,region){
-    const yard=region==='werkhof',wet=region==='schleuse',home=region==='turmhof';
+    const yard=region==='werkhof',wet=region==='schleuse',home=region==='turmhof',road=region==='road';
     const soil=material('#718067','#59634d','#384c42','earth');
     const paving=wet?material('#a1b0a0','#7a9084','#4c6d6a','stone'):
       home?material('#a3ae8e','#7b8a70','#566d5d','stone'):material('#b5aa8e','#918a70','#696d5d','stone');
@@ -428,7 +445,19 @@ const VoxelWorld = (() => {
       );
       if(wet&&!channel)r.cube(x,y,-.14,1,1,.14,soil);
       // Broken slabs, shallow joints and moss replace the flat beige tile plates.
-      if(!blocked&&!channel){
+      if(road&&!blocked){
+        const earth=material('#847b64','#5a6555','#3d5148','earth');
+        r.cube(x+.03,y+.03,-.015,.94,.94,.035,earth);
+        for(const a of [.20,.68]){
+          r.cube(x+a,y+.02,.022,.11,.96,.012,dark);
+          for(let n=0;n<3;n++)r.cube(x+a+.025,y+.08+n*.31,.035,.045,.12,.009,stone);
+        }
+        if(i===8||i===13){
+          r.cube(x+.10,y+.12,.025,.74,.14,.035,wood);
+          r.cube(x+.10,y+.70,.025,.74,.14,.035,wood);
+        }
+      }
+      if(!blocked&&!channel&&!road){
         r.cube(x+.025,y+.025,-.01,.95,.95,.035,material('#637568','#455d51','#364b43','earth'));
         for(let row=0;row<3;row++)for(let col=0;col<3;col++){
           const n=(i*31+row*17+col*7)%13;
@@ -479,6 +508,7 @@ const VoxelWorld = (() => {
     const r=renderer(canvas);r.ctx.scale(2,2);
     const region=state.region||(state.yard?'werkhof':'friedhof');
     const isSluice=region==='schleuse';
+    const isRoad=region==='road';
     const terrainKey=region+'|'+map.width+'|'+map.tiles;
     let ground=terrainCache.get(terrainKey);
     if(!ground){
@@ -510,6 +540,16 @@ const VoxelWorld = (() => {
           if(x+y!==depth)continue;
           const blocked=map.tiles[i]==='#',name=map.places[i]?.[0];
           if(blocked){
+            if(isRoad){
+              const height=.16+(i%3)*.09;
+              for(let n=0;n<3;n++)r.cube(x+.12+n*.23,y+.26,0,.23,.34,height+(n%2)*.14,stone);
+              r.cube(x+.23,y+.31,height,.38,.18,.035,grass);
+              if(i%2===0){
+                r.cube(x+.63,y+.68,0,.065,.065,.75,wood);
+                r.cube(x+.50,y+.68,.49,.30,.065,.06,wood);
+              }
+              continue;
+            }
             if(isSluice){
               ripples(r,x,y,t);
               continue;
@@ -522,12 +562,13 @@ const VoxelWorld = (() => {
               r.ctx.strokeStyle=moving?'#d8b981':'#ffe0a0';r.ctx.lineWidth=moving?2:4;r.ctx.beginPath();[a,b,c,d,a].forEach(([px,py],k)=>k?r.ctx.lineTo(px,py):r.ctx.moveTo(px,py));r.ctx.stroke();
             }
             const strength=reduced?1:1+Math.sin(t*2)*.05;
-            if(['Gruft','Esse','Leuchtfeuer'].includes(name)){
+            if(['Gruft','Esse','Leuchtfeuer','Weglicht'].includes(name)){
               glow(r,x+.5,y+.5,.04,80*strength,'rgba(255,191,98,.28)');
             }
             if(state.harvest?.lit && (name==='Pegelsteg'||name==='Pegelkammer'))glow(r,x+.4,y+.4,.5,60,'rgba(158,243,179,.4)');
             if(name==='Leuchtgarten')glow(r,x+.5,y+.5,.08,65,'rgba(153,237,174,.25)');
             prop(r,name,x,y);
+            if(name==='Weglicht')glow(r,x+.84,y+.18,.98,48*strength,'rgba(255,196,104,.38)');
             if(name==='Gruft')glow(r,x+.47,y+.12,.36,36*strength,'rgba(255,203,112,.42)');
             if(name==='Esse'){
               glow(r,x+.5,y+.5,.24,45*strength,'rgba(255,160,77,.45)');
@@ -546,9 +587,9 @@ const VoxelWorld = (() => {
               }
               if(i===15 && home.route==='tunnel' && home.discovery!=='done')glow(r,x+.5,y+.5,.2,45,'rgba(160,244,180,.38)');
             }
-            if(!state.yard && i===4)character(r,'marta',x+.7,y+.7,0,t);
+            if((state.region==='friedhof'||(!state.region&&!state.yard)) && i===4)character(r,'marta',x+.7,y+.7,0,t);
             if((state.region==='turmhof' && i===0)||(state.region==='schleuse'&&i===2))character(r,'veit',x+.7,y+.3,0,t);
-            if(state.yard && !state.yard.won && i===19)character(r,'gunther',x+.65,y+.5,.4,t,state.yard.heart);
+            if(!state.region && state.yard && !state.yard.won && i===19)character(r,'gunther',x+.65,y+.5,.4,t,state.yard.heart);
             if(i===partyTile){
               const progress=moving?pose.progress:undefined;
               const bridgeHeight=isSluice? .04+.16*Math.max(0,1-Math.abs(partyY-1)): .04;

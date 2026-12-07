@@ -157,3 +157,15 @@ Im Vergleich bei identischer Bildschirmgröße sind Kopftuch, Zopf und Spaten au
 Validator, negative Inhaltstests, Regeln, art.py und high_water.py bestanden. art.py beobachtet die tatsächlichen Mesh-Bilder in Martas Dialog und ihre Bewegung bei normaler Einstellung. Auf Touch und mit reduzierter Bewegung bleibt das Dialogbild statisch. Die Darstellung ohne WebGL wurde für Gruppe und Marta im Browser geprüft. high_water.py bestätigt beide Wege sowie ältere Spielstände und Reload. browser.py über RUN.html bestätigte beide Friedhofsausgänge, Martas erneuten Dialog, beide Werkhofzweige, Sieg und Niederlage sowie einen älteren Abschluss-Spielstand. Beim Veröffentlichen die öffentliche RUN.html bytegenau vergleichen und den Marta-Dialog erneut im Browser öffnen.
 
 Der größere Umbau in Richtung zusammenhängende, düstere Welt bleibt die nächste Weltaufgabe. Die Perspektive für den Umbau ist noch offen.
+
+## Der alte Friedhofsweg · 7. Dezember
+
+Ausgehend von 4f406a9. content/core/road.json und src/application/road.js enthalten eine kleine begehbare Verbindung zwischen Friedhof und Werkhof. Nach Emils Rückkehr steht am Episodenende „Zu Fuß zum Werkhof“ zur Verfügung. Das Hoftor bietet den Rückweg. Die beiden Torfelder am Ende des Weges führen beim Betreten direkt in den Nachbarort. Der bisherige direkte Werkhofeinstieg bleibt nutzbar.
+
+Räderspuren, niedrige verwitterte Mauern, ein Bildstock und ein höher hängendes Weglicht lassen die Route erkennen. Der Bildstock erinnert je nach Marta-Entscheidung an den Steckbrief oder an ein Zeichen für Heimkehrer. Die Darstellung nutzt die bestehende Perspektive und die Figurenmodelle. Dies ist eine erste begehbare Verbindung mit Ortsgrenzen. Eine durchgehend gerenderte größere Welt ist weiterhin eine eigene offene Aufgabe.
+
+Das optionale region-Feld speichert road oder friedhof. Ältere Spielstände brauchen keine Migration. Werkhofdaten werden beim ersten Betreten erzeugt und bei späteren Besuchen erhalten. Der Rückweg in den bereits abgeschlossenen Friedhof erlaubt wieder Bewegung und Martas passende Reaktion. Bereits eingesetzte Wurzeln, Warnmarken und Werkhofmaterialien werden beim Reisen bewahrt.
+
+Prüfung: Validator, negative Inhaltstests, Regeln, road.py, high_water.py, walking.py und browser.py über RUN.html. road.py prüft beide Richtungen, blockierte Felder, Tastatur und Touch, die beiden Marta-Folgen am Bildstock, das Weglicht, alte Abschlusssaves, Speichern mitten auf dem Weg und Rückkehr in beide Orte. Bereits vorhandene Werkhofmaterialien, Wurzeln und Warnmarken werden beim Rundweg geprüft. Die öffentliche Version muss nach der Veröffentlichung bytegenau und mit demselben Rundweg über Pages geprüft werden.
+
+Selbstprüfung: Die kurze Route verbindet vorhandene Orte mit lesbarer Richtung. Das Licht wurde nach der Sichtprobe höher gesetzt, damit es über der Gruppe sichtbar bleibt. Die Architektur bewahrt bestehende Kapitel und macht die neue Verbindung über ein Datenpaket erweiterbar. Die Umgebung ist noch stark stilisiert. Der globale Kamera- und Weltumbau wartet weiterhin auf Oleks Perspektivwahl.

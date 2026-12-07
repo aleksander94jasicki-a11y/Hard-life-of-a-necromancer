@@ -115,7 +115,7 @@ button{transition:background-color .12s,border-color .12s}button:hover{border-co
 .grave-spark{width:12px;height:12px;border-radius:50%;background:#f7e9ff;box-shadow:0 0 7px 3px #c795ef,0 0 18px #ac65df}
 .ember-spark{background:#ffefb9;box-shadow:0 0 7px 3px #f6ab62,0 0 18px #f47846}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
-</style><header><span>Hard to Be a Necromancer</span><h1>Grabesschuld</h1></header><main><section id="scene"></section><aside><div id="party" aria-label="Deine Gruppe"></div><h2>Reisebuch</h2><p id="objective"></p><p id="ledger"></p><small id="save"></small><details><summary>Spielstand verwalten</summary><button id="restart">Neue Episode beginnen</button></details></aside></main><script>const chapters = [{"id": "core.chapter.grave_debt", "flags": {"core.flag.body_stolen": false, "core.flag.body_promised": false}, "factions": [{"id": "core.faction.gravekeepers", "name": "Friedhofswache"}], "characters": [{"id": "core.character.klaus", "name": "Knochen-Klaus", "role": "companion"}, {"id": "core.character.gravedigger", "name": "Marta, die Totengräberin", "role": "npc"}], "quests": [{"id": "core.quest.body", "name": "Ein Körper mit Vergangenheit", "states": ["unseen", "active", "resolved"]}], "dialogues": [{"id": "core.dialogue.gravedigger", "speaker": "core.character.gravedigger", "entry": "greeting", "nodes": [{"id": "greeting", "text": "Der Friedhof ist geschlossen. Für Lebende. Bei dir bin ich mir noch unsicher.", "choices": [{"text": "Du könntest Hilfe gebrauchen. Ich auch.", "next": "offer", "conditions": [{"type": "flag_equals", "id": "core.flag.body_stolen", "value": false}, {"type": "flag_equals", "id": "core.flag.body_promised", "value": false}]}, {"text": "Ich nehme einfach den Körper hinter dir.", "next": "theft", "conditions": [{"type": "flag_equals", "id": "core.flag.body_stolen", "value": false}, {"type": "flag_equals", "id": "core.flag.body_promised", "value": false}], "effects": [{"type": "set_flag", "id": "core.flag.body_stolen", "value": true}, {"type": "add_reputation", "id": "core.faction.gravekeepers", "amount": -10}]}, {"text": "Du erinnerst dich an mich?", "next": "remember", "conditions": [{"type": "flag_equals", "id": "core.flag.body_stolen", "value": true}]}, {"text": "Ich komme später wieder.", "end": true}]}, {"id": "offer", "text": "Bring meinen verschwundenen Gehilfen zurück. Dann reden wir über einen Körper, den wirklich niemand vermisst.", "choices": [{"text": "Abgemacht.", "end": true, "effects": [{"type": "set_flag", "id": "core.flag.body_promised", "value": true}, {"type": "set_quest_state", "id": "core.quest.body", "value": "active"}]}, {"text": "Das klingt nach Arbeit. Ich überlege es mir.", "end": true}]}, {"id": "theft", "text": "Ich werde mich an dein Gesicht erinnern. An das geliehene und an das darunter.", "choices": [{"text": "Klaus, wir gehen.", "end": true}]}, {"id": "remember", "text": "Natürlich. Die Wache auch. Wir könnten über Wiedergutmachung reden.", "choices": [{"text": "Vielleicht ist das eine gute Idee.", "end": true}]}]}], "map": {"width": 5, "tiles": "...#.#.......#...#..", "places": {"0": ["Gruft", "Ein Ofen für kalte Hände. Klaus hält nur die linke darüber."], "2": ["Brunnen", "Am Haken hängt eine Schürze. Auf der Tasche steht: Emil."], "4": ["Marta", "Marta steht am Tor zum Dorf."], "14": ["Beinhaus", "Die Tür bebt. Dahinter ruft jemand um Hilfe."], "15": ["Glocke", "Im Sprung der Glocke nistet ein sehr wacher Spatz."]}}, "encounter": [{"name": "Nekromant", "side": "party", "hp": 9, "x": 0, "range": 3, "damage": 3}, {"name": "Knochen-Klaus", "side": "party", "hp": 12, "x": 2, "range": 1, "damage": 4}, {"name": "Kalkbeißer", "side": "enemy", "hp": 7, "x": 4, "range": 1, "damage": 2}, {"name": "Kluftassel", "side": "enemy", "hp": 6, "x": 6, "range": 2, "damage": 2}]}, {"id": "core.chapter.werkhof", "flags": {}, "characters": [{"id": "core.character.gunther", "name": "Günther", "role": "companion"}], "quests": [{"id": "core.quest.heart", "name": "Günthers erster Herzschlag", "states": ["active", "resolved"]}], "factions": [], "dialogues": [], "map": {"width": 5, "tiles": "......#.#........#..", "places": {"0": ["Hoftor", "Eine Eisenspur führt über die Schwelle."], "4": ["Magazin", "Auf einem Regal glänzen Kupferspulen."], "12": ["Esse", "Unter der Asche glimmt noch Kohle."], "15": ["Schrottlager", "Kupfer blitzt unter einem zerbeulten Kessel."], "19": ["Werkbank", "Ein steinerner Riese liegt auf der Werkbank."]}}, "encounter": [{"name": "Nekromant", "side": "party", "hp": 10, "x": 1, "range": 3, "damage": 3}, {"name": "Knochen-Klaus", "side": "party", "hp": 13, "x": 2, "range": 1, "damage": 4}, {"name": "Günther", "sprite": "gunther", "side": "party", "hp": 16, "x": 0, "range": 4, "damage": 4, "attackName": "Glutwurf"}, {"name": "Kesselkriecher", "sprite": "beisser", "side": "enemy", "hp": 11, "x": 4, "range": 1, "damage": 2}, {"name": "Schlackenkäfer", "sprite": "assel", "side": "enemy", "hp": 9, "x": 6, "range": 2, "damage": 2}]}, {"id": "core.chapter.schleuse", "flags": {}, "characters": [{"id": "core.character.wache_veit", "name": "Veit", "role": "npc"}], "quests": [{"id": "core.quest.schleuse", "name": "Wasser unter der Mauer", "states": ["active", "resolved"]}, {"id": "core.quest.high_water", "name": "Die zweite Kerbe", "states": ["resolved"]}], "dialogues": [], "factions": [], "map": {"width": 5, "tiles": "....#..#...#........", "places": {"0": ["Werkhof", "Der Rückweg führt durch Günthers Hoftor."], "2": ["Wachsteg", "Veit steht auf einem Steg. Das Wasser reicht bis an seine Stiefel."], "6": ["Winde", "Die Winde ächzt. Das Schütz hält den Bach vor der Dorfmauer auf."], "9": ["Gerätekiste", "Unter nassem Tauwerk liegt ein Satz Ersatzbolzen."], "14": ["Wasserstollen", "Unter dem Gitter kratzen Krallen über den Stein."], "17": ["Unterlauf", "An den Steinen siehst du, wie tief das Wasser normalerweise steht."]}}, "encounter": [{"name": "Nekromant", "side": "party", "hp": 10, "x": 1, "range": 3, "damage": 3}, {"name": "Knochen-Klaus", "side": "party", "hp": 13, "x": 2, "range": 1, "damage": 4}, {"name": "Günther", "sprite": "gunther", "side": "party", "hp": 16, "x": 0, "range": 4, "damage": 4, "attackName": "Glutwurf"}, {"name": "Grabenkriecher", "sprite": "beisser", "side": "enemy", "hp": 12, "x": 4, "range": 1, "damage": 3}, {"name": "Schleusenassel", "sprite": "assel", "side": "enemy", "hp": 10, "x": 6, "range": 2, "damage": 2}]}, {"id": "core.chapter.turmhof", "flags": {}, "characters": [{"id": "core.character.jorin", "name": "Jorin, der Bote", "role": "npc"}], "factions": [], "quests": [{"id": "core.quest.homecoming", "name": "Ein Licht im Turmhof", "states": ["active", "resolved"]}, {"id": "core.quest.first_guest", "name": "Was das Licht findet", "states": ["active", "resolved"]}, {"id": "core.quest.first_letter", "name": "Jorins erste Zustellung", "states": ["active", "resolved"]}, {"id": "core.quest.glow_harvest", "name": "Licht unter dem Pegelsteg", "states": ["active", "resolved"]}], "dialogues": [], "map": {"width": 5, "tiles": "......#.#........#..", "places": {"0": ["Turmtor", "Die Wache hat ihr Buch bereits aufgeschlagen."], "4": ["Seitendurchlass", "Neben dem alten Ablauf liegt Treibgut vom Bach."], "12": ["Arbeitstisch", "Klaus hat Werkzeug sortiert. Nach Lautstärke."], "15": ["Regenbeet", "Ein leeres Beet liegt unter einer gebrochenen Rinne."], "19": ["Turmdach", "Die Laternenhalterung klappert im Wind."]}}}];
+</style><header><span>Hard to Be a Necromancer</span><h1>Grabesschuld</h1></header><main><section id="scene"></section><aside><div id="party" aria-label="Deine Gruppe"></div><h2>Reisebuch</h2><p id="objective"></p><p id="ledger"></p><small id="save"></small><details><summary>Spielstand verwalten</summary><button id="restart">Neue Episode beginnen</button></details></aside></main><script>const chapters = [{"id": "core.chapter.grave_debt", "flags": {"core.flag.body_stolen": false, "core.flag.body_promised": false}, "factions": [{"id": "core.faction.gravekeepers", "name": "Friedhofswache"}], "characters": [{"id": "core.character.klaus", "name": "Knochen-Klaus", "role": "companion"}, {"id": "core.character.gravedigger", "name": "Marta, die Totengräberin", "role": "npc"}], "quests": [{"id": "core.quest.body", "name": "Ein Körper mit Vergangenheit", "states": ["unseen", "active", "resolved"]}], "dialogues": [{"id": "core.dialogue.gravedigger", "speaker": "core.character.gravedigger", "entry": "greeting", "nodes": [{"id": "greeting", "text": "Der Friedhof ist geschlossen. Für Lebende. Bei dir bin ich mir noch unsicher.", "choices": [{"text": "Du könntest Hilfe gebrauchen. Ich auch.", "next": "offer", "conditions": [{"type": "flag_equals", "id": "core.flag.body_stolen", "value": false}, {"type": "flag_equals", "id": "core.flag.body_promised", "value": false}]}, {"text": "Ich nehme einfach den Körper hinter dir.", "next": "theft", "conditions": [{"type": "flag_equals", "id": "core.flag.body_stolen", "value": false}, {"type": "flag_equals", "id": "core.flag.body_promised", "value": false}], "effects": [{"type": "set_flag", "id": "core.flag.body_stolen", "value": true}, {"type": "add_reputation", "id": "core.faction.gravekeepers", "amount": -10}]}, {"text": "Du erinnerst dich an mich?", "next": "remember", "conditions": [{"type": "flag_equals", "id": "core.flag.body_stolen", "value": true}]}, {"text": "Ich komme später wieder.", "end": true}]}, {"id": "offer", "text": "Bring meinen verschwundenen Gehilfen zurück. Dann reden wir über einen Körper, den wirklich niemand vermisst.", "choices": [{"text": "Abgemacht.", "end": true, "effects": [{"type": "set_flag", "id": "core.flag.body_promised", "value": true}, {"type": "set_quest_state", "id": "core.quest.body", "value": "active"}]}, {"text": "Das klingt nach Arbeit. Ich überlege es mir.", "end": true}]}, {"id": "theft", "text": "Ich werde mich an dein Gesicht erinnern. An das geliehene und an das darunter.", "choices": [{"text": "Klaus, wir gehen.", "end": true}]}, {"id": "remember", "text": "Natürlich. Die Wache auch. Wir könnten über Wiedergutmachung reden.", "choices": [{"text": "Vielleicht ist das eine gute Idee.", "end": true}]}]}], "map": {"width": 5, "tiles": "...#.#.......#...#..", "places": {"0": ["Gruft", "Ein Ofen für kalte Hände. Klaus hält nur die linke darüber."], "2": ["Brunnen", "Am Haken hängt eine Schürze. Auf der Tasche steht: Emil."], "4": ["Marta", "Marta steht am Tor zum Dorf."], "14": ["Beinhaus", "Die Tür bebt. Dahinter ruft jemand um Hilfe."], "15": ["Glocke", "Im Sprung der Glocke nistet ein sehr wacher Spatz."]}}, "encounter": [{"name": "Nekromant", "side": "party", "hp": 9, "x": 0, "range": 3, "damage": 3}, {"name": "Knochen-Klaus", "side": "party", "hp": 12, "x": 2, "range": 1, "damage": 4}, {"name": "Kalkbeißer", "side": "enemy", "hp": 7, "x": 4, "range": 1, "damage": 2}, {"name": "Kluftassel", "side": "enemy", "hp": 6, "x": 6, "range": 2, "damage": 2}]}, {"id": "core.chapter.werkhof", "flags": {}, "characters": [{"id": "core.character.gunther", "name": "Günther", "role": "companion"}], "quests": [{"id": "core.quest.heart", "name": "Günthers erster Herzschlag", "states": ["active", "resolved"]}], "factions": [], "dialogues": [], "map": {"width": 5, "tiles": "......#.#........#..", "places": {"0": ["Hoftor", "Eine Eisenspur führt über die Schwelle."], "4": ["Magazin", "Auf einem Regal glänzen Kupferspulen."], "12": ["Esse", "Unter der Asche glimmt noch Kohle."], "15": ["Schrottlager", "Kupfer blitzt unter einem zerbeulten Kessel."], "19": ["Werkbank", "Ein steinerner Riese liegt auf der Werkbank."]}}, "encounter": [{"name": "Nekromant", "side": "party", "hp": 10, "x": 1, "range": 3, "damage": 3}, {"name": "Knochen-Klaus", "side": "party", "hp": 13, "x": 2, "range": 1, "damage": 4}, {"name": "Günther", "sprite": "gunther", "side": "party", "hp": 16, "x": 0, "range": 4, "damage": 4, "attackName": "Glutwurf"}, {"name": "Kesselkriecher", "sprite": "beisser", "side": "enemy", "hp": 11, "x": 4, "range": 1, "damage": 2}, {"name": "Schlackenkäfer", "sprite": "assel", "side": "enemy", "hp": 9, "x": 6, "range": 2, "damage": 2}]}, {"id": "core.chapter.schleuse", "flags": {}, "characters": [{"id": "core.character.wache_veit", "name": "Veit", "role": "npc"}], "quests": [{"id": "core.quest.schleuse", "name": "Wasser unter der Mauer", "states": ["active", "resolved"]}, {"id": "core.quest.high_water", "name": "Die zweite Kerbe", "states": ["resolved"]}], "dialogues": [], "factions": [], "map": {"width": 5, "tiles": "....#..#...#........", "places": {"0": ["Werkhof", "Der Rückweg führt durch Günthers Hoftor."], "2": ["Wachsteg", "Veit steht auf einem Steg. Das Wasser reicht bis an seine Stiefel."], "6": ["Winde", "Die Winde ächzt. Das Schütz hält den Bach vor der Dorfmauer auf."], "9": ["Gerätekiste", "Unter nassem Tauwerk liegt ein Satz Ersatzbolzen."], "14": ["Wasserstollen", "Unter dem Gitter kratzen Krallen über den Stein."], "17": ["Unterlauf", "An den Steinen siehst du, wie tief das Wasser normalerweise steht."]}}, "encounter": [{"name": "Nekromant", "side": "party", "hp": 10, "x": 1, "range": 3, "damage": 3}, {"name": "Knochen-Klaus", "side": "party", "hp": 13, "x": 2, "range": 1, "damage": 4}, {"name": "Günther", "sprite": "gunther", "side": "party", "hp": 16, "x": 0, "range": 4, "damage": 4, "attackName": "Glutwurf"}, {"name": "Grabenkriecher", "sprite": "beisser", "side": "enemy", "hp": 12, "x": 4, "range": 1, "damage": 3}, {"name": "Schleusenassel", "sprite": "assel", "side": "enemy", "hp": 10, "x": 6, "range": 2, "damage": 2}]}, {"id": "core.chapter.turmhof", "flags": {}, "characters": [{"id": "core.character.jorin", "name": "Jorin, der Bote", "role": "npc"}], "factions": [], "quests": [{"id": "core.quest.homecoming", "name": "Ein Licht im Turmhof", "states": ["active", "resolved"]}, {"id": "core.quest.first_guest", "name": "Was das Licht findet", "states": ["active", "resolved"]}, {"id": "core.quest.first_letter", "name": "Jorins erste Zustellung", "states": ["active", "resolved"]}, {"id": "core.quest.glow_harvest", "name": "Licht unter dem Pegelsteg", "states": ["active", "resolved"]}], "dialogues": [], "map": {"width": 5, "tiles": "......#.#........#..", "places": {"0": ["Turmtor", "Die Wache hat ihr Buch bereits aufgeschlagen."], "4": ["Seitendurchlass", "Neben dem alten Ablauf liegt Treibgut vom Bach."], "12": ["Arbeitstisch", "Klaus hat Werkzeug sortiert. Nach Lautstärke."], "15": ["Regenbeet", "Ein leeres Beet liegt unter einer gebrochenen Rinne."], "19": ["Turmdach", "Die Laternenhalterung klappert im Wind."]}}}, {"id": "core.chapter.road", "flags": {}, "characters": [], "quests": [], "dialogues": [], "factions": [], "map": {"width": 5, "tiles": "..####...###..####..", "places": {"0": ["Friedhofstor", "Hier beginnt der Rückweg zu Marta."], "7": ["Bildstock", "Eine leere Nische steht zwischen den Wurzeln."], "13": ["Weglicht", "Warm leuchtet es durch einen verrosteten Eisenkasten."], "19": ["Werkhoftor", "Die Fahrspur endet an Günthers Werkhof."]}}}];
 </script><script>const Rules = (() => {
   const fresh = chapter => ({version:1, pos:0, flags:{...chapter.flags}, reputation:{}, quests:{}, node:null, fight:null, won:false, finished:false, note:'Klaus rückt seinen Kiefer zurecht. „Wenn Marta fragt: Ich bin dein Assistent.“'});
   function choices(state,node) {
@@ -1207,7 +1207,24 @@ const VoxelWorld = (() => {
 
   function scenery(r,name,x,y,time) {
     const c=(a,b,z,w,d,h,p)=>r.cube(x+a,y+b,z,w,d,h,p);
-    if(name==='Wachsteg'){
+    if(name==='Friedhofstor'||name==='Werkhoftor'){
+      for(const a of [.12,.74])c(a,.23,0,.14,.27,.72,stone);
+      c(.10,.23,.72,.80,.28,.08,wood);
+      if(name==='Werkhoftor')c(.73,.20,.81,.18,.32,.08,dark);
+    }else if(name==='Bildstock'){
+      c(.18,.23,0,.61,.54,.12,stone);
+      c(.30,.30,.12,.37,.34,.50,stone);
+      c(.35,.25,.37,.26,.04,.19,dark);
+      c(.24,.24,.62,.48,.43,.095,stone);
+      c(.31,.29,.715,.34,.32,.09,dark);
+      for(const a of [.23,.65])c(a,.27,.02,.045,.07,.20,grass);
+    }else if(name==='Weglicht'){
+      c(.87,.15,0,.07,.07,1.20,wood);
+      c(.74,.08,1.11,.23,.22,.07,dark);
+      for(const a of [.76,.91])c(a,.12,.86,.025,.14,.26,iron);
+      c(.79,.13,.89,.10,.10,.18,['#ffe1a0','#b88c53','#745b40']);
+      c(.74,.08,.85,.23,.22,.04,dark);
+    }else if(name==='Wachsteg'){
       footbridge(c,.23,.70);
       for(const b of [.34,.74])c(.12,b,.22,.07,.07,.43,wood);
       c(.10,.32,.58,.08,.50,.065,wood);
@@ -1279,7 +1296,7 @@ const VoxelWorld = (() => {
     }
   }
   function terrain(r,map,region){
-    const yard=region==='werkhof',wet=region==='schleuse',home=region==='turmhof';
+    const yard=region==='werkhof',wet=region==='schleuse',home=region==='turmhof',road=region==='road';
     const soil=material('#718067','#59634d','#384c42','earth');
     const paving=wet?material('#a1b0a0','#7a9084','#4c6d6a','stone'):
       home?material('#a3ae8e','#7b8a70','#566d5d','stone'):material('#b5aa8e','#918a70','#696d5d','stone');
@@ -1292,7 +1309,19 @@ const VoxelWorld = (() => {
       );
       if(wet&&!channel)r.cube(x,y,-.14,1,1,.14,soil);
       // Broken slabs, shallow joints and moss replace the flat beige tile plates.
-      if(!blocked&&!channel){
+      if(road&&!blocked){
+        const earth=material('#847b64','#5a6555','#3d5148','earth');
+        r.cube(x+.03,y+.03,-.015,.94,.94,.035,earth);
+        for(const a of [.20,.68]){
+          r.cube(x+a,y+.02,.022,.11,.96,.012,dark);
+          for(let n=0;n<3;n++)r.cube(x+a+.025,y+.08+n*.31,.035,.045,.12,.009,stone);
+        }
+        if(i===8||i===13){
+          r.cube(x+.10,y+.12,.025,.74,.14,.035,wood);
+          r.cube(x+.10,y+.70,.025,.74,.14,.035,wood);
+        }
+      }
+      if(!blocked&&!channel&&!road){
         r.cube(x+.025,y+.025,-.01,.95,.95,.035,material('#637568','#455d51','#364b43','earth'));
         for(let row=0;row<3;row++)for(let col=0;col<3;col++){
           const n=(i*31+row*17+col*7)%13;
@@ -1343,6 +1372,7 @@ const VoxelWorld = (() => {
     const r=renderer(canvas);r.ctx.scale(2,2);
     const region=state.region||(state.yard?'werkhof':'friedhof');
     const isSluice=region==='schleuse';
+    const isRoad=region==='road';
     const terrainKey=region+'|'+map.width+'|'+map.tiles;
     let ground=terrainCache.get(terrainKey);
     if(!ground){
@@ -1374,6 +1404,16 @@ const VoxelWorld = (() => {
           if(x+y!==depth)continue;
           const blocked=map.tiles[i]==='#',name=map.places[i]?.[0];
           if(blocked){
+            if(isRoad){
+              const height=.16+(i%3)*.09;
+              for(let n=0;n<3;n++)r.cube(x+.12+n*.23,y+.26,0,.23,.34,height+(n%2)*.14,stone);
+              r.cube(x+.23,y+.31,height,.38,.18,.035,grass);
+              if(i%2===0){
+                r.cube(x+.63,y+.68,0,.065,.065,.75,wood);
+                r.cube(x+.50,y+.68,.49,.30,.065,.06,wood);
+              }
+              continue;
+            }
             if(isSluice){
               ripples(r,x,y,t);
               continue;
@@ -1386,12 +1426,13 @@ const VoxelWorld = (() => {
               r.ctx.strokeStyle=moving?'#d8b981':'#ffe0a0';r.ctx.lineWidth=moving?2:4;r.ctx.beginPath();[a,b,c,d,a].forEach(([px,py],k)=>k?r.ctx.lineTo(px,py):r.ctx.moveTo(px,py));r.ctx.stroke();
             }
             const strength=reduced?1:1+Math.sin(t*2)*.05;
-            if(['Gruft','Esse','Leuchtfeuer'].includes(name)){
+            if(['Gruft','Esse','Leuchtfeuer','Weglicht'].includes(name)){
               glow(r,x+.5,y+.5,.04,80*strength,'rgba(255,191,98,.28)');
             }
             if(state.harvest?.lit && (name==='Pegelsteg'||name==='Pegelkammer'))glow(r,x+.4,y+.4,.5,60,'rgba(158,243,179,.4)');
             if(name==='Leuchtgarten')glow(r,x+.5,y+.5,.08,65,'rgba(153,237,174,.25)');
             prop(r,name,x,y);
+            if(name==='Weglicht')glow(r,x+.84,y+.18,.98,48*strength,'rgba(255,196,104,.38)');
             if(name==='Gruft')glow(r,x+.47,y+.12,.36,36*strength,'rgba(255,203,112,.42)');
             if(name==='Esse'){
               glow(r,x+.5,y+.5,.24,45*strength,'rgba(255,160,77,.45)');
@@ -1410,9 +1451,9 @@ const VoxelWorld = (() => {
               }
               if(i===15 && home.route==='tunnel' && home.discovery!=='done')glow(r,x+.5,y+.5,.2,45,'rgba(160,244,180,.38)');
             }
-            if(!state.yard && i===4)character(r,'marta',x+.7,y+.7,0,t);
+            if((state.region==='friedhof'||(!state.region&&!state.yard)) && i===4)character(r,'marta',x+.7,y+.7,0,t);
             if((state.region==='turmhof' && i===0)||(state.region==='schleuse'&&i===2))character(r,'veit',x+.7,y+.3,0,t);
-            if(state.yard && !state.yard.won && i===19)character(r,'gunther',x+.65,y+.5,.4,t,state.yard.heart);
+            if(!state.region && state.yard && !state.yard.won && i===19)character(r,'gunther',x+.65,y+.5,.4,t,state.yard.heart);
             if(i===partyTile){
               const progress=moving?pose.progress:undefined;
               const bridgeHeight=isSluice? .04+.16*Math.max(0,1-Math.abs(partyY-1)): .04;
@@ -1456,9 +1497,55 @@ const VoxelWorld = (() => {
   }
   return {mount,actor,walk};
 })();
+</script><script>const Road = {
+  content: chapters.find(chapter=>chapter.id==='core.chapter.road'),
+  enter(from) {
+    state.region='road';
+    state.pos=from==='yard'?18:1;
+    state.note=from==='yard'
+      ? 'Hinter der Werkhoftür führt die alte Fahrspur zwischen niedrigen Mauern zum Friedhof zurück.'
+      : 'Klaus schultert den Spaten. Vom Friedhofstor führt eine alte Fahrspur bis zu Günthers Werkhof.';
+  },
+  arrive() {
+    if(state.pos===0){
+      state.region='friedhof';
+      state.pos=4;
+      state.note=state.flags[stolen]
+        ? 'Am Friedhofstor hängt noch dein Steckbrief. Marta erkennt euch sofort.'
+        : 'Am Friedhofstor nickt Marta euch zu. Ihr Lieferschein ist noch gültig.';
+      return;
+    }
+    if(state.pos===19){
+      if(!state.yard)Werkhof.start();
+      delete state.region;
+      state.pos=0;
+      state.note=state.yard.ticket
+        ? 'Emils Lieferschein liegt griffbereit. Der Weg endet an Günthers Hoftor.'
+        : 'Am Hoftor hängt dein Steckbrief. Klaus dreht ihn um. Im Schrott liegt noch Kupfer.';
+    }
+  },
+  scene() {
+    el('h2','Der alte Friedhofsweg');
+    el('p','W A S D zum Gehen · E zum Untersuchen. Die Tore an den Enden führen direkt weiter.',scene,'hint');
+    drawMap(this.content.map);
+    el('p',state.note,scene,'story');
+    if(state.pos===7)button('Den Bildstock ansehen',()=>{
+      state.note=state.flags[stolen]
+        ? 'Unter der leeren Nische klebt eine frische Abschrift deines Steckbriefs. Klaus liest: „Lebend abzugeben. Das ist aber unhöflich.“'
+        : 'Zwischen den Wurzeln liegt ein kleiner Tonbecher. Marta hat „Für Heimkehrer“ eingeritzt. Klaus richtet ihn wieder auf.';
+    });
+    if(state.pos===13)button('Das Weglicht ansehen',()=>{
+      state.note='Ein Eisenkasten schützt die kleine Flamme vor dem feuchten Wind. Im Wachs stecken schwarze Fichtennadeln. Jemand hält diesen Weg noch offen.';
+    });
+  },
+  goal() {
+    return 'Folge der Fahrspur zum Werkhof oder gehe zum Friedhofstor zurück.';
+  }
+};
 </script><script>const Werkhof = {
   content: chapters.find(chapter => chapter.id === 'core.chapter.werkhof'),
   start() {
+    delete state.region;
     state.yard = {ticket: !state.flags[stolen], coil: false, seal: false, heart: null, won: false};
     state.quests['core.quest.heart'] = 'active';
     state.pos = 0;
@@ -1516,6 +1603,7 @@ const VoxelWorld = (() => {
     el('p', 'W A S D zum Gehen · E zum Untersuchen.', scene, 'hint');
     drawMap(this.content.map);
     el('p', state.note, scene, 'story');
+    if(state.pos===0)button('Zum Friedhofsweg',()=>Road.enter('yard'));
     if (y.won) {
       if (state.pos === 0) button('Zur alten Schleuse', () => Schleuse.enter());
       if (state.pos === 19) button('Mit Günther sprechen', () => {
@@ -2110,6 +2198,7 @@ function update(){
   if(!playing) render();
 }
 function objective(){
+  if(state.region==='road')return Road.goal();
   if(state.region==='turmhof')return Turmhof.goal();
   if(state.region==='schleuse')return Schleuse.goal();
   if(state.yard)return Werkhof.goal(state.yard);
@@ -2119,6 +2208,8 @@ function objective(){
   return 'Finde Marta am Dorftor. Klaus braucht einen Körper für Günthers Werkbank.';
 }
 function currentMap(){
+  if(state.region==='road')return Road.content.map;
+  if(state.region==='friedhof')return map;
   if(state.region==='turmhof')return Turmhof.map();
   if(state.region==='schleuse')return Schleuse.map();
   return state.yard?Werkhof.content.map:map;
@@ -2129,6 +2220,7 @@ function arrive(p,repeated=false){
   if(!path)return;
   walk.move(path,map.width,repeated);
   state.pos=p; state.note=map.places[p]?.[1] || 'Feuchter Kies knirscht unter euren Schuhen.';
+  if(state.region==='road')Road.arrive();
 }
 function sprite(parent,key) {
   const node=el('i','',parent,'sprite actor-'+key);
@@ -2169,7 +2261,9 @@ function drawMap(map){
 function cemeteryActions(){
   el('p',state.note,scene,'story');
   if(state.pos===4){
+    if(state.finished)button('Zum Friedhofsweg',()=>Road.enter('cemetery'));
     button('Mit Marta sprechen',()=>{
+      if(state.finished){state.note=state.flags[stolen]?'Marta verschränkt die Arme. „Der Steckbrief bleibt hängen.“':'Marta lächelt. „Emil ist zu Hause. Passt auf euch auf.“';return;}
       if(state.won){
         state.finished=true;state.quests['core.quest.body']='resolved';
       }else if(state.flags[promised]) state.note='Marta drückt dir eine Laterne in die Hand. „Emil fürchtet das Dunkel. Sag ihm, ich warte.“';
@@ -2296,13 +2390,15 @@ function render(){
     movementScene=currentScene;
   }
   if(state.fight)combat();
+  else if(state.region==='road')Road.scene();
+  else if(state.region==='friedhof')explore();
   else if(state.region==='turmhof')Turmhof.scene();
   else if(state.region==='schleuse')Schleuse.scene();
   else if(state.yard)Werkhof.scene();
-  else if(state.finished){portrait(scene,'emil','Emil');el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');button('Weiter zu Günthers Werkhof',Werkhof.start);}
+  else if(state.finished){portrait(scene,'emil','Emil');el('h2','Ende der Episode');el('p',state.flags[stolen]?'Emil nimmt Marta in den Arm. Sie lässt euch ziehen, doch am Tor hängt dein Steckbrief. Auf Günthers Werkbank liegt ein Körper ohne Totenschein.':'Emil nimmt Marta in den Arm. Sie überlässt euch den Lehrkörper mit seinem unterschriebenen Totenschein. Am Tor grüßt die Friedhofswache.',scene,'story');el('p','Klaus klappt das Reisebuch zu. „Beim nächsten Mal besorgen wir die Schrauben zuerst.“');button('Zu Fuß zum Werkhof',()=>Road.enter('cemetery'));button('Weiter zu Günthers Werkhof',Werkhof.start);}
   else if(state.node)talk();else explore();
   document.querySelector('#objective').textContent=objective();
-  document.querySelector('#ledger').textContent=state.region==='turmhof'?Turmhof.ledger():state.region==='schleuse'?Schleuse.ledger():state.yard?Werkhof.ledger():state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
+  document.querySelector('#ledger').textContent=state.region==='road'?(state.flags[stolen]?'Steckbrief am Bildstock · Der Weg bleibt begehbar':'Martas Zeichen am Bildstock · Der Weg nach Hause'):state.region==='turmhof'?Turmhof.ledger():state.region==='schleuse'?Schleuse.ledger():state.yard?Werkhof.ledger():state.flags[stolen]?'Friedhofswache · Ruf −10 · Steckbrief am Tor':state.flags[promised]?'Marta vertraut euch · Emils Name steht im Reisebuch.':'Gefährte · Knochen-Klaus';
   if(state.harvest){
     document.querySelector('#ledger').textContent+=' · '+Ernte.stock();
     if(!state.harvest.lit)document.querySelector('#objective').textContent+=' · Bring eine Wurzel zum Pegelsteg an der Schleuse.';
@@ -2312,7 +2408,7 @@ function render(){
 document.addEventListener('keydown',event=>{
   if(playing || event.ctrlKey || event.altKey || event.metaKey || event.target.closest('input,textarea,select,[contenteditable=true],details'))return;
   const key=event.key.toLowerCase(),dirs={w:[0,-1],a:[-1,0],s:[0,1],d:[1,0]};
-  if((state.finished && !state.yard) || (state.yard?.won && !state.yard.exploring) || state.node)return;
+  if((state.finished && !state.yard && !['road','friedhof'].includes(state.region)) || (state.yard?.won && !state.yard.exploring) || state.node)return;
   const map=currentMap();
   if(state.fight){
     if(!state.fight.result && (key==='a'||key==='d') && !event.repeat){

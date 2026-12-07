@@ -1,0 +1,30 @@
+{
+  "id": "core.chapter.road",
+  "flags": {},
+  "characters": [],
+  "quests": [],
+  "dialogues": [],
+  "factions": [],
+  "map": {
+    "width": 5,
+    "tiles": "..####...###..####..",
+    "places": {
+      "0": [
+        "Friedhofstor",
+        "Hier beginnt der Rückweg zu Marta."
+      ],
+      "7": [
+        "Bildstock",
+        "Eine leere Nische steht zwischen den Wurzeln."
+      ],
+      "13": [
+        "Weglicht",
+        "Warm leuchtet es durch einen verrosteten Eisenkasten."
+      ],
+      "19": [
+        "Werkhoftor",
+        "Die Fahrspur endet an Günthers Werkhof."
+      ]
+    }
+  }
+}

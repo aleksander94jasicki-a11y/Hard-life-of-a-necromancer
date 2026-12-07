@@ -1,6 +1,7 @@
 const Werkhof = {
   content: chapters.find(chapter => chapter.id === 'core.chapter.werkhof'),
   start() {
+    delete state.region;
     state.yard = {ticket: !state.flags[stolen], coil: false, seal: false, heart: null, won: false};
     state.quests['core.quest.heart'] = 'active';
     state.pos = 0;
@@ -58,6 +59,7 @@ const Werkhof = {
     el('p', 'W A S D zum Gehen · E zum Untersuchen.', scene, 'hint');
     drawMap(this.content.map);
     el('p', state.note, scene, 'story');
+    if(state.pos===0)button('Zum Friedhofsweg',()=>Road.enter('yard'));
     if (y.won) {
       if (state.pos === 0) button('Zur alten Schleuse', () => Schleuse.enter());
       if (state.pos === 19) button('Mit Günther sprechen', () => {

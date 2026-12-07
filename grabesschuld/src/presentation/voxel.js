@@ -142,7 +142,10 @@ const VoxelWorld = (() => {
     // Soft contact shadows anchor models to their tiles instead of floating.
     const [sx,sy]=r.project(x,y,z+.005);
     r.ctx.fillStyle='#0b181956';r.ctx.beginPath();r.ctx.ellipse(sx,sy,r.scale*(golem?.26:.20),r.scale*.095,0,0,Math.PI*2);r.ctx.fill();
-    if(['beisser','assel'].includes(key)){
+    const mesh=key==='necromancer'&&NecromancerModel.draw(r,x,y,z,time,direction,progress,action,actionTime);
+    if(mesh){
+      // The mesh shares the terrain projection and the existing action effects.
+    }else if(['beisser','assel'].includes(key)){
       const shell=key==='assel'?palette('#bb8168','#805547','#4e3d3b'):stone;
       for(let i=0;i<4;i++)box(-.20,-.24+i*.12,.12+Math.sin(time*4+i)*.009,.40,.13,.20-i*.015,shell);
       for(const a of [-.25,.18])for(let i=0;i<3;i++)limb('legL',a,-.2+i*.17,0,.07,.12,.17,dark);

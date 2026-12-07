@@ -1,23 +1,75 @@
 {
-  "source": "Original procedural cuboid models and materials in src/presentation/voxel.js",
+  "source": "Original procedural models and materials in src/presentation/necromancer.js and src/presentation/voxel.js",
   "reference": "Original painted triptych portraits.webp; appearance reference for the necromancer, Klaus and Marta",
   "rights": "Created for this game. No external models, textures or runtime asset services.",
-  "camera": "Fixed isometric projection. Articulated geometry rendered with Canvas 2D, no free camera.",
+  "camera": "Fixed isometric world. The necromancer uses smooth WebGL geometry and depth testing, composited into the Canvas 2D world. The portrait uses a shallower angle to expose the face. The legacy cuboid is used if WebGL is unavailable.",
   "units": "One map cell is one world unit. Feet anchor at model origin [0,0,0].",
-  "outputs": {"world": [1320,880], "portrait": [200,240]},
-  "models": {
-    "necromancer": {"height": 1.13, "features": "Black curls, plum mantle, gold trim, bone clasp, soul staff"},
-    "klaus": {"height": 1.31, "features": "Ivory skull and ribs, crooked teal hat, feather, olive scarf, bronze clasp"},
-    "marta": {"height": 1.16, "features": "Russet kerchief, gray braid, patched leather apron, spade"},
-    "gunther": {"height": 1.18, "features": "Wide stone silhouette, separate ember or moss core"},
-    "jorin": {"height": 1.23, "features": "Broad hat and leather letter satchel"},
-    "veit": {"height": 1.31, "features": "Steel helmet and polearm"},
-    "emil": {"height": 1.06, "features": "Simple civilian tunic"},
-    "beisser": {"height": 0.32, "features": "Segmented limestone shell"},
-    "assel": {"height": 0.32, "features": "Segmented russet shell"}
+  "outputs": {
+    "world": [
+      1320,
+      880
+    ],
+    "portrait": [
+      200,
+      240
+    ]
   },
-  "states": ["breathing", "blink", "cloth sway", "walk with facing", "cast", "heal", "strike", "hit", "fall"],
+  "models": {
+    "necromancer": {
+      "height": 1.16,
+      "features": "Sculpted jaw, asymmetric eyebrows, amber eyes, swept dark curls, layered plum coat and bronze jewellery, purple soul staff",
+      "geometry": "Original tapered surfaces and lofts, smoothed per vertex, with articulated arms and legs, a draped cape and a movable head"
+    },
+    "klaus": {
+      "height": 1.31,
+      "features": "Ivory skull and ribs, crooked teal hat, feather, olive scarf, bronze clasp"
+    },
+    "marta": {
+      "height": 1.16,
+      "features": "Russet kerchief, gray braid, patched leather apron, spade"
+    },
+    "gunther": {
+      "height": 1.18,
+      "features": "Wide stone silhouette, separate ember or moss core"
+    },
+    "jorin": {
+      "height": 1.23,
+      "features": "Broad hat and leather letter satchel"
+    },
+    "veit": {
+      "height": 1.31,
+      "features": "Steel helmet and polearm"
+    },
+    "emil": {
+      "height": 1.06,
+      "features": "Simple civilian tunic"
+    },
+    "beisser": {
+      "height": 0.32,
+      "features": "Segmented limestone shell"
+    },
+    "assel": {
+      "height": 0.32,
+      "features": "Segmented russet shell"
+    }
+  },
+  "states": [
+    "breathing",
+    "blink",
+    "cloth sway",
+    "walk with facing",
+    "cast",
+    "heal",
+    "strike",
+    "hit",
+    "fall"
+  ],
   "motion": "Legs and arms rotate around hip and shoulder pivots. Reduced motion renders static poses and instant movement.",
-  "materials": ["weathered stone", "wood grain", "earth", "woven cloth"],
+  "materials": [
+    "weathered stone",
+    "wood grain",
+    "earth",
+    "woven cloth"
+  ],
   "landscape": "Cached deterministic paving, moss, edge strata, roots, trees and architecture. Warm light and motes are layered separately."
 }

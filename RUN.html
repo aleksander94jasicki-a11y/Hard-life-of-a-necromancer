@@ -352,6 +352,118 @@ const CharacterModels = (() => {
       tube(points,points.map((_,i)=>i===0||i===points.length-1?radius*.46:radius),mat,joint,7);
     }
 
+    if(key==='marta'){
+      const face=paint('bb876a',.21), cheek=paint('c59373',.22), lips=paint('844c43');
+      const crease=paint('976653'), silver=paint('b8b2a0'), silverShade=paint('7f8178');
+      const kerchief=paint('934b3a'), clothFold=paint('b06a4c'), clothShade=paint('71382e');
+      const shirt=paint('c4ac87'), shirtShade=paint('9a8369'), apron=paint('684839');
+      const worn=paint('956445'), stitch=paint('c3a076'), buckle=paint('bc9258',.61);
+      const iron=paint('737976',.54), edge=paint('aab0a5',.68);
+      const head=bone.head;
+
+      for(const side of [-1,1]){
+        const leg=side<0?bone.leftLeg:bone.rightLeg;
+        const arm=side<0?bone.leftArm:bone.rightArm;
+        oval([side*.09,.035,.059],[.062,.102,.047],boot,leg);
+        loft([[.052,side*.092,.041,.064,.098],[.081,side*.092,.031,.061,.089],
+          [.133,side*.091,.008,.057,.064],[.176,side*.089,-.004,.057,.06]],leather,leg);
+        oval([side*.088,-.012,.236],[.072,.081,.13],shirtShade,leg);
+        oval([side*.174,.004,.686],[.080,.088,.081],shirt,arm);
+        tube([[side*.177,.006,.694],[side*.204,.013,.624],[side*.204,.029,.55]],
+          [.066,.055,.049],shirt,arm,12);
+        const raise=side===1?.15:0;
+        tube([[side*.204,.028,.549],[side*.207,.080,.487+raise*.65],
+          [side*.213,.112,.440+raise]], [.039,.038,.032],face,arm,11);
+        oval([side*.215,.115,.438+raise],[.043,.038,.055],cheek,arm);
+        for(let i=0;i<3;i++)
+          stroke([[side*.194+i*.016,.145,.459+raise],[side*.198+i*.016,.15,.43+raise]],
+            .0038,crease,arm);
+      }
+      loft([[.21,0,-.005,.168,.097],[.25,0,-.006,.184,.110],
+        [.39,0,0,.163,.112],[.50,0,.005,.163,.118],[.61,0,.001,.183,.111],
+        [.70,0,-.008,.181,.092],[.755,0,-.016,.116,.071]],shirt,bone.body,22,.055);
+      // The leather apron lies over the blouse, with the mends from her portrait.
+      loft([[.203,0,.091,.18,.031],[.252,0,.088,.169,.038],
+        [.40,0,.083,.153,.045],[.47,0,.095,.14,.036],
+        [.60,0,.112,.123,.028],[.652,0,.100,.127,.018]],apron,bone.body,22,.045);
+      for(const side of [-1,1]){
+        stroke([[side*.109,.116,.613],[side*.122,.097,.679],[side*.129,.066,.731],
+          [side*.114,.015,.755],[side*.085,-.038,.740]],.014,apron);
+        oval([side*.106,.135,.624],[.015,.008,.017],buckle);
+        stroke([[side*.156,.109,.251],[side*.139,.127,.380],[side*.118,.133,.558]],.0045,worn);
+      }
+      oval([.055,.133,.36],[.067,.011,.066],worn);
+      for(let i=0;i<6;i++)
+        stroke([[-.065+i*.019,.142,.476],[-.060+i*.019,.142,.488]],.0035,stitch);
+      for(const side of [-1,1])for(let i=0;i<4;i++)
+        stroke([[.056+side*.059,.135,.328+i*.020],[.056+side*.048,.142,.332+i*.020]],
+          .003,stitch);
+
+      oval([0,.015,.790],[.069,.071,.074],face,head);
+      loft([[.827,0,.034,.051,.050],[.845,0,.035,.077,.065],
+        [.883,0,.026,.107,.079],[.925,0,.013,.123,.088],
+        [.962,0,.006,.119,.090],[1.004,0,-.011,.112,.093],
+        [1.048,0,-.024,.094,.076],[1.067,0,-.025,.032,.033]],face,head,26);
+      for(const side of [-1,1]){
+        oval([side*.112,.003,.920],[.018,.031,.039],cheek,head);
+        oval([side*.073,.082,.918],[.036,.019,.029],cheek,head);
+        oval([side*.052,.095,.954],[.030,.013,.016],crease,head);
+        oval([side*.052,.105,.951],[.021,.009,.0075],paint('d5bfa3'),bone.eyes);
+        oval([side*.049,.111,.951],[.008,.006,.008],paint('55463a',.48),bone.eyes,5,10);
+        stroke([[side*.024,.104,.965],[side*.052,.104,.975],[side*.079,.089,.968]],.006,silverShade,head);
+        stroke([[side*.064,.111,.933],[side*.09,.089,.936],[side*.105,.072,.944]],.003,crease,head);
+        stroke([[side*.032,.117,.913],[side*.046,.107,.895],[side*.058,.095,.880]],.0035,crease,head);
+        for(let i=0;i<5;i++)
+          oval([side*(.045+i*.011),.103-i*.0034,.918+(i%2)*.012],
+            [.0028,.002,.0028],crease,head,4,6);
+      }
+      oval([0,.096,.937],[.024,.024,.032],face,head);
+      oval([0,.114,.916],[.029,.025,.016],cheek,head);
+      stroke([[-.043,.098,.880],[-.018,.111,.887],[.012,.112,.887],[.039,.099,.885]],.0056,lips,head);
+      stroke([[-.026,.105,.875],[0,.112,.873],[.022,.108,.878]],.0045,cheek,head);
+
+      // Front curls peek out from the tied rust-red kerchief.
+      oval([0,-.041,1.013],[.128,.095,.070],silverShade,head,8,20);
+      loft([[.957,0,-.079,.115,.062],[1.011,0,-.040,.137,.082],
+        [1.052,-.006,-.022,.134,.109],[1.096,-.012,-.033,.102,.092],
+        [1.118,-.022,-.050,.071,.068],[1.124,-.026,-.061,.018,.024]],
+        kerchief,head,24,.055);
+      stroke([[-.117,.033,1.018],[-.083,.072,1.047],[-.036,.080,1.077],
+        [.025,.068,1.093],[.081,.038,1.076],[.120,.004,1.042]],.008,clothFold,head);
+      oval([-.016,-.123,.994],[.058,.038,.036],clothShade,head);
+      tube([[-.003,-.126,1.002],[-.048,-.145,.961],[-.071,-.126,.906]],
+        [.033,.024,.005],kerchief,head);
+      for(const side of [-1,1])for(let i=0;i<3;i++)
+        tube([[side*(.054+i*.026),.056,1.041-i*.008],[side*(.081+i*.016),.061,1.018-i*.013],
+          [side*(.117+i*.004),.036,.976-i*.015],[side*.111,.003,.929-i*.010]],
+          [.008,.011,.012,.004],i%2?silverShade:silver,head,8);
+
+      // Three interwoven strands come over Marta's left shoulder.
+      for(let strand=0;strand<3;strand++){
+        const points=Array.from({length:17},(_,i)=>{
+          const t=i/16,angle=t*fullTurn*3.1+strand*fullTurn/3;
+          return [-.115-.054*Math.sin(t*Math.PI*.8)+.022*Math.cos(angle),
+            .009+.115*Math.sin(t*Math.PI*.49)+.015*Math.sin(angle),.945-t*.285];
+        });
+        tube(points,points.map((_,i)=>.014-.004*i/16),
+          strand===1?silverShade:silver,bone.cloak,8);
+      }
+      oval([-.147,.122,.662],[.024,.024,.015],clothShade,bone.cloak);
+      tube([[-.146,.124,.663],[-.155,.130,.632],[-.147,.141,.606]],
+        [.019,.018,.002],silver,bone.cloak,9);
+
+      // The broad iron blade reads in silhouette with the spade over her shoulder.
+      const tool=bone.rightArm;
+      tube([[.247,.099,.10],[.240,.138,.59],[.241,.109,.94],[.240,.101,1.055]],
+        [.016,.018,.017,.021],wood,tool,11);
+      loft([[1.006,.242,.102,.021,.016],[1.036,.245,.106,.068,.022],
+        [1.119,.248,.114,.074,.023],[1.187,.250,.118,.055,.019],
+        [1.228,.252,.119,.006,.008]],iron,tool,16);
+      stroke([[.180,.123,1.071],[.182,.131,1.137],[.205,.132,1.193],[.252,.126,1.226],
+        [.292,.128,1.19]],.0055,edge,tool);
+      return new Float32Array(data);
+    }
+
     if(key==='klaus'){
       const boneColor=paint('d9c59d',.24), boneLight=paint('ead8b2',.25);
       const boneShade=paint('aa9470',.22), socket=paint('332b28');
@@ -717,6 +829,7 @@ const CharacterModels = (() => {
     const release=Math.min(1,t/.16);
     const cast=action==='cast'||action==='heal';
     const angles=[gait*.43,-gait*.43,gait*.64,-gait*.64];
+    if(key==='marta')angles[1]+=.028*Math.sin(time*Math.PI/2);
     if(cast){
       angles[0]=.62*Math.sin(release*Math.PI/2);
       angles[1]=.91*Math.sin(release*Math.PI/2);
@@ -893,7 +1006,7 @@ const VoxelWorld = (() => {
     // Soft contact shadows anchor models to their tiles instead of floating.
     const [sx,sy]=r.project(x,y,z+.005);
     r.ctx.fillStyle='#0b181956';r.ctx.beginPath();r.ctx.ellipse(sx,sy,r.scale*(golem?.26:.20),r.scale*.095,0,0,Math.PI*2);r.ctx.fill();
-    const mesh=['necromancer','klaus'].includes(key)&&CharacterModels.draw(r,x,y,z,time,direction,progress,action,actionTime,key);
+    const mesh=['necromancer','klaus','marta'].includes(key)&&CharacterModels.draw(r,x,y,z,time,direction,progress,action,actionTime,key);
     if(mesh){
       // The mesh shares the terrain projection and the existing action effects.
     }else if(['beisser','assel'].includes(key)){

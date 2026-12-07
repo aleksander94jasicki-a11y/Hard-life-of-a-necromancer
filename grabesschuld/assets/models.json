@@ -26,8 +26,9 @@
       "geometry": "Original smooth lofts and tubes sharing the WebGL context with the necromancer. Separate geometry buffers and idle pose cache."
     },
     "marta": {
-      "height": 1.16,
-      "features": "Russet kerchief, gray braid, patched leather apron, spade"
+      "height": 1.23,
+      "features": "Rust-red kerchief, modeled face with freckles and age lines, long gray braid, linen blouse, patched leather apron, brass fasteners and iron spade",
+      "geometry": "Original smooth lofts and tubes in the shared WebGL context. Animated head, arm, eyelids and braid."
     },
     "gunther": {
       "height": 1.18,

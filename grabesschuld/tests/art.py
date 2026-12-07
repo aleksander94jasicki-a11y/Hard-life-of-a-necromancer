@@ -22,15 +22,18 @@ with sync_playwright() as pw:
           window.meshDraws = 0;
           window.meshCastDraws = 0;
           window.klausDraws = new Set();
+          window.martaDraws = 0;
           const meshCanvases = new WeakSet();
           const drawImage = CanvasRenderingContext2D.prototype.drawImage;
           CanvasRenderingContext2D.prototype.drawImage = function(source,...args) {
             const actor=this.canvas.closest('.actor-klaus');
+            const marta=this.canvas.closest('.actor-marta');
             if (source instanceof HTMLCanvasElement) {
               const context=source.getContext('webgl');
               if ((context && !context.isContextLost()) || meshCanvases.has(source)) {
                 meshCanvases.add(this.canvas);
                 if (actor) window.klausDraws.add(actor.dataset.motion || 'idle');
+                if (marta) window.martaDraws++;
               }
             }
             return drawImage.call(this,source,...args);
@@ -63,12 +66,24 @@ with sync_playwright() as pw:
             page.reload()
             expect(page.locator('.here')).to_have_attribute('aria-label','Marta · Feld 5')
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+            page.get_by_role('button',name='Mit Marta sprechen',exact=True).tap()
+            page.wait_for_function('window.martaDraws > 0')
+            marta=page.locator('figure.portrait.marta canvas')
+            before=marta.evaluate('(c)=>c.toDataURL()')
+            page.wait_for_timeout(260)
+            assert before==marta.evaluate('(c)=>c.toDataURL()'), 'Marta reduced-motion portrait'
         else:
             def click(name):
                 page.get_by_role('button',name=name,exact=True).click()
                 page.wait_for_function("!document.querySelector('#scene').inert")
             click('Marta · Feld 5')
             click('Mit Marta sprechen')
+            page.wait_for_function('window.martaDraws > 0')
+            marta=page.locator('figure.portrait.marta canvas')
+            expect(marta).to_be_visible()
+            before=marta.evaluate('(c)=>c.toDataURL()')
+            page.wait_for_timeout(310)
+            assert before!=marta.evaluate('(c)=>c.toDataURL()'), 'Marta idle animation in the dialogue'
             click('Du könntest Hilfe gebrauchen. Ich auch.')
             click('Abgemacht.')
             click('Beinhaus · Feld 15')
@@ -125,6 +140,12 @@ with sync_playwright() as pw:
     }''')
     page.keyboard.press('d')
     expect(page.locator('.here')).to_have_attribute('aria-label','Weg · Feld 2')
-    print('PASS fallback without WebGL')
+    page.get_by_role('button',name='Marta · Feld 5',exact=True).click()
+    page.get_by_role('button',name='Mit Marta sprechen',exact=True).click()
+    page.wait_for_function('''() => {
+      const c=document.querySelector('figure.portrait.marta canvas');
+      return c?.getContext('2d').getImageData(0,0,c.width,c.height).data.some(value=>value!==0);
+    }''')
+    print('PASS fallback without WebGL for the party and Marta')
     browser.close()
 server.shutdown()

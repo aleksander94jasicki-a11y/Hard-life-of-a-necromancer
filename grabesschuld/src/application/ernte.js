@@ -59,7 +59,8 @@ const Ernte = {
       }
     });
     if(state.pos===11 && state.harvest?.lit)button('Alte Pegeltafel untersuchen',()=>{
-      state.note='Auf der Tafel steht eine ältere Hochwassermarke über der heutigen. Klaus zeichnet die Skala ab. „Der Bach hat also auch eine Vergangenheit.“ Die Lampe beleuchtet euren Rückweg.';
+      state.harvest.tabletRead=true;
+      state.note='Klaus zeichnet die Skala ab. „Der Bach hat also auch eine Vergangenheit.“ Die alte Tafel vermerkt, dass das Wasser ab der zweiten Kerbe auf den Unterlauf tritt. Die höchste historische Marke liegt deutlich darüber.';
     });
   }
 };

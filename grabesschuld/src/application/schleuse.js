@@ -15,22 +15,28 @@ const Schleuse = {
   },
 
   map() {
-    const map = this.content.map;
-    if (state.sluice.route === 'tunnel') {
-      return Ernte.map(Brief.map({...map, places:{...map.places, 14:['Freier Stollen','Das Gitter steht offen. Hier fließt der Bach wieder ab.']}}));
+    const map=this.content.map;
+    const gate=state.sluice;
+    let variant=map;
+    if (gate.route==='tunnel') {
+      variant={...map,places:{...map.places,14:['Freier Stollen','Das Gitter steht offen. Hier fließt der Bach wieder ab.']}};
+    } else if (gate.repaired) {
+      variant={
+        ...map,
+        tiles:map.tiles.slice(0,7)+'.'+map.tiles.slice(8),
+        places:{...map.places,7:['Schleusensteg','Der reparierte Steg verbindet Winde und Ufer.']}
+      };
     }
-    if (!state.sluice.repaired) return map;
-    return Ernte.map(Brief.map({
-      ...map,
-      tiles: map.tiles.slice(0,7) + '.' + map.tiles.slice(8),
-      places: {...map.places, 7:['Schleusensteg','Der reparierte Steg verbindet Winde und Ufer.']}
-    }));
+    return Hochwasser.map(Ernte.map(Brief.map(variant)));
   },
 
   goal() {
-    const gate = state.sluice;
-    if (state.tower?.letter) return Brief.goal();
-    if (gate.route) return 'Abgeschlossen · Wasser unter der Mauer';
+    const gate=state.sluice;
+    if (gate.route) {
+      const current=Brief.goal() || 'Abgeschlossen · Wasser unter der Mauer';
+      const hint=Hochwasser.hint();
+      return hint ? current+' · '+hint : current;
+    }
     if (state.fight) return 'Öffne den Durchlass im Wasserstollen.';
     if (gate.repaired) return 'Melde die Reparatur am Wachsteg.';
     if (gate.permission && state.flags[stolen] && !gate.parts) return 'Hole Ersatzbolzen aus der Gerätekiste.';
@@ -123,6 +129,7 @@ const Schleuse = {
     if (gate.route) {
       Ernte.sluiceActions();
       Brief.sluiceActions();
+      Hochwasser.actions();
       button('Zum Turmhof aufbrechen', () => Turmhof.enter());
       if (state.pos === 2) button('Mit Veit sprechen', () => {
         state.note = gate.route === 'repair'

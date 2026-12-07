@@ -16,6 +16,13 @@
         "active",
         "resolved"
       ]
+    },
+    {
+      "id": "core.quest.high_water",
+      "name": "Die zweite Kerbe",
+      "states": [
+        "resolved"
+      ]
     }
   ],
   "dialogues": [],

@@ -132,20 +132,27 @@ async function replay(frames){
       const target=lane.children[victim.x].querySelector('.sprite');
       const dx=target.getBoundingClientRect().x-source.getBoundingClientRect().x;
       if(frame.action==='heal'){
+        source.dataset.motion='heal';
         await target.animate([{filter:'drop-shadow(0 0 0 #83d6a5)'},{filter:'drop-shadow(0 0 10px #83d6a5) brightness(1.6)'},{filter:'none'}],{duration:420}).finished;
         continue;
       }
       if(actor.name==='Nekromant' || actor.attackName==='Glutwurf'){
+        source.dataset.motion='cast';
         const spark=el('i','',lane.children[actor.x],'grave-spark'+(actor.attackName==='Glutwurf'?' ember-spark':''));
         await spark.animate([{transform:'translateX(0)'},{transform:'translateX('+dx+'px)'}],{duration:230}).finished;
         spark.remove();
       }else{
+        source.dataset.motion='strike';
         const reach=Math.sign(dx)*Math.min(34,Math.abs(dx)*.45);
         await source.animate([{transform:'none'},{transform:'translateX('+reach+'px) rotate('+Math.sign(dx)*14+'deg)'},{transform:'none'}],{duration:230}).finished;
       }
+      delete source.dataset.motion;
+      target.dataset.motion='hit';
       await target.animate([{filter:'brightness(2)'},{transform:'translateX('+Math.sign(dx)*5+'px)'},{transform:'none'}],{duration:140}).finished;
+      delete target.dataset.motion;
       if(victim.hp===0){
-        await target.animate([{opacity:1},{transform:'translateY(6px) rotate(65deg)',opacity:.75},{transform:'translateY(12px) rotate(84deg)',opacity:0}],{duration:420,fill:'forwards'}).finished;
+        target.dataset.motion='fall';
+        await target.animate([{opacity:1},{transform:'translateY(4px)',opacity:.75},{transform:'translateY(8px)',opacity:0}],{duration:420,fill:'forwards'}).finished;
       }
     }
   }finally{scene.inert=false;playing=false;render();}

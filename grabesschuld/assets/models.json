@@ -1,5 +1,5 @@
 {
-  "source": "Original procedural models and materials in src/presentation/necromancer.js and src/presentation/voxel.js",
+  "source": "Original party meshes in src/presentation/necromancer.js and cuboid world models in src/presentation/voxel.js",
   "reference": "Original painted triptych portraits.webp; appearance reference for the necromancer, Klaus and Marta",
   "rights": "Created for this game. No external models, textures or runtime asset services.",
   "camera": "Fixed isometric world. The necromancer uses smooth WebGL geometry and depth testing, composited into the Canvas 2D world. The portrait uses a shallower angle to expose the face. The legacy cuboid is used if WebGL is unavailable.",
@@ -21,8 +21,9 @@
       "geometry": "Original tapered surfaces and lofts, smoothed per vertex, with articulated arms and legs, a draped cape and a movable head"
     },
     "klaus": {
-      "height": 1.31,
-      "features": "Ivory skull and ribs, crooked teal hat, feather, olive scarf, bronze clasp"
+      "height": 1.29,
+      "features": "Sculpted ivory skull and separate teeth, moving jaw, bent teal hat and feather, olive scarf and bronze brooch, open rib cage, narrow bony limbs and spade",
+      "geometry": "Original smooth lofts and tubes sharing the WebGL context with the necromancer. Separate geometry buffers and idle pose cache."
     },
     "marta": {
       "height": 1.16,
@@ -64,7 +65,7 @@
     "hit",
     "fall"
   ],
-  "motion": "Legs and arms rotate around hip and shoulder pivots. Reduced motion renders static poses and instant movement.",
+  "motion": "Hip and shoulder pivots for walking and combat, moving head, scarf and jaw. Static output with reduced motion. Existing cuboids are used when WebGL is unavailable.",
   "materials": [
     "weathered stone",
     "wood grain",

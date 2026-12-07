@@ -21,6 +21,20 @@ with sync_playwright() as pw:
         page.add_init_script('''(() => {
           window.meshDraws = 0;
           window.meshCastDraws = 0;
+          window.klausDraws = new Set();
+          const meshCanvases = new WeakSet();
+          const drawImage = CanvasRenderingContext2D.prototype.drawImage;
+          CanvasRenderingContext2D.prototype.drawImage = function(source,...args) {
+            const actor=this.canvas.closest('.actor-klaus');
+            if (source instanceof HTMLCanvasElement) {
+              const context=source.getContext('webgl');
+              if ((context && !context.isContextLost()) || meshCanvases.has(source)) {
+                meshCanvases.add(this.canvas);
+                if (actor) window.klausDraws.add(actor.dataset.motion || 'idle');
+              }
+            }
+            return drawImage.call(this,source,...args);
+          };
           const draw = WebGLRenderingContext.prototype.drawArrays;
           WebGLRenderingContext.prototype.drawArrays = function(...args) {
             if (args[2] > 1000) {
@@ -37,6 +51,7 @@ with sync_playwright() as pw:
         page.wait_for_timeout(120)
         portrait=page.locator('#party .actor-necromancer canvas')
         before=portrait.evaluate('(c)=>c.toDataURL()')
+        page.wait_for_function("window.klausDraws.has('idle')")
         save=page.evaluate('(key)=>localStorage.getItem(key)',KEY)
         page.wait_for_timeout(310)
         after=portrait.evaluate('(c)=>c.toDataURL()')
@@ -74,8 +89,25 @@ with sync_playwright() as pw:
             poses=set(page.evaluate('Array.from(window.poses)'))
             assert {'cast','strike','hit','fall'}<=poses,poses
             assert page.evaluate('window.meshCastDraws > 0')
+            assert page.evaluate("window.klausDraws.has('strike')")
+            click('Emil mitnehmen')
+            # Reloadable old combat saves must also animate Klaus taking hits and falling.
+            page.evaluate('''key=>{
+              const save=JSON.parse(localStorage.getItem(key));
+              save.fight=Rules.battle(chapters[0].encounter);
+              localStorage.setItem(key,JSON.stringify(save));
+            }''',KEY)
             page.reload()
-            expect(page.get_by_text('Das Beinhaus schweigt',exact=True)).to_be_visible()
+            for _ in range(40):
+                if page.get_by_text('Die Laterne erlischt',exact=True).count():break
+                click('Zug beenden')
+            expect(page.get_by_text('Die Laterne erlischt',exact=True)).to_be_visible()
+            assert page.evaluate("window.klausDraws.has('hit') && window.klausDraws.has('fall')")
+            page.reload()
+            expect(page.get_by_text('Die Laterne erlischt',exact=True)).to_be_visible()
+            click('Kampf erneut beginnen')
+            page.reload()
+            expect(page.get_by_role('heading',name='Im Beinhaus',exact=True)).to_be_visible()
         assert not errors,errors
         print('PASS HTTP artwork, save stability, '+('touch and static reduced motion' if reduced else 'idle, cast, strike, hit, fall and victory reload'))
         page.close()

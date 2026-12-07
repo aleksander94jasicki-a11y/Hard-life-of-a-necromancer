@@ -1,15 +1,15 @@
-// Original sculpted geometry in tile units. +Y is the character's front.
-const NecromancerModel = (() => {
-  const size=224, anchorX=112, anchorY=162, pixelsPerTile=94;
+// Shared original party meshes in tile units. +Y is the character's front.
+const CharacterModels = (() => {
+  const size=256, anchorX=128, anchorY=162, pixelsPerTile=94;
   const fullTurn=2*Math.PI;
-  const bone={body:0,leftArm:1,rightArm:2,leftLeg:3,rightLeg:4,head:5,cloak:6,eyes:7};
+  const bone={body:0,leftArm:1,rightArm:2,leftLeg:3,rightLeg:4,head:5,cloak:6,eyes:7,jaw:8};
   const add=(a,b)=>a.map((v,i)=>v+b[i]);
   const sub=(a,b)=>a.map((v,i)=>v-b[i]);
   const mul=(a,n)=>a.map(v=>v*n);
   const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
   const unit=a=>mul(a,1/(Math.hypot(...a)||1));
 
-  function sculpt() {
+  function sculpt(key) {
     const data=[];
     const paint=(hex,gloss=.18,glow=0)=>[0,2,4].map(i=>parseInt(hex.slice(i,i+2),16)/255).concat(gloss,glow);
     const skin=paint('c28a63',.26), nose=paint('ce9372',.26);
@@ -64,6 +64,129 @@ const NecromancerModel = (() => {
     }
     function stroke(points,radius,mat,joint=bone.body) {
       tube(points,points.map((_,i)=>i===0||i===points.length-1?radius*.46:radius),mat,joint,7);
+    }
+
+    if(key==='klaus'){
+      const boneColor=paint('d9c59d',.24), boneLight=paint('ead8b2',.25);
+      const boneShade=paint('aa9470',.22), socket=paint('332b28');
+      const hat=paint('335f59'), hatLight=paint('4b7870'), hatDark=paint('294642');
+      const scarf=paint('657042'), scarfLight=paint('8b9454'), scarfDark=paint('485338');
+      const jacket=paint('746047'), patch=paint('9d7951'), stitching=paint('cab082');
+      const bronze=paint('a8894c',.7), feather=paint('d0b384',.27);
+      for(const side of [-1,1]){
+        const leg=side<0?bone.leftLeg:bone.rightLeg;
+        const arm=side<0?bone.leftArm:bone.rightArm;
+        oval([side*.089,.028,.055],[.043,.079,.045],leather,leg);
+        tube([[side*.087,.002,.094],[side*.090,-.016,.20],[side*.078,0,.32]],
+          [.021,.016,.024],boneColor,leg,11);
+        oval([side*.09,-.005,.21],[.024,.027,.029],boneLight,leg);
+        tube([[side*.080,.016,.255],[side*.093,.020,.17],[side*.094,.038,.094]],
+          [.009,.007,.011],boneShade,leg,8);
+        oval([side*.076,-.005,.35],[.049,.049,.055],boneColor);
+        tube([[side*.04,.029,.341],[side*.064,.045,.38],[side*.103,.005,.385]],
+          [.015,.021,.013],boneLight);
+        oval([side*.153,-.002,.674],[.047,.061,.07],jacket,arm);
+        tube([[side*.175,.001,.665],[side*.195,.019,.562],[side*.204,.033,.522]],
+          [.021,.016,.022],boneColor,arm,11);
+        oval([side*.203,.029,.523],[.026,.027,.027],boneLight,arm);
+        for(const offset of [-.013,.013])
+          tube([[side*.204+offset,.029,.516],[side*.218+offset,.035,.459],[side*.218+offset,.045,.413]],
+            [.012,.008,.014],boneColor,arm,9);
+        oval([side*.217,.050,.397],[.033,.036,.035],boneLight,arm);
+        for(let i=0;i<3;i++)
+          stroke([[side*.198+i*.016,.071,.412],[side*.198+i*.016,.085,.391],[side*.195+i*.016,.077,.375]],
+            .006,boneShade,arm);
+        tube([[side*.025,0,.685],[side*.079,.013,.694],[side*.13,0,.681]],
+          [.016,.018,.019],boneLight);
+        // Narrow open jacket leaves the ribs readable.
+        loft([[.37,side*.13,-.018,.036,.068],[.47,side*.143,-.018,.032,.077],
+          [.59,side*.137,-.028,.042,.075],[.68,side*.12,-.032,.047,.063]],
+          jacket,bone.body,14);
+        for(let i=0;i<4;i++)
+          stroke([[side*.153,.047,.424+i*.043],[side*.17,.048,.434+i*.043]],
+            .005,stitching);
+      }
+      tube([[0,-.015,.37],[0,-.035,.48],[0,-.043,.61],[0,-.035,.752]],
+        [.028,.023,.024,.023],boneColor);
+      for(let row=0;row<6;row++){
+        const z=.455+row*.041;
+        const wide=.091+Math.sin(row/5*Math.PI)*.048;
+        for(const side of [-1,1])
+          tube([[0,.074,z],[side*.063,.094,z+.004],[side*wide,.046,z+.015],
+            [side*(wide+.003),-.025,z+.025],[side*.074,-.073,z+.033]],
+            [.011,.012,.012,.013,.009],row%2?boneLight:boneColor,bone.body,9);
+      }
+      loft([[.36,0,0,.143,.079],[.388,0,0,.149,.083],[.401,0,0,.145,.081]],leather);
+      oval([0,.085,.381],[.026,.014,.020],bronze);
+      oval([-.115,.065,.436],[.029,.014,.039],patch);
+
+      // A curved grin, separate teeth, cheek arches and deep eye sockets.
+      const head=bone.head,jaw=bone.jaw;
+      loft([[.889,0,.012,.053,.045],[.922,0,.001,.086,.076],
+        [.97,0,-.008,.122,.092],[1.027,0,-.016,.126,.102],
+        [1.068,0,-.021,.101,.09],[1.092,0,-.026,.048,.045],
+        [1.10,0,-.026,.006,.006]],boneColor,head,28);
+      for(const side of [-1,1]){
+        oval([side*.061,.080,.984],[.042,.022,.039],boneShade,head);
+        oval([side*.061,.096,.984],[.034,.019,.032],socket,head);
+        stroke([[side*.024,.103,1.014],[side*.049,.107,1.024],[side*.080,.096,1.019],
+          [side*.104,.069,1.002]],.010,boneLight,head);
+        tube([[side*.112,.026,.989],[side*.106,.067,.954],[side*.073,.087,.935]],
+          [.017,.020,.014],boneLight,head,10);
+        tube([[side*.086,.002,.935],[side*.092,.052,.877],[side*.058,.100,.862],[0,.108,.86]],
+          [.016,.018,.020,.019],boneColor,jaw,12);
+        oval([side*.093,.007,.938],[.019,.022,.022],boneShade,jaw);
+      }
+      loft([[.925,0,.094,.007,.011],[.953,0,.108,.018,.013],[.973,0,.096,.006,.01]],socket,head,10);
+      // Teeth follow a dental arc with a visible gap between the two rows.
+      for(let i=0;i<9;i++){
+        const angle=(i-4)*.17,xx=Math.sin(angle)*.09,yy=.113-Math.abs(xx)*.25;
+        oval([xx,yy,.917+Math.abs(xx)*.09],[.008,.013,.017],boneLight,head,5,8);
+        oval([xx,yy+.002,.879+Math.abs(xx)*.08],[.008,.012,.013],boneLight,jaw,5,8);
+      }
+
+      loft([[.695,0,-.006,.115,.080],[.727,0,-.012,.18,.118],
+        [.759,0,-.026,.163,.106],[.777,0,-.027,.103,.07]],scarf,bone.body,24,.08);
+      tube([[.116,.031,.748],[.098,.092,.723],[.056,.12,.690],[.035,.124,.646],
+        [.020,.132,.588],[.045,.129,.530]], [.038,.039,.035,.030,.030,.019],scarfLight,bone.cloak,12);
+      for(let i=0;i<5;i++)
+        stroke([[.021+i*.009,.137,.557],[.018+i*.01,.14,.527],[.015+i*.012,.14,.511-(i%2)*.015]],
+          .005,scarfDark,bone.cloak);
+      oval([-.10,.10,.728],[.034,.019,.036],bronze);
+      oval([-.10,.119,.728],[.022,.007,.023],hatDark);
+      stroke([[-.117,.125,.728],[-.1,.128,.745],[-.083,.126,.729],[-.1,.127,.713],[-.117,.125,.728]],.004,bronze);
+
+      // Wavy brim and bent crown make Klaus recognisable from the map camera.
+      const brimRings=[.02,.50,1].map((v,j)=>Array.from({length:32},(_,i)=>{
+        const a=i/32*fullTurn,rx=.201*v,ry=.165*v;
+        return [rx*Math.cos(a)-.012,ry*Math.sin(a)-.012,
+          1.08+Math.cos(a)*.029+Math.sin(3*a)*.009*v+(j===1?.013:0)];
+      }));
+      mesh(brimRings,hat,head);
+      loft([[1.083,-.012,-.01,.130,.103],[1.118,-.025,-.013,.126,.099],
+        [1.166,-.043,-.021,.108,.086],[1.211,-.067,-.026,.074,.069],
+        [1.24,-.10,-.026,.041,.046],[1.237,-.137,-.023,.022,.025],
+        [1.217,-.154,-.018,.006,.007]],hat,head,24,.06);
+      loft([[1.098,-.02,-.013,.133,.105],[1.122,-.027,-.015,.127,.101]],leather,head,24);
+      stroke([[-.016,.103,1.126],[-.038,.087,1.17],[-.054,.067,1.208]],.004,stitching,head);
+      for(let i=0;i<4;i++)
+        stroke([[-.004-i*.012,.105-i*.012,1.137+i*.017],[-.025-i*.012,.105-i*.012,1.141+i*.017]],.004,stitching,head);
+      tube([[.10,-.028,1.117],[.139,-.046,1.182],[.181,-.048,1.241],[.19,-.045,1.283]],
+        [.009,.013,.015,.001],feather,head,8);
+      for(let i=0;i<4;i++){
+        const z=1.17+i*.022,x=.133+i*.016;
+        stroke([[x,-.047,z],[x+.022,-.044,z+.008],[x+.025,-.04,z+.022]],.006,feather,head);
+      }
+
+      // The left hand balances the shaft while the right hand swings the spade.
+      const tool=bone.rightArm;
+      stroke([[.239,.05,.14],[.237,.05,.35],[.238,.046,.56],[.239,.04,.73]],.014,wood,tool);
+      stroke([[.217,.05,.736],[.217,.05,.778],[.26,.05,.778],[.26,.05,.736]],.009,leather,tool);
+      loft([[.047,.237,.054,.003,.009],[.073,.237,.054,.043,.014],
+        [.115,.237,.054,.061,.018],[.173,.237,.054,.055,.016],[.19,.237,.054,.016,.013]],
+        paint('839792',.7),tool,12);
+      stroke([[.214,.074,.114],[.237,.076,.086],[.26,.074,.114]],.004,paint('c7c9ab',.7),tool);
+      return new Float32Array(data);
     }
 
     // Long split coat, raised collar and layered mantle from the painted silhouette.
@@ -166,7 +289,7 @@ const NecromancerModel = (() => {
     return new Float32Array(data);
   }
 
-  function buildRenderer() {
+  function buildRenderer(key) {
     const canvas=document.createElement('canvas');
     canvas.width=canvas.height=size;
     const gl=canvas.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:true});
@@ -188,7 +311,7 @@ const NecromancerModel = (() => {
       uniform vec2 direction;
       uniform vec2 swing[4];
       uniform vec2 fall;
-      uniform float breath, blink, cape, glance, cameraSlope;
+      uniform float breath, blink, cape, glance, cameraSlope, jawOpen;
       varying vec3 vNormal, vColor, vLocal;
       varying vec2 vSurface;
       vec2 rotate2(vec2 xy,vec2 cs) {return vec2(dot(xy,vec2(cs.x,-cs.y)),dot(xy,cs.yx));}
@@ -204,11 +327,15 @@ const NecromancerModel = (() => {
           p.yz=rotate2(p.yz-vec2(0.,pivot),cs)+vec2(0.,pivot);
           n.yz=rotate2(n.yz,cs);
         }
+        if(id>7.5){
+          p.yz=rotate2(p.yz-vec2(.005,.94),vec2(cos(jawOpen),sin(jawOpen)))+vec2(.005,.94);
+          n.yz=rotate2(n.yz,vec2(cos(jawOpen),sin(jawOpen)));
+        }
         if(id>4.5 && (id<5.5 || id>6.5)){
           p.xz=rotate2(p.xz-vec2(0.,.79),vec2(cos(glance),sin(glance)))+vec2(0.,.79);
           n.xz=rotate2(n.xz,vec2(cos(glance),sin(glance)));
         }
-        if(id>6.5)p.y-=blink*.025;
+        if(id>6.5 && id<7.5)p.y-=blink*.025;
         if(id>5.5 && id<6.5)p.y+=cape*(.75-p.z);
         p.z+=breath*smoothstep(.03,.78,p.z);
         p.yz=rotate2(p.yz,fall);
@@ -241,10 +368,11 @@ const NecromancerModel = (() => {
         shade+=vec3(.17,.14,.29)*blue*rim+vSurface.y*vec3(.42,.23,.42);
         gl_FragColor=vec4(shade,1.);
       }`);
+    ['position','normal','color','surface'].forEach((name,index)=>gl.bindAttribLocation(program,index,name));
     gl.linkProgram(program);
     if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
     gl.useProgram(program);
-    const data=sculpt();
+    const data=sculpt(key);
     const buffer=gl.createBuffer();
     gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
     gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);
@@ -254,23 +382,35 @@ const NecromancerModel = (() => {
       gl.enableVertexAttribArray(loc);
       gl.vertexAttribPointer(loc,3,gl.FLOAT,false,48,12*i);
     }
-    const names=['direction','swing[0]','fall','breath','blink','cape','glance','cameraSlope'];
+    const names=['direction','swing[0]','fall','breath','blink','cape','glance','cameraSlope','jawOpen'];
     const uniforms=Object.fromEntries(names.map(name=>[name,gl.getUniformLocation(program,name)]));
     gl.enable(gl.DEPTH_TEST);
     gl.viewport(0,0,size,size);
     canvas.addEventListener('webglcontextrestored',()=>{renderer=undefined;});
-    return {canvas,gl,uniforms,count:data.length/12,idleFrames:new Map()};
+    return {canvas,gl,uniforms,idleFrames:new Map(),
+      meshes:new Map([[key,{buffer,count:data.length/12}]])};
   }
 
   let renderer;
   const swing=new Float32Array(8);
-  function draw(r,x,y,z,time,direction,progress,action,t) {
+  function draw(r,x,y,z,time,direction,progress,action,t,key='necromancer') {
     if(renderer===undefined){
-      try{renderer=buildRenderer();}
-      catch(error){console.warn('Necromancer mesh unavailable',error);renderer=null;}
+      try{renderer=buildRenderer(key);}
+      catch(error){console.warn('Party mesh unavailable',error);renderer=null;}
     }
     if(!renderer||renderer.gl.isContextLost())return false;
-    const {canvas,gl,uniforms,count,idleFrames}=renderer;
+    const {canvas,gl,uniforms,idleFrames,meshes}=renderer;
+    let geometry=meshes.get(key);
+    if(!geometry){
+      const data=sculpt(key),buffer=gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
+      gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);
+      geometry={buffer,count:data.length/12};
+      meshes.set(key,geometry);
+    }
+    gl.bindBuffer(gl.ARRAY_BUFFER,geometry.buffer);
+    for(let i=0;i<4;i++)gl.vertexAttribPointer(i,3,gl.FLOAT,false,48,12*i);
+    const {count}=geometry;
     const [dx,dy]=direction;
     const closeUp=r.scale>=100;
     const [px,py]=r.project(x,y,z);
@@ -279,12 +419,12 @@ const NecromancerModel = (() => {
     // Reuse idle poses across frames. Move and combat still use their current joint angles.
     const idle=progress===undefined&&!action;
     const cycle=4;
-    const frame=idle?Math.floor(time%cycle*20):0;
-    const key=`${closeUp}/${dx}/${dy}/${frame}`;
+    const frame=idle?Math.floor(time%cycle*12):0;
+    const cacheKey=`${key}/${closeUp}/${dx}/${dy}/${frame}`;
     if(idle){
-      const cached=idleFrames.get(key);
+      const cached=idleFrames.get(cacheKey);
       if(cached){paint(cached);return true;}
-      time=frame/20;
+      time=frame/12;
     }
     const gait=progress===undefined?0:Math.sin(progress*fullTurn);
     const lift=progress===undefined?0:.027*Math.sin(progress*Math.PI)**2;
@@ -307,6 +447,7 @@ const NecromancerModel = (() => {
     gl.uniform1f(uniforms.breath,Math.sin(time*Math.PI)*.012+lift);
     gl.uniform1f(uniforms.blink,time%4>3.75&&time%4<3.90?1:0);
     gl.uniform1f(uniforms.cape,Math.sin(time*Math.PI)*.035+gait*.038);
+    gl.uniform1f(uniforms.jawOpen,key==='klaus' ? .03+.035*Math.sin(time*Math.PI)+(action==='hit'?.13:0)+(action==='strike'?.08:0):0);
     gl.uniform1f(uniforms.glance,Math.sin(time*Math.PI/2)*.036+(cast?-.14*release:0));
     gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
     gl.drawArrays(gl.TRIANGLES,0,count);
@@ -314,8 +455,8 @@ const NecromancerModel = (() => {
       const snapshot=document.createElement('canvas');
       snapshot.width=snapshot.height=closeUp?size:120;
       snapshot.getContext('2d').drawImage(canvas,0,0,snapshot.width,snapshot.height);
-      if(idleFrames.size>=400)idleFrames.delete(idleFrames.keys().next().value);
-      idleFrames.set(key,snapshot);
+      if(idleFrames.size>=800)idleFrames.delete(idleFrames.keys().next().value);
+      idleFrames.set(cacheKey,snapshot);
       paint(snapshot);
     }else paint(canvas);
     return true;

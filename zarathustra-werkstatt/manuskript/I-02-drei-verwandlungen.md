@@ -4,34 +4,50 @@ Zarathustra sagte:
 
 Dreimal verändert sich der Geist, davon will ich euch erzählen. Erst wird er zum Kamel, dann zum Löwen, und zuletzt wird aus dem Löwen ein Kind.
 
-Das Kamel geht auf die Knie. Es wartet darauf, dass man ihm etwas auflädt. Doch wenn ihr ihm nur ein Bündel Stroh bringt, fragt es euch: Was ist schwerer als das?
+Das Kamel geht auf die Knie. Es will beladen werden. Es kennt Ehrfurcht, und es hat Kraft genug, sich an der eigenen Kraft zu freuen. „Was ist schwer?“, fragt es. „Was habt ihr Schwerstes für mich?“
 
-Ist es schwer, vor anderen zuzugeben, dass man sich geirrt hat? Bei einer Wahrheit zu bleiben, die einen die Anerkennung kostet? Dort weiterzugehen, wo keiner einen begleitet? Dem noch die Hand hinzuhalten, der sie vielleicht ausschlägt?
+Ist es schwer, sich vor anderen kleinzumachen, um dem eigenen Hochmut wehzutun? Die eigene Dummheit ans Licht zu holen, damit über die eigene Weisheit auch einmal gelacht wird?
 
-Das Kamel möchte wissen, wie viel es tragen kann. Mit deinem schwersten Bündel auf dem Rücken geht es hinaus in die Wüste.
+Oder ist es schwer, die eigene Sache zu verlassen, gerade wenn sie ihren Sieg feiert? Auf den Berg zu steigen, um den, der einen in Versuchung führen will, selbst herauszufordern?
 
-Wo die Wüste am einsamsten ist, geschieht die zweite Verwandlung. Dort hebt ein Löwe den Kopf. Er will selbst bestimmen, wem dieses Stück Wüste gehört. Also sucht er seinen letzten Herrn, den großen Drachen.
+Vielleicht ist es schwerer, sich mit den kargen Funden der Erkenntnis zu begnügen, als wären es Eicheln und Gras. Für die Wahrheit zu hungern, ohne dass der Bauch derjenige ist, der knurrt.
 
-Der Drache liegt quer über dem Weg. Seine Schuppen glänzen wie goldene Tafeln. Auf jeder steht ein Gebot, das Menschen einmal für heilig hielten. Und wenn sich der Drache regt, meint man, alle Schuppen sagten zugleich: Du sollst.
+Oder krank zu sein und die Menschen heimzuschicken, die einen trösten wollen. Sich mit jemandem anzufreunden, der nicht hören kann, was man von ihm will.
 
-„Alles, was etwas wert ist, steht längst geschrieben“, sagt der Drache. „Für dein Ich will ist hier kein Platz.“
+Oder in schmutziges Wasser zu steigen, wenn sich die Wahrheit darin findet. Keinen der kalten Frösche und keine der heißen Kröten zu verscheuchen.
 
-Doch genau das sagt der Löwe: „Ich will.“
+Oder die zu lieben, die uns verachten. Dem Gespenst die Hand zu reichen, gerade wenn es uns Angst machen will.
 
-Warum, fragt Zarathustra, brauchen wir einen Löwen? Hat das Kamel nicht Kraft genug gehabt?
+All das lädt sich der Geist auf. Dann macht er sich davon, wie ein voll beladenes Kamel, hinein in seine eigene Wüste.
 
-Kraft hatte es. Es hat die Last sogar geliebt. Gerade darum ist es so schwer, jetzt Nein zu sagen. Der Löwe muss es auch dort sagen können, wo er früher selbst vor Ehrfurcht niederkniete. Er muss sich die Freiheit nehmen, die ihm der Drache niemals geben wird.
+Wo die Wüste am einsamsten ist, geschieht die zweite Verwandlung. Der Geist wird zum Löwen. Die Freiheit will er sich erkämpfen und Herr sein in seiner eigenen Wüste. Dazu sucht er den letzten, dem er gedient hat. Er will sich gegen seinen letzten Gott stellen.
 
-Aber fragt den Löwen, was er mit dieser Freiheit anfangen will, und er wird euch zunächst nur anbrüllen. Sein Nein kann etwas aus dem Weg räumen. Was danach wachsen soll, weiß es noch nicht.
+Da liegt der Drache quer über dem Weg. Golden glänzen seine Schuppen, eine nach der anderen. Auf jeder steht dasselbe: Du sollst. Seit tausend Jahren haben Menschen nach diesen Worten gelebt. Der Drache trägt alles, was ihnen etwas wert war, auf seinem Leib. Und er heißt wie seine Schuppen: Du sollst.
 
-Darum muss aus dem Löwen ein Kind werden.
+„Was immer den Dingen ihren Wert gibt, seht es an mir“, sagt der Drache. „Alle Werte sind längst geschaffen, und hier bin ich, alle auf einmal. Ein Ich will darf es nicht mehr geben.“
 
-Seht das Kind. Es hat das Gebrüll schon vergessen. Es beginnt zu spielen, als drehe sich ein Rad zum ersten Mal aus eigener Kraft. Niemand hat ihm gesagt, dass es so spielen soll. Niemand musste ihm erlauben, anzufangen. Wo eben noch der Drache lag, entsteht eine Welt, zu der das Kind Ja sagt.
+„Ich will“, sagt der Löwe.
 
-Das waren die drei Verwandlungen, von denen Zarathustra in der Stadt sprach, die man die Bunte Kuh nannte.
+Wozu brauchen wir im Geist einen Löwen, fragt Zarathustra. Hat das Lasttier nicht genug Kraft? Konnte es nicht verzichten und ehrfürchtig sein?
+
+Neue Werte schaffen kann auch der Löwe noch nicht. Aber er kann die Freiheit dafür erringen. Dazu braucht es den Löwen: für ein heiliges Nein, selbst angesichts einer Pflicht.
+
+Für den Geist, der gern getragen und verehrt hat, ist es furchtbar, sich dieses Recht einfach zu nehmen. Es kommt ihm wie Raub vor. Früher war ihm das Du sollst das Heiligste. Jetzt muss er selbst dort noch Irrtum und Willkür erkennen. Die Freiheit muss er sich von dem zurückholen, was er geliebt hat. Für diesen Raub braucht es den Löwen.
+
+Aber was kann das Kind, was der Löwe nicht konnte?
+
+Das Kind ist unschuldig. Es kann vergessen, spielen und von vorn anfangen. Wie ein Rad, das von selber anrollt. Ein erster Schwung. Ein heiliges Ja.
+
+Dieses Ja braucht das Spiel des Schaffens, sagt Zarathustra. Jetzt will der Geist aus eigenem Willen. Wer seine Welt verloren hat, gewinnt sich eine eigene.
+
+Das waren die drei Verwandlungen: Der Geist wird zum Kamel, das Kamel zum Löwen und der Löwe zum Kind.
+
+So sprach Zarathustra, als er in der Stadt war, die sie die Bunte Kuh nannten.
 
 ## Nachklang
 
-Vielleicht ist euch aufgefallen: Das Kamel wird nicht zum Tragen gezwungen. Es sucht sich gerade das Schwere aus. Der Löwe widerspricht also nicht bloß irgendeinem fremden Befehl, sondern einem Gebot, das ihm selber einmal heilig war. Und so nötig sein Nein auch sein mag, es kann noch keinen neuen Wert hervorbringen. Dafür steht das Spiel des Kindes.
+Das Kamel trägt nicht einfach, was andere ihm aufladen. Es sucht das Schwere selbst: etwa dem eigenen Sieg den Rücken zu kehren oder aus Liebe zur Wahrheit etwas Unangenehmes auszuhalten. Darum war es mir wichtig, diese seltsamen Prüfungen nicht in eine Liste guter Gewohnheiten zu verwandeln.
 
-Der Drache und die drei Verwandlungen stammen aus Nietzsches Text. Die goldenen Tafeln auf den Schuppen und einige Beispiele für die Lasten sind in dieser Fassung anders erzählt. Das Bild lässt offen, wie wir erkennen sollen, ob etwas Neues auch etwas Gutes ist. Zarathustra gibt uns dafür hier keine Liste.
+Hört auf das Wort „heilig“. Für den Löwen kann sein Nein heilig sein, gerade wenn er sich gegen sein ehemals Heiligstes wendet. Das Kind bejaht das eigene Schaffen. Sein Ja gibt dem Drachen nicht nach, und sein Spiel führt den Kampf des Löwen nicht weiter. Was es schafft, sagt Zarathustra nicht.
+
+Die goldenen Schuppen, das schmutzige Wasser und das Rad sind Bilder aus dem Original. Die Schuppen habe ich als sichtbare Schrift erzählt: Der Drache muss kein Regelbuch vorlesen. Man hört sein Gebot, bevor er zu sprechen beginnt.

@@ -12,7 +12,7 @@
 
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
-| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-02 erste Probe; Vorrede §§ 1–6 im Entwurf |
+| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-02 erste Probe; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | Quellengliederung übernehmen |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.4
+## Checkpoint 0.5
 
 - I-02 als Rohfassung mit hörbarem Nachklang begonnen und gegen Schlüsselmotive geprüft.
-- I-01 Vorrede §§ 1–6 als fortlaufende Rohfassung bis zum Ende der Begegnung mit dem Seiltänzer. §§ 4–6 anhand des [deutschen Originaltexts](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) ausgearbeitet. Als Nächstes: §§ 7–8 (Abend auf dem Markt, Warnung am Stadttor, Gastfreundschaft und Nacht im Wald), danach §§ 9–10. Nachklang erst nach der ganzen Vorrede.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. Als Nächstes: I-02 „Von den drei Verwandlungen“ Satz für Satz gegenlesen, ausgelassene Belastungsproben in die Erzählung holen und das Drachenbild sprachlich schärfen. Danach I-03 „Von den Lehrstühlen der Tugend“. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Entscheidungsfrage für die Probe: Goldtafeln behalten oder eine modernere Bildvariante ausprobieren? Kein Freigabestopp: Bis zu einer Rückmeldung bleibt der Drache als Motiv erhalten.
 
 ### Selbstprüfung I-02

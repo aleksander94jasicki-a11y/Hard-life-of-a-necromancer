@@ -76,6 +76,94 @@ Da rief einer vom Markt: „Jetzt haben wir genug über den Seiltänzer gehört.
 
 Die Menge lachte. Der Seiltänzer aber glaubte, er sei aufgerufen worden, und machte sich bereit.
 
+## Vierter Abschnitt
+
+Zarathustra sah die Leute an. Ihre Antwort verwunderte ihn. Er sprach weiter.
+
+„Stellt euch ein Seil vor, gespannt zwischen dem Tier und dem Übermenschen. Darunter ein Abgrund. Dieses Seil ist der Mensch. Gefährlich ist der erste Schritt. Gefährlich ist der nächste. Gefährlich ist es, zurückzublicken, zu zittern und stehen zu bleiben.
+
+Was den Menschen groß macht, ist, dass er eine Brücke ist. Auf einer Brücke kommt man hinüber. Man ist dort noch nicht am Ziel. Gerade dafür kann man den Menschen lieben: Er ist ein Übergang und ein Untergang.
+
+Ich liebe die, die nur leben können, indem sie untergehen. Sie sind es, die hinübergehen.
+
+Ich liebe die, die etwas mit aller Kraft verachten können, weil sie etwas anderes mit aller Kraft verehren. Ihre Sehnsucht fliegt wie ein Pfeil zum anderen Ufer.
+
+Ich liebe die, die nicht erst hinter den Sternen nach einem Grund suchen, sich hinzugeben. Sie geben sich für diese Erde hin, damit sie eines Tages dem Übermenschen gehört.
+
+Ich liebe den, der lebt, um etwas zu erkennen, und der etwas erkennen will, damit eines Tages der Übermensch lebt. Dafür nimmt er seinen eigenen Untergang in Kauf. Ich liebe den, der arbeitet und erfindet, um diesem Kommenden ein Haus zu bauen und Erde, Tiere und Pflanzen für ihn vorzubereiten. Auch er will seinen Untergang.
+
+Ich liebe den, der an seiner Tugend hängt. Sie zieht ihn hinüber und wird ihm zum Verhängnis. Ich liebe den, der keinen Tropfen seines Geistes für sich behält und ganz in dieser Tugend aufgeht. So geht er über die Brücke. Ich liebe den, der um seiner Tugend willen leben und zugleich nicht mehr leben will. Und den, der sich nicht mit immer mehr Tugenden ausstaffiert. Eine einzige kann fester sitzen als zwei: wie der eine Knoten, an dem sein ganzes Schicksal hängt.
+
+Ich liebe den, der sich verschenkt, als hätte er sich selber im Überfluss. Er braucht keinen Dank. Er verteilt keine Gegengaben, als hätte er eine Rechnung zu begleichen. Er gibt und gibt und will sich selber nicht schonen.
+
+Ich liebe den, der sich schämt, wenn der Würfel zu seinen Gunsten fällt. Habe ich falsch gespielt?, fragt er dann. Und den, der goldene Worte vorausschickt und hinterher noch mehr hält, als er versprochen hat.
+
+Ich liebe den, der für die Kommenden eintritt und die Vergangenen erlöst. An denen, die heute leben, wird er zugrunde gehen. Ich liebe den, der seinen Gott zur Rechenschaft zieht, gerade weil er ihn liebt. Der Zorn seines Gottes wird ihn treffen.
+
+Ich liebe den, dessen Seele auch dort tief ist, wo sie verwundet wurde. Schon an etwas Kleinem kann er zerbrechen, und doch geht er gern über die Brücke. Ich liebe den, in dem sich so vieles drängt, dass er sich selbst vergisst. An all dem wird er untergehen.
+
+Ich liebe den, dessen Herz und Geist frei sind. Sein Kopf denkt für sein Herz, und sein Herz treibt ihn hinüber, auch wenn ihn das zugrunde richtet.
+
+Ich liebe all die schweren Tropfen, die einzeln aus der dunklen Wolke über den Menschen fallen. Sie vergehen, aber sie kündigen den Blitz an. Ich bin selber so ein Tropfen. Und der Blitz, den ich ankündige, heißt Übermensch.“
+
+## Fünfter Abschnitt
+
+Zarathustra blickte wieder in die Menge und schwieg.
+
+Sie lachen immer noch, dachte er. Für diese Ohren habe ich keine Stimme. Muss man sie erst betäuben, damit sie mit den Augen hören? Muss man lärmen wie ein Bußprediger, der auf eine Pauke schlägt? Oder glauben sie nur einem, der kaum einen Satz herausbringt?
+
+Eins haben sie, worauf sie stolz sind: ihre Bildung. Damit unterscheiden sie sich von den Ziegenhirten. Darum mögen sie das Wort Verachtung nicht hören, wenn es ihnen selber gilt. Also rede ich zu ihrem Stolz. Ich zeige ihnen den Menschen, den sie am meisten verachten müssten: den letzten Menschen.
+
+„Es ist Zeit, dass sich der Mensch ein Ziel setzt“, sagte Zarathustra. „Jetzt ist der Boden noch reich genug, um die Saat seiner größten Hoffnung aufzunehmen. Einmal aber ist er ausgelaugt und zahm. Dann wächst kein hoher Baum mehr aus ihm.
+
+Eine Zeit kommt, in der niemand mehr einen Pfeil der Sehnsucht über den Menschen hinaus abschießt. Die Bogensehne weiß nicht mehr, wie man schwirrt. Wer einen tanzenden Stern zur Welt bringen will, muss noch Chaos in sich haben. Und ich sage euch: In euch ist noch Chaos. Aber es kommt eine Zeit, in der kein Mensch mehr einen Stern gebiert. Er kann sich dann nicht einmal mehr selbst verachten.
+
+Seht ihn euch an: den letzten Menschen.
+
+Liebe? Was ist das? Etwas schaffen? Sehnsucht? Ein Stern? So fragt der letzte Mensch und blinzelt. Die Erde ist klein geworden, und auf ihr hüpft einer herum, der alles klein macht. Seinesgleichen wird man so schwer wieder los wie Erdflöhe. Der letzte Mensch lebt am längsten.
+
+Wir haben das Glück erfunden, sagen sie und blinzeln.
+
+Sie sind aus den Gegenden weggezogen, in denen das Leben hart war. Man braucht es warm. Darum rückt man auch dem Nachbarn gern näher. Man braucht es warm. Krank zu werden oder argwöhnisch zu sein gilt als Vergehen. Alle passen auf, wohin sie treten. Wie dumm, über einen Stein zu stolpern oder über einen Menschen.
+
+Ab und zu hat ihr Gift einen angenehmen Traum zur Folge. Am Ende soll es ihnen auch das Sterben angenehm machen.
+
+Gearbeitet wird noch, zur Unterhaltung. Nur anstrengen soll die Unterhaltung nicht. Arm zu sein ist ihnen zu mühsam, reich zu sein auch. Wer will sich noch mit Regieren abplagen? Und wer mit Gehorchen? Kein Hirte, und doch nur eine Herde. Alle wollen das Gleiche, alle sind gleich. Wer anders fühlt, meldet sich von selbst in der Anstalt.
+
+Früher waren die Leute alle verrückt, sagen die Vornehmsten und blinzeln. Sie wissen alles, was je vorgefallen ist. Der Stoff zum Spotten geht ihnen nie aus. Gestritten wird noch, aber sie vertragen sich gleich wieder. Ein Streit schlägt ihnen sonst auf den Magen. Das kleine Vergnügen am Tag, das kleine Vergnügen in der Nacht: beides darf sein. Hauptsache gesund.
+
+Wir haben das Glück erfunden, sagen sie und blinzeln.“
+
+Da kam Zarathustra nicht mehr zu Wort. Die Leute jubelten.
+
+„Gib uns den letzten Menschen! Mach uns zu diesen Leuten! Den Übermenschen kannst du behalten!“
+
+Sie schnalzten vor Vergnügen mit der Zunge. Zarathustra aber wurde traurig.
+
+Sie verstehen mich nicht, dachte er. Für diese Ohren habe ich keine Stimme. Ich habe wohl zu lange in den Bergen gelebt und zu viel auf Bäche und Bäume gehört. Jetzt klinge ich für sie wie einer von den Ziegenhirten. In mir ist es still und hell wie im Gebirge am Vormittag. Sie halten mich für kalt und meine Worte für einen üblen Scherz. Und während sie über mich lachen, hassen sie mich. In ihrem Lachen ist Eis.
+
+## Sechster Abschnitt
+
+Plötzlich verstummte der Markt. Der Seiltänzer war längst aus einer kleinen Tür getreten. Hoch über der Menge ging er auf einem Seil, das zwischen zwei Türmen hing. Als er die Mitte erreichte, öffnete sich dieselbe Tür noch einmal. Ein grell gekleideter Spaßmacher kam heraus und lief ihm nach.
+
+„Weiter, du lahme Schnecke!“, schrie er. „Sonst kitzle ich dich mit meiner Ferse. Was hast du hier oben verloren? In den Turm gehörst du, hinter Schloss und Riegel. Du bist einem im Weg, der es besser kann.“
+
+Mit jedem Ruf rückte er näher. Als ihn nur noch ein Schritt von dem anderen trennte, stieß er einen Schrei aus und sprang über ihn hinweg. Der Seiltänzer sah ihn vorbeifliegen. Er verlor das Gleichgewicht. Die Stange fiel, und noch vor ihr stürzte sein Körper in die Tiefe.
+
+Die Menge stob auseinander wie Wasser, in das der Sturm fährt. Die Menschen drängten sich übereinander weg von der Stelle, an der er aufschlagen würde. Zarathustra blieb stehen. Dicht neben ihm fiel der Mann zu Boden. Er war schwer verletzt und lebte noch.
+
+Als der Seiltänzer wieder zu sich kam, kniete Zarathustra neben ihm.
+
+„Was machst du da?“, fragte er. „Ich hab immer gewusst, dass der Teufel mir eines Tages ein Bein stellt. Jetzt schleppt er mich in die Hölle. Hältst du ihn auf?“
+
+„Freund“, sagte Zarathustra, „es gibt keinen Teufel und keine Hölle. Deine Seele wird vor deinem Körper erlöschen. Du brauchst dich vor nichts mehr zu fürchten.“
+
+Der Mann sah ihn misstrauisch an. „Wenn das stimmt, verliere ich nicht viel, wenn ich sterbe. Ich bin kaum mehr als ein Tier, dem man mit Schlägen und kleinen Futterbrocken das Tanzen beigebracht hat.“
+
+„Red nicht so von dir“, sagte Zarathustra. „Du hast aus der Gefahr deinen Beruf gemacht. Daran gibt es nichts zu verachten. Jetzt kostet dich dieser Beruf das Leben. Ich werde dich mit meinen eigenen Händen begraben.“
+
+Der Sterbende antwortete nicht. Er regte nur die Hand, als suchte er Zarathustras Hand, um ihm zu danken.
+
 ## Redaktioneller Stand (nicht Teil des Hörtexts)
 
-Rohfassung §§ 1–3. Im ersten Abschnitt sind der Segen der Sonne und der Wunsch, den Becher wieder zu leeren und wieder Mensch zu werden, ausdrücklich zurückgeholt. Im zweiten bleiben Asche und Feuer, das Meer, der Gegensatz zwischen Geschenk und Almosen sowie das gemeinsame Lachen stehen. Das Lachen verhindert, dass aus dem Einsiedler ein bloßer Stichwortgeber für den Schluss wird. Im dritten bleibt „Übermensch“ vorläufig als absichtlich sperriger Leitbegriff stehen; nicht als Selbsthilfe- oder biologische Rangstufe erklären. Der Ton der Rede darf schroff bleiben. Die Kreuz-Anspielung und die wiederholten Fragen im letzten Drittel beim Lautlesen auf Wirkung prüfen. Nächster Abschnitt: § 4, Seil und Brücke. Gemeinsamer Nachklang erst nach § 10.
+Rohfassung §§ 1–6. Im ersten Abschnitt sind der Segen der Sonne und der Wunsch, den Becher wieder zu leeren und wieder Mensch zu werden, ausdrücklich zurückgeholt. Im zweiten bleiben Asche und Feuer, das Meer, der Gegensatz zwischen Geschenk und Almosen sowie das gemeinsame Lachen stehen. Das Lachen verhindert, dass aus dem Einsiedler ein bloßer Stichwortgeber für den Schluss wird. Im dritten bleibt „Übermensch“ vorläufig als absichtlich sperriger Leitbegriff stehen; nicht als Selbsthilfe- oder biologische Rangstufe erklären. Der Ton der Rede darf schroff bleiben. Die Kreuz-Anspielung und die wiederholten Fragen im letzten Drittel beim Lautlesen auf Wirkung prüfen. In § 4 bleibt die lange Reihe der Liebeserklärungen samt Wiederholungen und Untergangsmotiv hörbar. § 5 behandelt den letzten Menschen als Zarathustras Spottbild, das die Menge gegen seine Absicht bejubelt. § 6 behält den Kontrast zwischen der abstrakten Rede und der konkreten Zuwendung, ohne den Sterbenden nachträglich zu bekehren. Bei der Durchsicht die Zeile über Kopf und Herz (§ 4) gegen das gröbere Körperbild des Originals prüfen. Nächster Abschnitt: § 7, der leere Markt und der Entschluss, den Toten zu tragen. Gemeinsamer Nachklang erst nach § 10.

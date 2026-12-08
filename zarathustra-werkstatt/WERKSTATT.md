@@ -12,7 +12,7 @@
 
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
-| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-02 erste Probe; Vorrede § 1 begonnen |
+| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-02 erste Probe; Vorrede §§ 1–3 im Entwurf |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | Quellengliederung übernehmen |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.2
+## Checkpoint 0.3
 
 - I-02 als Rohfassung mit hörbarem Nachklang begonnen und gegen Schlüsselmotive geprüft.
-- I-01 Vorrede § 1 als Rohfassung begonnen. Als Nächstes: § 1 gegenlesen und § 2 mit der Begegnung des Einsiedlers schreiben, dann §§ 3–10. Nachklang erst nach der ganzen Vorrede.
+- I-01 Vorrede §§ 1–3 als Lesestrecke bis zur ersten Reaktion der Menge. § 1 gegen den [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) nachgeschärft; §§ 2–3 anhand derselben Vorlage entworfen. Als Nächstes: § 4 (Mensch als Seil und Brücke, Reihe der Liebeserklärungen) und § 5 (der letzte Mensch und die Antwort der Menge). Nachklang erst nach der ganzen Vorrede.
 - Entscheidungsfrage für die Probe: Goldtafeln behalten oder eine modernere Bildvariante ausprobieren? Kein Freigabestopp: Bis zu einer Rückmeldung bleibt der Drache als Motiv erhalten.
 
 ### Selbstprüfung I-02

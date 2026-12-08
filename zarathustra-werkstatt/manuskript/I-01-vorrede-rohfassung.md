@@ -164,6 +164,88 @@ Der Mann sah ihn misstrauisch an. „Wenn das stimmt, verliere ich nicht viel, w
 
 Der Sterbende antwortete nicht. Er regte nur die Hand, als suchte er Zarathustras Hand, um ihm zu danken.
 
+## Siebter Abschnitt
+
+Es wurde Abend. Auf dem Markt wurde es dunkel, und die Leute gingen nach Hause. Selbst Neugier und Schrecken werden irgendwann müde. Zarathustra saß neben dem Toten. Er merkte erst, wie spät es war, als ein kalter Wind über den Platz strich. Da stand er auf.
+
+„Was für ein Fang“, sagte er zu sich. „Ich wollte Menschen gewinnen und habe einen Toten gefangen. Das menschliche Leben ist unheimlich. Noch immer hat es keinen Sinn, und ein Spaßmacher kann ihm ein Ende setzen.
+
+Ich wollte ihnen zeigen, wozu sie da sind: den Übermenschen, den Blitz aus der dunklen Wolke Mensch. Aber ich bin ihnen fern. Was ich meine, hören sie nicht. Für sie stehe ich irgendwo zwischen einem Narren und einem Leichnam.
+
+Die Nacht ist dunkel. Meine Wege sind es auch. Komm, du kalter, steifer Gefährte. Ich trage dich dorthin, wo ich dich selber begraben kann.“
+
+## Achter Abschnitt
+
+Er lud sich den Toten auf den Rücken. Noch ehe er hundert Schritte gegangen war, trat einer aus dem Dunkel und flüsterte ihm ins Ohr. Es war der Mann vom Seil.
+
+„Geh fort, Zarathustra. Zu viele hier hassen dich. Die Guten und Gerechten halten dich für ihren Feind. Die Leute mit dem einzig richtigen Glauben halten dich für eine Gefahr. Du hattest Glück, dass sie über dich gelacht haben. Du hast ja auch geredet wie einer von uns Spaßmachern. Und dann hast du dich noch zu diesem toten Hund gesetzt. So tief hast du dich vor ihnen heruntergesetzt, dass du heute davongekommen bist. Mach, dass du fortkommst. Sonst spring ich morgen über dich hinweg, als Lebender über einen Toten.“
+
+Der Mann verschwand. Zarathustra ging weiter durch die dunklen Gassen. Am Stadttor hielten ihm die Totengräber eine Fackel vors Gesicht. Sie erkannten ihn.
+
+„Schaut, jetzt trägt er den toten Hund selber weg. Der feine Zarathustra wird Totengräber! Unsere Hände sind zu sauber für so einen Braten. Willst du dem Teufel etwa sein Abendessen stehlen? Guten Appetit. Hoffentlich ist er nicht der bessere Dieb. Sonst holt er euch beide.“
+
+Sie steckten lachend die Köpfe zusammen. Zarathustra ging wortlos durch das Tor.
+
+Zwei Stunden zog er an Wäldern und Sümpfen vorbei. Die Wölfe heulten vor Hunger, und irgendwann spürte er seinen eigenen. Als er ein einsames Haus sah, in dem noch ein Licht brannte, blieb er stehen.
+
+„Mein Hunger hat seltsame Launen“, sagte er. „Oft kommt er erst nach dem Essen. Heute hat er sich den ganzen Tag nicht blicken lassen. Und jetzt fällt er mich in der Nacht an wie ein Räuber.“
+
+Er klopfte. Ein Alter öffnete und hob ein Licht. „Wer kommt da und stört meinen schlechten Schlaf?“
+
+„Ein Lebender und ein Toter. Gib mir etwas zu essen und zu trinken. Tagsüber habe ich es vergessen. Wer einen Hungrigen satt macht, tut auch seiner eigenen Seele gut. So sagt man doch.“
+
+Der Alte kam mit Brot und Wein zurück. „Für Hungrige ist das hier eine schlimme Gegend. Deshalb wohne ich hier. Tiere und Menschen finden den Weg zu mir. Gib auch deinem Gefährten etwas. Der ist noch müder als du.“
+
+„Mein Gefährte ist tot. Den werde ich schwerlich zum Essen überreden.“
+
+„Das geht mich nichts an“, brummte der Alte. „Wer bei mir klopft, muss auch nehmen, was ich ihm anbiete. Esst und zieht weiter.“
+
+Zarathustra ging noch einmal zwei Stunden. Den Weg fand er im Sternenlicht. Er ging oft nachts und sah gern in die Gesichter der Schlafenden. Als es hell wurde, stand er tief im Wald und konnte keinen Pfad mehr sehen. Er legte den Toten zu seinen Häupten in einen hohlen Baum, damit ihn die Wölfe nicht fanden. Dann legte er sich selbst aufs Moos. Sein Leib war müde, in ihm war es still, und er schlief ein.
+
+## Neunter Abschnitt
+
+Zarathustra schlief lange. Die Morgenröte zog über sein Gesicht, dann der Vormittag. Als er die Augen öffnete, staunte er über die Stille des Waldes. Er sah in sich hinein und staunte noch einmal. Dann sprang er auf und jubelte wie ein Seefahrer, der endlich Land sieht.
+
+„Jetzt sehe ich es. Ich brauche Gefährten, die leben. Tote kann ich auf den Rücken laden und hintragen, wohin ich will. Ich suche Menschen, die mit mir gehen, weil sie ihrem eigenen Weg folgen wollen, und deren Weg sie dorthin führt, wohin ich will.
+
+Zu ihnen will ich sprechen. Ich will nicht der Hirte einer Herde sein und auch nicht der Hund, der sie zusammentreibt. Ich will Menschen aus der Herde fortlocken, viele. Die Herde soll ruhig zornig auf mich sein. Für die Hirten bin ich ein Räuber.
+
+Ich sage Hirten. Sie nennen sich die Guten und Gerechten. Sie nennen sich die Gläubigen des einzig richtigen Glaubens. Wen hassen die Guten und Gerechten am meisten? Den, der die Tafeln ihrer Werte zerbricht. Den nennen sie Verbrecher. Gerade er ist es, der etwas Neues schafft. Und wen hassen die Rechtgläubigen am meisten? Auch den, der ihre Tafeln zerbricht. Auch für sie ist der Schaffende der Verbrecher.
+
+Wer schafft, sucht Gefährten. Keine Leichname, keine Herde und keine Gläubigen. Er sucht Menschen, die mit ihm schaffen und neue Werte auf neue Tafeln schreiben. Er sucht Menschen für die Ernte. Auf seinem Feld ist alles reif, aber ihm fehlen die hundert Sicheln. Allein bleibt ihm nichts, als sich zu ärgern und die Ähren mit der Hand auszuraufen.
+
+Er sucht Leute, die ihre Sicheln zu schärfen wissen. Man wird sie Zerstörer schimpfen und sagen, sie verachteten Gut und Böse. Es sind die Leute, die ernten und feiern. Ich suche Menschen, die mit mir schaffen, ernten und feiern. Was soll ich noch mit Herden, Hirten und Leichnamen?
+
+Und du, mein erster Gefährte: Leb wohl. In deinem hohlen Baum bist du begraben. Ich habe dich vor den Wölfen geborgen. Jetzt muss ich dich hier lassen. Zwischen einem Morgenrot und dem nächsten ist mir etwas klar geworden.
+
+Ich werde kein Hirte und kein Totengräber. Auch zur Menge will ich nicht mehr reden. Mein letztes Wort habe ich an einen Toten gerichtet. Ich halte mich an die, die schaffen, ernten und feiern. Ihnen will ich den Regenbogen zeigen und die Stufen, die zum Übermenschen führen.
+
+Für jene, die allein leben, will ich singen, und für jene, die zu zweit allein leben. Wer noch ein Ohr für Unerhörtes hat, dem will ich das Herz mit meinem Glück schwer machen.
+
+Ich gehe meinen Weg zu meinem Ziel. Über die, die zögern und zurückbleiben, werde ich hinwegspringen. Soll mein Gang ihr Untergang sein.“
+
+## Zehnter Abschnitt
+
+Die Sonne stand im Mittag. Zarathustra hörte über sich den scharfen Ruf eines Vogels. Er sah auf und erkannte einen Adler, der weite Kreise zog. An ihm hing eine Schlange, aber nicht wie eine Beute. Sie hatte sich um seinen Hals gelegt wie eine Freundin.
+
+„Meine Tiere!“, sagte er und freute sich. „Das stolzeste und das klügste Tier unter der Sonne. Sie sind ausgezogen, um nach mir zu sehen. Sie wollen wissen, ob ich noch lebe. Lebe ich noch?
+
+Unter Menschen habe ich mehr Gefahr gefunden als unter Tieren. Und die Wege, die vor mir liegen, sind noch gefährlicher. Mögen meine Tiere mich führen.“
+
+Da erinnerte er sich an den Alten im Wald und seufzte.
+
+„Wäre ich doch klüger. Wäre mir die Klugheit von Grund auf gegeben wie meiner Schlange. Aber das kann ich nicht verlangen. Also bitte ich meinen Stolz, dass er an der Seite meiner Klugheit bleibt. Und wenn meine Klugheit mich eines Tages verlässt, sie fliegt mir ja so gern davon, dann soll mein Stolz noch mit meiner Torheit fliegen.“
+
+So begann Zarathustras Untergang.
+
+## Nachklang
+
+Am Anfang geht einer bergab, weil er mehr zu geben hat, als er behalten will. Am Ende hat er einem Menschen beigestanden. Gerade der konnte ihm nicht mehr folgen. Dazwischen liegt sein missglückter Versuch, auf einem Marktplatz gehört zu werden: Das Publikum jubelt ausgerechnet für die Zukunft, vor der er es warnen wollte.
+
+Hört noch einmal auf das Seil. Erst ist es ein Bild dafür, dass der Mensch etwas im Übergang ist. Dann hängt wirklich jemand darüber, verliert den Halt und fällt. Am nächsten Morgen will Zarathustra selbst über die Zögernden hinwegspringen. Das erinnert an den Mann, der über den Seiltänzer hinwegsetzte. Ob Zarathustra die Ähnlichkeit bemerkt, verrät die Erzählung nicht.
+
+„Untergang“ bleibt als Wort stehen. Es meint anfangs den Gang hinunter wie bei der untergehenden Sonne, bekommt am Seil aber ein ganz anderes Gewicht. Auch den „Übermenschen“ habe ich nicht durch „besserer Mensch“ ersetzt. Das wäre schon eine Deutung. Im Hörtext bleibt die Frage offen, was Zarathustra da ankündigt und warum ausgerechnet er so viel Mühe hat, es den Menschen zu sagen.
+
 ## Redaktioneller Stand (nicht Teil des Hörtexts)
 
-Rohfassung §§ 1–6. Im ersten Abschnitt sind der Segen der Sonne und der Wunsch, den Becher wieder zu leeren und wieder Mensch zu werden, ausdrücklich zurückgeholt. Im zweiten bleiben Asche und Feuer, das Meer, der Gegensatz zwischen Geschenk und Almosen sowie das gemeinsame Lachen stehen. Das Lachen verhindert, dass aus dem Einsiedler ein bloßer Stichwortgeber für den Schluss wird. Im dritten bleibt „Übermensch“ vorläufig als absichtlich sperriger Leitbegriff stehen; nicht als Selbsthilfe- oder biologische Rangstufe erklären. Der Ton der Rede darf schroff bleiben. Die Kreuz-Anspielung und die wiederholten Fragen im letzten Drittel beim Lautlesen auf Wirkung prüfen. In § 4 bleibt die lange Reihe der Liebeserklärungen samt Wiederholungen und Untergangsmotiv hörbar. § 5 behandelt den letzten Menschen als Zarathustras Spottbild, das die Menge gegen seine Absicht bejubelt. § 6 behält den Kontrast zwischen der abstrakten Rede und der konkreten Zuwendung, ohne den Sterbenden nachträglich zu bekehren. Bei der Durchsicht die Zeile über Kopf und Herz (§ 4) gegen das gröbere Körperbild des Originals prüfen. Nächster Abschnitt: § 7, der leere Markt und der Entschluss, den Toten zu tragen. Gemeinsamer Nachklang erst nach § 10.
+Vollständige Rohfassung §§ 1–10. Im ersten Abschnitt sind der Segen der Sonne und der Wunsch, den Becher wieder zu leeren und wieder Mensch zu werden, ausdrücklich zurückgeholt. Im zweiten bleiben Asche und Feuer, das Meer, der Gegensatz zwischen Geschenk und Almosen sowie das gemeinsame Lachen stehen. Das Lachen verhindert, dass aus dem Einsiedler ein bloßer Stichwortgeber für den Schluss wird. Im dritten bleibt „Übermensch“ vorläufig als absichtlich sperriger Leitbegriff stehen; nicht als Selbsthilfe- oder biologische Rangstufe erklären. Der Ton der Rede darf schroff bleiben. Die Kreuz-Anspielung und die wiederholten Fragen im letzten Drittel beim Lautlesen auf Wirkung prüfen. In § 4 bleibt die lange Reihe der Liebeserklärungen samt Wiederholungen und Untergangsmotiv hörbar. § 5 behandelt den letzten Menschen als Zarathustras Spottbild, das die Menge gegen seine Absicht bejubelt. § 6 behält den Kontrast zwischen der abstrakten Rede und der konkreten Zuwendung, ohne den Sterbenden nachträglich zu bekehren. Bei der Durchsicht die Zeile über Kopf und Herz (§ 4) gegen das gröbere Körperbild des Originals prüfen. In §§ 7–10 bleiben der Spott, die eigentümliche Gastfreundschaft, der Widerspruch zwischen eigener Richtung und selbstbestimmten Gefährten sowie der Rückruf auf das Hinwegspringen erhalten. Die doppelte Abschnittsnummer 8 im Gutenberg.org-HTML ist hier als 8 und 9 wiedergegeben. Der Nachklang bietet eine markierte Lesart des Sprungmotivs. Vor der Einstufung als gegengelesen: vollständiger Schlussvergleich, den Wechsel Erzählung/inneres Reden hören und § 4 auf den genauen Sinn von Untergang, Opfer und Wollen prüfen.

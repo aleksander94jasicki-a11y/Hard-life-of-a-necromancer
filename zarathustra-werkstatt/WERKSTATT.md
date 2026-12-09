@@ -12,7 +12,7 @@
 
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
-| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-15 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
+| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-16 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | Quellengliederung übernehmen |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.19
+## Checkpoint 0.20
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-15 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-16 „Von tausend und Einem Ziele“; Beispiele verschiedener Wertetafeln und den Übergang von tausend Völkern zu einem fehlenden Ziel erhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-16 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-17 „Von der Nächstenliebe“; Nächstenflucht, Fernstenliebe und den schaffenden Freund auseinanderhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -84,3 +84,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung I-15
 
 [Originaltext: Vom Freunde](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Dritte, der beste Feind, der schlafende Freund als fremdes und eigenes Gesicht, die harte Schale und die eigenen Ketten bleiben als Bildfolge erhalten. Die abwertenden Behauptungen über Frauen sind als Redebericht kenntlich und nicht durch die anschließende Herausforderung der Männer entschärft. Beim Gegenlesen den Korken als Rettung des Gesprächs und die Frage nach dem erwünschten Mitleid hörbar trennen.
+
+### Selbstprüfung I-16
+
+[Originaltext: Von tausend und Einem Ziele](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Die vier Wertetafeln stehen in der Reihenfolge der Vorlage; nur die dort eindeutig benannte griechische Zuordnung wird ausgesprochen. Das Werten als menschliches Schaffen, die Herde vor dem Einzelnen sowie das doppelte Feuer führen zur Frage nach dem einen Ziel. Beim Gegenlesen den „Willen zur Macht“ als Teil der Rede belassen und prüfen, ob der Unterschied zwischen einer Notlage und dem Glanz auf Kosten des Nachbarn hörbar bleibt.

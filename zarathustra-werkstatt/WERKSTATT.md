@@ -12,7 +12,7 @@
 
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
-| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-13 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
+| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-14 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | Quellengliederung übernehmen |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.17
+## Checkpoint 0.18
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-13 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-14 „Von der Keuschheit“; die Unschuld der Sinne und die widerwillige Enthaltsamkeit auseinanderhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-14 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-15 „Vom Freunde“; den Dritten im Selbstgespräch und die Spannung zwischen Freundschaft und Gegnerschaft hörbar machen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -76,3 +76,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung I-13
 
 [Originaltext: Von den Fliegen des Marktes](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Markt bleibt ein räumliches Bild: Baum und Meer stehen seinem Lärm gegenüber, der tiefe Brunnen dem erzwungenen Ja oder Nein. Die Fliegen kommen in Lob und Strafe gleichermaßen vor; der Nachklang fragt, was Zarathustra mit seiner Zuschreibung von Kleinheit selbst anfacht. Beim Gegenlesen den Satz über das zweifelhafte Gewissen des Schauspielers und den Witz über die bescheidene Eitelkeit laut prüfen.
+
+### Selbstprüfung I-14
+
+[Originaltext: Von der Keuschheit](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Hörtext unterscheidet die Unschuld der Sinne, erzwungene Enthaltsamkeit und das von selbst keusche Leben. Hündin, Teufel, Schweine und der Gast bleiben erhalten; die biblische Anspielung wird erst nach der Rede erklärt. Die Eröffnung bleibt eine zugespitzte Rede der Figur. Beim Gegenlesen den Übergang von gierigem Zuschauen zum vermeintlichen Mitleid prüfen und das Schlussbild der Gastfreundschaft gegen den vorangegangenen Spott hören.

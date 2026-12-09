@@ -12,7 +12,7 @@
 
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
-| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-18 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
+| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-19 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | Quellengliederung übernehmen |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.22
+## Checkpoint 0.23
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-18 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-19 „Von alten und jungen Weiblein“; Rahmengespräch, Stimmenwechsel und Zuschreibung der Schlussreplik klar halten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-19 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-20 „Vom Biss der Natter“; Biss und Schlangendialog erzählen, die paradoxe Rede über Vergeltung und Gerechtigkeit daran anschließen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -96,3 +96,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung I-18
 
 [Originaltext: Vom Wege des Schaffenden](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Das Gewissen der Herde klingt im Einsamen weiter; der Unterschied zwischen der Freiheit vom Joch und der Freiheit zu einem eigenen Gesetz bleibt eine Prüfung, kein Ratschlag ohne Folgen. Stern, Tatze und sieben Teufel bleiben erhalten. Die drastischen Bilder zu den Gefühlen und zum Aschewerden stehen als Redebericht; beim Gegenlesen prüfen, ob der Verlust des Wortes „Mörder“ im Hörtext die Umkehr von Angriff und Gegenwehr zu stark abschwächt. „Untergehen“ am Schluss als Rückbezug auf die Vorrede belassen.
+
+### Selbstprüfung I-19
+
+[Originaltext: Von alten und jungen Weiblein](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Hörtext unterscheidet den ungenannten Fragenden, den erzählenden Zarathustra und die alte Frau. Schwangerschaft, Spielzeug, Gehorsam und das seichte Gewässer bleiben als Behauptungen Zarathustras erhalten; das Peitschenwort gehört zur Replik der Frau. Die Überschrift bewahrt die alte Verkleinerungsform, die Erzählstimme sagt „alte Frau“. Beim Gegenlesen den Anfang und das Ende auf ihre hörbare Spiegelung prüfen und weder Ironie noch Zustimmung der Frau als entschieden voraussetzen.

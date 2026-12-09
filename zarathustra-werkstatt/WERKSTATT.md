@@ -12,7 +12,7 @@
 
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
-| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 und I-04 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
+| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-05 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | Quellengliederung übernehmen |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.8
+## Checkpoint 0.9
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 und I-04 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-05 „Von den Verächtern des Leibes“; die Begriffe Ich, Selbst und Leib im Text auseinanderhalten und den Anschluss an die Hinterweltler hörbar machen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-05 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-06 „Von den Freuden- und Leidenschaften“; das persönliche und namenlose Moment der Tugend, die Umwandlung der Leidenschaften und den Konflikt der Tugenden herausarbeiten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -40,3 +40,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung I-04
 
 [Originaltext: Von den Hinterweltlern](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der frühere Glaube Zarathustras, Asche und Feuer, das körperliche Verlangen nach Überwindung des Körpers, das Werten des Ich und der Wechsel zwischen Milde und Polemik sind erhalten. Das Kantisch klingende „Ding an sich“ bleibt im Hörtext; der Nachklang bezeichnet es als philosophischen Seitenhieb, nicht als wörtliche Kant-Exegese. Beim Gegenlesen den Übergang von der sprechenden Existenz zur aufrichtigen Rede des Ich und die zugespitzte Schlussformel zur Stimme des gesunden Leibes prüfen.
+
+### Selbstprüfung I-05
+
+[Originaltext: Von den Verächtern des Leibes](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Die begriffliche Stufenfolge Kind, waches Sprechen, Ich, Leib und Selbst bleibt in der Rede. Kriegs- und Herdenbild sowie die Paarung Schmerz und Lust bleiben erhalten. „Körper“ ist als geläufige Rede des Kindes hörbar, „Leib“ bleibt der Leitbegriff. Beim Gegenlesen das absichtlich sperrige „tut Ich“ sowie die widersprüchliche Wohn- und Identitätsmetapher prüfen, ohne das Selbst als zusätzliche Substanz einzuführen.

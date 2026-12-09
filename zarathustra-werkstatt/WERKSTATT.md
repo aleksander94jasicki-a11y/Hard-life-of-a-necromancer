@@ -12,7 +12,7 @@
 
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
-| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-22 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
+| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | Quellengliederung übernehmen |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.26
+## Checkpoint 0.27
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-22 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-23 „Von der schenkenden Tugend“, §§ 1–3; Gabe, Erde und Abschied vollständig aufnehmen, danach Teil I auf Lücken und Reihenfolge prüfen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: II-01 „Das Kind mit dem Spiegel“; Motto als Rückgriff auf I-23 und den Wechsel vom erschrockenen Träumer zur Rückkehr zu Freunden und Feinden hörbar machen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -112,3 +112,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung I-22
 
 [Originaltext: Vom freien Tode](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Hörtext führt vom fremden Gedanken des rechten Zeitpunkts über Fest, Seildreher und Äpfel zur provokanten Jesus-Deutung und zum weitergeworfenen Ball. Heikle direkte Imperative sind in Figurenbericht überführt; die Verachtung und der Widerspruch zwischen Abschied und Bleiben werden nicht verschwiegen. Beim Gegenlesen den Übergang von einer Vollendung zur Frage nach dem Erben und die verschiedenen Reifezeiten hörbar halten.
+
+### Selbstprüfung I-23 und Abschluss der Rohfassung von Teil I
+
+[Originaltext: Von der schenkenden Tugend](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Alle drei Abschnitte stehen als fortlaufender Hörtext mit einem gemeinsamen Nachklang. Bei der Endrevision die beiden Stimmwechsel und die Dopplungen von Not/Notwendigkeit und Untergehen/Hinübergehen laut prüfen; die Distanzierung der Schüler ist ebenso wichtig wie die Erdentrennung, die er in § 2 verwirft. Die Reihenfolge wurde gegen das Inhaltsverzeichnis der Vorlage geprüft: Vorrede plus 22 Reden, alle Dateien mit Nachklang, I-23 mit drei Abschnitten. Das ist eine vollständige Rohfassung von Teil I, keine abgeschlossene absatzweise Revision.

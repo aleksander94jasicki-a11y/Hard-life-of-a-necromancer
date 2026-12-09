@@ -12,7 +12,7 @@
 
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
-| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-09 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
+| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-10 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | Quellengliederung übernehmen |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.13
+## Checkpoint 0.14
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-09 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-10 „Von den Predigern des Todes“; die unterschiedlichen Stimmen der Lebensverneinung als Stimmen innerhalb Zarathustras Polemik erkennbar halten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-10 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-11 „Vom Krieg und Kriegsvolke“; Spannung zwischen Kampf um Gedanken und tatsächlicher Kriegssprache sowie die Provokation des Gehorsams hörbar machen, ohne die Rede zur Aufforderung umzudeuten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -60,3 +60,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung I-09
 
 [Originaltext: Vom Baum am Berge](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Aufstieg des jungen Mannes bleibt widersprüchlich; Blitz, Baum und Hunde verknüpfen die Rede mit der Vorrede und den vorigen Kapiteln. Das Gehen zu zweit trennt Rede und Gegenrede hörbar. Beim Gegenlesen den Übergang von der direkten Rede ins Reden über sich selbst sowie den Unterschied zwischen dem Guten und dem Edlen genauer prüfen.
+
+### Selbstprüfung I-10
+
+[Originaltext: Von den Predigern des Todes](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Die Abfolge Raubtier, Schwindsucht, Leiden, Zeugungsverzicht, Mitleid und rastlose Arbeit bleibt erkennbar. Die direkte Todesaufforderung und der feindselige Wunsch am Ende sind als zugespitzte Rede wiedergegeben, nicht an Hörende gerichtet; die Abweichung ist im Nachklang erkennbar. Bei der Endrevision die Stimmen in der Hörprobe prüfen und für die Kleidungsfarben keine konkrete historische Zuordnung ohne Beleg behaupten.

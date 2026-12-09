@@ -12,7 +12,7 @@
 
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
-| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-06 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
+| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-07 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | Quellengliederung übernehmen |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.10
+## Checkpoint 0.11
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-06 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-07 „Vom bleichen Verbrecher“; Urteil, Tat, Tatbild und nachträgliche Selbstfestlegung nicht ineinander schieben. Gewalt und Todesstrafe als literarische Rede historisch einordnen, nicht als Empfehlung. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-07 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-08 „Vom Lesen und Schreiben“; die Sprünge von Blut und Schrift zu Höhe, Lachen und Tanz und die provokante Haltung zum Lesen nicht glätten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -48,3 +48,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung I-06
 
 [Originaltext: Von den Freuden- und Leidenschaften](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Die Bewegung vom Namen zur Herde, das stammelnde Lob, die Verwandlung der Triebe, der Konflikt der Tugenden und die Rückkehr der Brücke bleiben erhalten. „Freudenschaften“ bleibt als Wortprägung. Beim Gegenlesen den Schluss nicht zu einer Warnung vor intensiven Gefühlen oder zum Rat zur Selbstaufgabe verengen; der Nachklang bietet eine markierte Lesart des Tugendkonflikts.
+
+### Selbstprüfung I-07
+
+[Originaltext: Vom bleichen Verbrecher](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der gedankliche Unterschied zwischen Tat, Tatbild und Motivdeutung bleibt erhalten, ebenso der historische Wechsel dessen, was als böse gilt. Die Sprache über Tod, Urteil und Krankheit gehört erkennbar zur Rede der Figur; der Nachklang markiert ihre Streitbarkeit. Beim Gegenlesen den Anfang mit seinem Opferwort und die Verschiebung von „Bösewicht“ zu „Feind“ hörbar halten. Den drastischen Schlusssatz über Tugend und Behagen nicht in einen Rat zur Bestrafung umdeuten.

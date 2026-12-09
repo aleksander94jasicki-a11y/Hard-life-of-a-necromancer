@@ -12,7 +12,7 @@
 
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
-| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-20 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
+| I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-21 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | Quellengliederung übernehmen |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.24
+## Checkpoint 0.25
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-20 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-21 „Von Kind und Ehe“; Senkblei, Garten und Schaffen erhalten und die Polemik als Figurenrede hörbar machen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-21 liegen als Rohfassungen mit Nachklang vor. Als Nächstes: I-22 „Vom freien Tode“; die Rede über Sterben, Vollendung und Vermächtnis als historische Figurenrede erhalten, ohne sie als Anweisung für Hörende zu formulieren. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -104,3 +104,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung I-20
 
 [Originaltext: Vom Biss der Natter](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Rollentausch zwischen verletztem Zarathustra und besorgter Natter bleibt im kleinen Dialog; die spätere Rede unterscheidet Dank, Beschämung, Rache und Gerechtigkeit. Die drastische Schlussrede ist als Aussage Zarathustras wiedergegeben. Beim Gegenlesen „das Meine“ gegen „das Seine“ hörbar schärfen und die offene Frage erhalten, ob der Nachsatz über die Beleidigung nur eine Übertreibung ist.
+
+### Selbstprüfung I-21
+
+[Originaltext: Von Kind und Ehe](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Das Senkblei, das Hinaufpflanzen, das rollende Rad und die Fackel stehen an ihrer ursprünglichen Stelle. Die Polemik ist im Mittelteil als Redebericht kenntlich; die Wendung von der Magd zum eigenen Dienen bleibt erhalten. Beim Gegenlesen den Übergang von der Ehrfurcht zu zweien zur Serie spöttischer Beispiele hörbar machen und den höheren Leib nicht kurzerhand mit einer moralisch besseren Familie gleichsetzen.

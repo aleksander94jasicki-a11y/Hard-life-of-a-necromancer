@@ -13,7 +13,7 @@
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
 | I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
-| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-03 als Rohfassungen mit Nachklang |
+| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-04 als Rohfassungen mit Nachklang |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
 
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.30
+## Checkpoint 0.31
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-03 liegen als Rohfassungen vor. Als Nächstes: II-04 „Von den Priestern“; Heldenmut, erlittenes Leid, schlafendes Schwert und Gefängnisbilder zusammenhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-04 liegen als Rohfassungen vor. Als Nächstes: II-05 „Von den Tugendhaften“; Belohnung, Gewissensbilder und die Uneinigkeit der Tugendhaften hörbar machen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -128,3 +128,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung II-03
 
 [Originaltext: Von den Mitleidigen](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Rote Wangen, das selbst gepflückte Obst, der Pilz und das Feldbett behalten ihre unterschiedlichen Funktionen. Die Kritik an der beschämenden Wohltat steht neben den schroffen Sätzen über Bettler und der Härte des Schaffenden. Beim Gegenlesen den Sprecherwechsel zum Teufel auf Verwechslung prüfen; die Ausdrucksfolge Scham, Scham der anderen und eigene Scham in der Hörprobe schärfen.
+
+### Selbstprüfung II-04
+
+[Originaltext: Von den Priestern](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Die verwandten Feinde und das schlafende Schwert gehen der Rede über das Leid voraus. Die Bilder von falscher Insel, Kirchenhöhlen und einziger Brücke bilden eine durchgehende Bewegung. Beim Gegenlesen den Übergang von Blut als Verwandtschaft zu Blut als falschem Wahrheitsbeweis schärfen und die polemische Stelle zur Kreuzigung unmissverständlich in Zarathustras Stimme halten.

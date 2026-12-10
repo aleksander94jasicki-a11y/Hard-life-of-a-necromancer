@@ -13,7 +13,7 @@
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
 | I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
-| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-18 als Rohfassungen mit Nachklang |
+| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-19 als Rohfassungen mit Nachklang |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
 
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.45
+## Checkpoint 0.46
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-18 liegen als Rohfassungen vor. Als Nächstes: II-19 „Der Wahrsager“; Weissagung, Zarathustras Verstummen, Traumerzählung und Deutung durch den Schüler unterscheiden. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-19 liegen als Rohfassungen vor. Als Nächstes: II-20 „Von der Erlösung“; Brückenszene, Rede über die Bruchstücke und das „Es war“, dann Zarathustras Abbruch und den Einwand des Gesprächspartners erhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -188,3 +188,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung II-18
 
 [Originaltext: Von großen Ereignissen](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Ausruf der fliegenden Gestalt eröffnet und beschließt die Handlung, ohne sie zu erklären. Schiffsbericht, Gerücht, Zarathustras Erzählung und Unterbrechung der Schüler bleiben unterscheidbar. Die umgestürzte Statue gewinnt in der Rede gerade durch Verachtung neue Wirkung; der zweite Feuerhund antwortet mit Gold und Lachen, nicht bloß mit Stille. Beim Gegenlesen den Übergang von der Statue zu Kirche und Staat und die leicht zu verwechselnden Stimmen am Feuerberg besonders hören.
+
+### Selbstprüfung II-19
+
+[Originaltext: Der Wahrsager](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der wiederholte Kehrvers, die dreimaligen Schläge, der Ruf „Alpa“ und das aus dem Sarg quellende Lachen bleiben an ihrer Stelle. Der Schüler kehrt den Traum um, aber Zarathustras Kopfschütteln löst ihn nicht endgültig. Beim Gegenlesen den Wechsel vom Schrecken zum Kinderlachen und den Rückbezug vom versiegten Meer auf die Einladung zum Essen prüfen, ohne Zarathustras Schlusswort zur praktischen Aufforderung zu machen.

@@ -13,7 +13,7 @@
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
 | I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
-| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-11 als Rohfassungen mit Nachklang |
+| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-12 als Rohfassungen mit Nachklang |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
 
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.38
+## Checkpoint 0.39
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-11 liegen als Rohfassungen vor. Als Nächstes: II-12 „Von der Selbst-Überwindung“; die Anrede der Weisen, das Gespräch mit dem Leben und das Ende über neue Werte trennen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-12 liegen als Rohfassungen vor. Als Nächstes: II-13 „Von den Erhabenen“; den Weg vom finsteren Jäger über den weißen Stier zur sichtbar werdenden Macht und zum Über-Helden erhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -160,3 +160,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung II-11
 
 [Originaltext: Das Grablied](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Kranz und Fluch bleiben in derselben Geste. Die Vorwürfe kehren als Reihe verschiedener geraubter Möglichkeiten wieder, bis der Tanz verstummt. Im Schluss ersetzt der Wille die verlorenen Bilder nicht. Beim Gegenlesen „Blicke/Augenblicke“ und „verwunden/überwunden“ auf hörbare Wiederkehr prüfen; die gewendete Achilles-Ferse erst im Nachklang benennen.
+
+### Selbstprüfung II-12
+
+[Originaltext: Von der Selbst-Überwindung](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Hörtext führt vom Boot mit den verhüllten Werturteilen über die drei Beobachtungen zu Gehorsam und Befehl in die Rede des Lebens. Die Unterscheidung Dasein/Leben und der Wechsel von „eure“ zu „unsere“ Wahrheiten bleiben hörbar. Beim Gegenlesen prüfen, ob der Unterschied zwischen persönlicher Selbstdisziplin und der Selbst-Überwindung des Lebens ohne Nachklang tragfähig bleibt, und das Zerbrechen von Ei und Schale nicht zu einer bloßen Fortschrittsmetapher glätten.

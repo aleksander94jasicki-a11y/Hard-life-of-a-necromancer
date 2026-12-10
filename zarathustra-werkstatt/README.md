@@ -1,6 +1,6 @@
 # Also sprach Zarathustra · Werkstattfassung
 
-Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Buch in vier Teilen, als erzählte, laut lesbare Fassung mit einem Nachklang am Ende jedes Kapitels. **Teil I liegt vollständig als Rohfassung vor.** Der Text ist noch nicht fertig lektoriert oder eingesprochen.
+Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Buch in vier Teilen, als erzählte, laut lesbare Fassung mit einem Nachklang am Ende jedes Kapitels. **Teile I und II liegen vollständig als Rohfassungen vor.** Der Text ist noch nicht fertig lektoriert oder eingesprochen.
 
 ## Teil I · Lesen in Originalreihenfolge
 
@@ -27,6 +27,31 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Von Kind und Ehe](manuskript/I-21-kind-und-ehe.md)
 - [Vom freien Tod](manuskript/I-22-vom-freien-tode.md)
 - [Von der schenkenden Tugend](manuskript/I-23-schenkende-tugend.md)
+
+## Teil II · Lesen in Originalreihenfolge
+
+- [Das Kind mit dem Spiegel](manuskript/II-01-kind-mit-dem-spiegel.md)
+- [Auf den glückseligen Inseln](manuskript/II-02-glueckselige-inseln.md)
+- [Von den Mitleidigen](manuskript/II-03-mitleidige.md)
+- [Von den Priestern](manuskript/II-04-priester.md)
+- [Von den Tugendhaften](manuskript/II-05-tugendhafte.md)
+- [Vom Gesindel](manuskript/II-06-gesindel.md)
+- [Von den Taranteln](manuskript/II-07-taranteln.md)
+- [Von den berühmten Weisen](manuskript/II-08-beruehmte-weise.md)
+- [Das Nachtlied](manuskript/II-09-nachtlied.md)
+- [Das Tanzlied](manuskript/II-10-tanzlied.md)
+- [Das Grablied](manuskript/II-11-grablied.md)
+- [Von der Selbst-Überwindung](manuskript/II-12-selbst-ueberwindung.md)
+- [Von den Erhabenen](manuskript/II-13-von-den-erhabenen.md)
+- [Vom Lande der Bildung](manuskript/II-14-land-der-bildung.md)
+- [Von der unbefleckten Erkenntnis](manuskript/II-15-unbefleckte-erkenntnis.md)
+- [Von den Gelehrten](manuskript/II-16-gelehrte.md)
+- [Von den Dichtern](manuskript/II-17-dichter.md)
+- [Von großen Ereignissen](manuskript/II-18-grosse-ereignisse.md)
+- [Der Wahrsager](manuskript/II-19-wahrsager.md)
+- [Von der Erlösung](manuskript/II-20-erloesung.md)
+- [Von der Menschen-Klugheit](manuskript/II-21-menschen-klugheit.md)
+- [Die stillste Stunde](manuskript/II-22-stillste-stunde.md)
 
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 

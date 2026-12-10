@@ -13,7 +13,7 @@
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
 | I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
-| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-08 als Rohfassungen mit Nachklang |
+| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-09 als Rohfassungen mit Nachklang |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
 
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.35
+## Checkpoint 0.36
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-08 liegen als Rohfassungen vor. Als Nächstes: II-09 „Das Nachtlied“; Refrain und Gegensätze von Licht und Nacht, Geben und Nehmen beibehalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-09 liegen als Rohfassungen vor. Als Nächstes: II-10 „Das Tanzlied“; den erzählten Tanz, das Gespräch mit Leben und Weisheit sowie die Frage am Abend trennen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -148,3 +148,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung II-08
 
 [Originaltext: Von den berühmten Weisen](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der freie Geist bleibt Wolf und Löwe, der berühmte Weise Esel im goldenen Geschirr; der erkannte Nutzen seines Dienstes steht neben dem Spott. Vier wiederholte Fragen rhythmisieren den Übergang von der Wüste über den eiskalten Brunnen zum Segel. Bei der Überarbeitung den „Umweg“ des Unglaubens und den Gegensatz von Stolz und Bescheidenheit des Geistes hörbar schärfen.
+
+### Selbstprüfung II-09
+
+[Originaltext: Das Nachtlied](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Doppelrefrain kehrt unverändert wieder, und das Ende wechselt ausdrücklich zum Gesang. Die Gegensätze von Schenken und Nehmen, Licht und Wärme, Überfluss und Hunger tragen das Lied. Beim Gegenlesen die Bilder von Brust und Euter als absichtlichen Wechsel erhalten und prüfen, ob „zuletzt“ die ungewöhnliche kleinste Kluft hörbar paradox lässt.

@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-22 vollständig als Rohfassungen mit Nachklang; Lesereihenfolge im README verlinkt |
-| III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Motto und III-01 als Rohfassung mit Nachklang |
+| III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Motto sowie III-01 und III-02 als Rohfassungen mit Nachklang |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
 
 Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein Ersatz für die spätere vollständige Kapitelkarte. In der Vorrede die zehn nummerierten Abschnitte lückenlos erfassen; in den Teilen II–IV verschachtelte Abschnitte erhalten.
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.50
+## Checkpoint 0.51
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. Teil II liegt mit allen 22 Kapiteln vollständig als Rohfassung vor und ist im README verlinkt. Teil III beginnt mit dem Motto aus I-08 und III-01 „Der Wanderer“ als Rohfassung. Als Nächstes: III-02 „Vom Gesicht und Rätsel“, beide Abschnitte mit dem Rahmengespräch auf dem Schiff, dem Torweg und der zweiten Vision getrennt erhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. Teil II liegt mit allen 22 Kapiteln vollständig als Rohfassung vor und ist im README verlinkt. Teil III beginnt mit dem Motto aus I-08; III-01 und III-02 (beide Abschnitte) liegen als Rohfassungen vor. Als Nächstes: III-03 „Von der Seligkeit wider Willen“; die Nachmittagsstunde, die Verantwortung für seine Kinder und das wider Willen kommende Glück in ihrer Folge halten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -208,3 +208,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung III-01
 
 [Originaltext: Der Wanderer](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Das Motto wiederholt die eigene Fassung von I-08. Der Aufstieg über die Insel ist von der Rede der Stunde und dem Abstieg unter die Klippen unterscheidbar. Das Meer ist zuerst Herkunft der Berge, dann ein warm atmendes Ungeheuer; der zweite Lacher kippt in die Erinnerung an die Freunde. Beim Gegenlesen den Übergang von der wiederholten Anrede der Stunde zu Zarathustras eigener Rede und den absichtlichen Wechsel von Härte zu Mitleid hören.
+
+### Selbstprüfung III-02
+
+[Originaltext: Vom Gesicht und Rätsel](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Schiffsrahmen, die beiden Abschnitte und die abrupte Rückkehr vom Tor zum einsamen Mondschein sind erkennbar. Der Zwerg behauptet, die Zeit laufe im Kreis; Zarathustra fragt nach dem Wiederkommen gerade dieses Augenblicks. Der Nachklang löst weder das Rätsel des Hirten noch den Widerspruch zwischen Mut und Mitleid auf. Bei der Absatzrevision den Wechsel vom „Geist der Schwere“ zum „Zwerg“ als dieselbe Gestalt und die wiederholte Anrede der Seeleute hörbar machen.

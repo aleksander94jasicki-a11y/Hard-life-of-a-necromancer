@@ -13,7 +13,7 @@
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
 | I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
-| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-13 als Rohfassungen mit Nachklang |
+| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-14 als Rohfassungen mit Nachklang |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
 
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.40
+## Checkpoint 0.41
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-13 liegen als Rohfassungen vor. Als Nächstes: II-14 „Vom Lande der Bildung“; den Sprung aus der Zukunft in die Gegenwart und die Bildfolge aus Farbe, Spiegeln, Maske und Skelett erhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-14 liegen als Rohfassungen vor. Als Nächstes: II-15 „Von der unbefleckten Erkenntnis“; Mond und Sonne, den Vorwurf des interesselosen Sehens und das Schlussbild der Sonne am Meer in ihrer Abfolge erhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -168,3 +168,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung II-13
 
 [Originaltext: Von den Erhabenen](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der finstere Jäger, das unüberwundene Tier, der weiße Stier und die tragende Säule bauen den Widerspruch zwischen Stärke und Schönheit auf. Das Lösen und Erlösen hat verschiedene Gegenstände nicht miteinander vertauscht: Rätsel werden gelöst, Ungeheuer bezwungen, beide sollen erlöst werden. Beim Gegenlesen den Übergang von der Einzelbeobachtung zur Anrede an alle Erhabenen und zurück zum Gewaltigen schärfen; „Gehobener“ und „Über-Held“ bleiben verschiedene Bilder.
+
+### Selbstprüfung II-14
+
+[Originaltext: Vom Lande der Bildung](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Flug aus der Zukunft und die Suche nach dem Land der Kinder rahmen die Karikatur. Die fünfzig Kleckse und Spiegel, die Nieren, das Gerippe, der Rippenwitz und das Bündel bleiben in ihrer Folge. Der Nachklang liest die Polemik als enttäuschte Heimkehr, nicht als pauschale Absage an Bildung. Beim Gegenlesen „Träume, die wahr sprachen“ auf die Offenheit der „Wahr-Träume“ prüfen und die Schlusswendung über Wiedergutmachung nicht mit einer Rückkehr zu den Ländern der Eltern verwechseln.

@@ -13,7 +13,7 @@
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
 | I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
-| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-20 als Rohfassungen mit Nachklang |
+| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-21 als Rohfassungen mit Nachklang |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
 
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.47
+## Checkpoint 0.48
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-20 liegen als Rohfassungen vor. Als Nächstes: II-21 „Von der Menschen-Klugheit“; Abhang und doppelten Willen, die drei Klugheiten und die wechselnden Verkleidungen am Schluss erhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-21 liegen als Rohfassungen vor. Als Nächstes: II-22 „Die stillste Stunde“, Schluss von Teil II; die Stimme im inneren Gespräch und seinen Abschied von den Freunden trennen, dann den vollständigen Teil-II-Index im README ergänzen und prüfen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -196,3 +196,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung II-20
 
 [Originaltext: Von der Erlösung](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Die körperlichen Vergleiche bleiben der Figurenrede zugeordnet; der Mann auf der Brücke erhält das letzte Wort. „Es war“, andere Steine und der Geist der Rache bilden eine durchgehende Folge. Die Predigt des Wahnsinns spricht anders als Zarathustras Gegenrede. Beim Gegenlesen den Übergang von „so wollte ich es“ zu den beiden folgenden Zeiten und das unvermittelte Verstummen prüfen; nicht entscheiden, ob „zurückwollen“ mit bloßem Annehmen gelöst ist.
+
+### Selbstprüfung II-21
+
+[Originaltext: Von der Menschen-Klugheit](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Blick stürzt bei Zarathustra in die Höhe, während seine Hand Halt unten sucht. Erste, zweite und dritte Klugheit bleiben in ihrer Folge; der Über-Drache und die letzte, auch gegen sich selbst gerichtete Verkleidung schließen die Rede. Beim Gegenlesen den Wechsel vom Necken über Furcht zum Grausen vor den entkleideten „Besten“ hörbar halten. Den Über-Drachen nicht mit dem Drachen aus I-02 gleichsetzen.

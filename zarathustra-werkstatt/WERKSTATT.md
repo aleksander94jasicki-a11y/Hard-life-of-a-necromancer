@@ -13,7 +13,7 @@
 | Teil | Arbeitsstruktur | Status |
 | --- | --- | --- |
 | I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
-| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-06 als Rohfassungen mit Nachklang |
+| II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-07 als Rohfassungen mit Nachklang |
 | III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Quellengliederung übernehmen |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
 
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.33
+## Checkpoint 0.34
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-06 liegen als Rohfassungen vor. Als Nächstes: II-07 „Von den Taranteln“; Netz, Rache und den Unterschied zwischen Gerechtigkeit und Gleichheitskritik in der Figurenrede hörbar machen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. II-01 bis II-07 liegen als Rohfassungen vor. Als Nächstes: II-08 „Von den berühmten Weisen“; Verhältnis zum Volk und den Bildwechsel von der Wüste zum Segel erhalten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -140,3 +140,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung II-06
 
 [Originaltext: Vom Gesindel](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Brunnen, Feuer und Frucht werden zuerst verdorben und in der Höhe neu aufgenommen; die vorläufige Freiheit vom Ekel endet nicht in Versöhnung. Die Zuschreibungen bleiben Zarathustras Rede. Beim Gegenlesen den Übergang von der selbstauferlegten Abstumpfung zu den verjüngten Augen prüfen; der abwertende historische Vergleich für diesen Rückzug wurde in einen Zustand umformuliert.
+
+### Selbstprüfung II-07
+
+[Originaltext: Von den Taranteln](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Hörtext führt vom ersten Zittern des Netzes über die Befreiung von der Rache zum wirklichen Biss und zur Säule. Die politische Polemik gegen Gleichheit bleibt Zarathustras eigene Behauptung, keine Erzählerwahrheit; die konflikthafte Schönheit der Tempelbögen glättet sie nicht. Beim Gegenlesen den Übergang von der vorgestellten Rede der Spinnen zum Sprecher am Tempel und die Wiederholung von „sicher und schön“ prüfen.

@@ -311,3 +311,103 @@ Darum sollen ehrliche Menschen einander sagen: Wir lieben uns. Jetzt wollen wir 
 Gebt uns eine Frist, eine kleine Ehe, damit wir sehen, ob wir zur großen taugen. Immer zu zweit zu sein ist eine große Sache.
 
 Das rate ich ehrlichen Menschen. Was wäre meine Liebe zum Übermenschen und zu allem, was kommen soll, wenn ich ihnen anders riete? Der Garten der Ehe soll euch dabei helfen, euch nicht bloß fortzupflanzen, meine Brüder, sondern hinauf.
+
+### 25
+
+Wer über alte Ursprünge weise geworden ist, sucht am Ende nach Quellen der Zukunft. Nach neuen Ursprüngen.
+
+Meine Brüder, es dauert nicht mehr lange. Neue Völker werden entspringen. Neue Quellen werden in neue Tiefen rauschen.
+
+Ein Erdbeben verschüttet viele Brunnen. Viele müssen deshalb verdursten. Aber es bringt auch verborgene Kräfte und Heimlichkeiten ans Licht. Wenn alte Völker beben, brechen neue Quellen auf.
+
+Und wenn einer ruft: „Hier ist ein Brunnen für viele Durstige, ein Herz für viele, die sich sehnen, ein Wille für viele Werkzeuge“, dann sammeln sich um ihn Menschen, die etwas versuchen. Das ist ein Volk.
+
+Wer kann befehlen? Wer muss gehorchen? Das wird dort ausprobiert. Wie lange sie suchen, raten, scheitern, lernen und es wieder versuchen!
+
+Die menschliche Gesellschaft, so lehre ich, ist ein Versuch. Ein langes Suchen. Aber sie sucht den, der befehlen kann. Ein Versuch, meine Brüder, kein Vertrag! Zerbrecht mir dieses Wort der Zaghaften und Halbherzigen!
+
+### 26
+
+Meine Brüder, von wem geht die größte Gefahr für die Zukunft der Menschen aus? Sind es nicht die Guten und Gerechten?
+
+Sie sprechen es aus und glauben es auch im Herzen: Wir wissen schon, was gut und gerecht ist. Wir besitzen es längst. Wehe denen, die da noch suchen!
+
+Wie viel Schaden die Bösen auch anrichten mögen: Am schlimmsten ist der Schaden, den die Guten anrichten. Und wie viel Schaden die Verleumder der Welt auch anrichten mögen: Am schlimmsten bleibt der Schaden der Guten.
+
+Einer hat diesen Guten und Gerechten einmal ins Herz gesehen und sie Pharisäer genannt. Aber man verstand ihn nicht. Sie selber durften ihn gar nicht verstehen. Ihr gutes Gewissen hält ihren Geist gefangen. Wie unermesslich klug die Dummheit der Guten ist!
+
+Zarathustra behauptet, die Guten müssten so sein. Sie hätten keine Wahl. Wer sich eine eigene Tugend erfinde, den müssten sie kreuzigen. Für ihn ist das die Wahrheit.
+
+Ein Zweiter entdeckte das Land der Guten und Gerechten, ihr Herz und ihren Boden. Er fragte: Wen hassen sie am meisten?
+
+Den Schaffenden. Den, der Tafeln und alte Werte bricht. Aus dem Brecher machen sie in ihrer Sprache den Verbrecher.
+
+Die Guten können nicht schaffen, sagt Zarathustra. Sie sind immer der Anfang vom Ende. Wer neue Werte auf neue Tafeln schreibt, den kreuzigen sie. Sie opfern sich die Zukunft. Mit ihm kreuzigen sie die ganze Zukunft der Menschen.
+
+### 27
+
+Meine Brüder, habt ihr auch dieses Wort verstanden? Und was ich einst vom letzten Menschen sagte?
+
+Von wem geht die größte Gefahr für die Zukunft der Menschen aus? Sind es nicht die Guten und Gerechten?
+
+„Zerbrecht mir die Guten und Gerechten!“, ruft Zarathustra. Meine Brüder, habt ihr auch dieses Wort verstanden?
+
+### 28
+
+Ihr lauft vor mir davon? Ihr erschreckt? Ihr zittert vor diesem Wort?
+
+Meine Brüder, erst als ich euch hieß, die Guten und ihre Tafeln zu zerbrechen, habe ich den Menschen auf seine hohe See hinausgeschickt.
+
+Jetzt kommt der große Schrecken. Jetzt sieht er sich entsetzt um. Jetzt kommen die große Krankheit, der große Ekel, die große Seekrankheit.
+
+Falsche Küsten haben euch die Guten gezeigt. Falsche Sicherheit haben sie euch versprochen. In ihren Lügen seid ihr geboren worden und habt euch geborgen gefühlt. Bis auf den Grund haben die Guten alles verlogen und verbogen.
+
+Aber wer das Land Mensch entdeckte, entdeckte auch das Land der menschlichen Zukunft. Jetzt sollt ihr mir geduldige und standhafte Seefahrer sein!
+
+Lernt rechtzeitig, aufrecht zu gehen, meine Brüder. Das Meer stürmt. Viele werden sich an euch wieder aufrichten wollen.
+
+Das Meer stürmt. Alles liegt im Meer. Wohlan, ihr alten Seemannsherzen!
+
+Was kümmert uns das Vaterland? Unser Steuer hält auf das Land unserer Kinder zu. Dorthinaus stürmt unsere Sehnsucht, stürmischer als das Meer.
+
+### 29
+
+„Warum bist du so hart?“, fragte die Kohle aus dem Küchenherd einmal den Diamanten. „Sind wir nicht nahe verwandt?“
+
+Warum seid ihr so weich? Das frage ich euch, meine Brüder. Seid ihr nicht meine Brüder?
+
+Warum weicht ihr aus, warum gebt ihr nach? Warum verleugnen eure Herzen so viel? Und warum liegt so wenig Schicksal in euren Blicken?
+
+Wenn ihr nicht selber Schicksal sein wollt, unerbittlich, wie wollt ihr mit mir siegen? Wenn eure Härte nicht blitzen will, nicht scheiden und schneiden, wie wollt ihr einmal mit mir schaffen?
+
+Die Schaffenden sind hart, sagt Zarathustra. Es soll sie beglücken, ihre Hand auf Jahrtausende zu drücken wie auf Wachs. Es soll sie beglücken, auf den Willen von Jahrtausenden zu schreiben wie auf Erz. Härter als Erz, edler als Erz. Ganz hart ist nur das Edelste.
+
+Diese neue Tafel stellt er über seine Brüder. Darauf steht: Werdet hart!
+
+### 30
+
+Du, mein Wille! Du wendest jede Not. Du bist meine Notwendigkeit. Bewahre mich vor den kleinen Siegen!
+
+Was sich in meiner Seele fügt, nenne ich Schicksal. Du bist in mir und über mir. Bewahre mich. Spare mich für ein großes Schicksal auf.
+
+Heb dir deine letzte Größe für dein Letztes auf, mein Wille. Sei unerbittlich in deinem Sieg. Ach, wer ist nicht schon seinem eigenen Sieg unterlegen? Wem sind in dieser trunkenen Dämmerung nicht die Augen dunkel geworden? Wessen Füße sind im Siegen nicht getaumelt und haben das Stehen verlernt?
+
+Im großen Mittag will ich bereit und reif sein. Wie glühendes Erz, wie eine Wolke voll Blitz, wie ein Euter, das von Milch schwillt.
+
+Bereit für mich selber und für meinen verborgensten Willen. Ein Bogen, der nach seinem Pfeil verlangt. Ein Pfeil, der nach seinem Stern verlangt.
+
+Ein Stern, reif und bereit in seinem Mittag. Glühend, durchbohrt, selig unter den vernichtenden Pfeilen der Sonne.
+
+Selber eine Sonne. Ein unerbittlicher Sonnenwille, bereit, im Siegen zu vernichten.
+
+Du, mein Wille, du Wende aller Not, du meine Notwendigkeit! Spare mich auf für einen großen Sieg!
+
+So sprach Zarathustra.
+
+## Nachklang
+
+Am Anfang sitzt einer zwischen Scherben und halbfertigen Tafeln. Er hat die alten Gewissheiten zerbrochen, aber über die neuen hat er noch nicht das letzte Wort gesprochen. Das merkt man schon im achten Abschnitt. Die Leute glauben, die Geländer über dem Fluss seien fest. Dann kommt der Tauwind. Er bricht das Eis, und das Eis nimmt die Geländer mit. Dass anstelle der alten Sicherheiten sofort neue bereitstehen sollen, verspricht Zarathustra nicht.
+
+Auch seine eigenen Tafeln reden nicht mit einer Stimme. Einmal will er das Fallende noch stoßen. Gleich darauf hält er es für mutiger, vorbeizugehen und das Schwert ruhen zu lassen. Den erschöpften Wanderer lässt er schlafen. Und wenn er am Ende Härte fordert, stellt sich die Frage, gegen wen diese Härte sich richtet. Seine Brüder sollen hart werden. Er selbst bittet darum, nicht schon den kleinen Siegen zu erliegen.
+
+Achte auf die zwei Bilder vom Untergehen. In der Erinnerung beschenkt die untergehende Sonne noch den ärmsten Fischer mit einem goldenen Ruder. Am Schluss ist die Sonne bereit zu vernichten, und der Stern, nach dem der Pfeil verlangt hat, lässt sich durchbohren. Dieselbe Glut kann geben und zerstören. Zarathustra hat beide Bilder für seinen eigenen Weg gewählt. Er lässt sie nebeneinander stehen.

@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-22 vollständig als Rohfassungen mit Nachklang; Lesereihenfolge im README verlinkt |
-| III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Motto sowie III-01 bis III-13 als Rohfassungen mit Nachklang |
+| III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Motto sowie III-01 bis III-14 als Rohfassungen mit Nachklang |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
 
 Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein Ersatz für die spätere vollständige Kapitelkarte. In der Vorrede die zehn nummerierten Abschnitte lückenlos erfassen; in den Teilen II–IV verschachtelte Abschnitte erhalten.
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.65
+## Checkpoint 0.66
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. Teil II liegt mit allen 22 Kapiteln vollständig als Rohfassung vor und ist im README verlinkt. Teil III beginnt mit dem Motto aus I-08; III-01 bis III-13 liegen als Rohfassungen vor; III-12 „Von alten und neuen Tafeln“ umfasst alle 30 Abschnitte mit einem gemeinsamen Nachklang. § 9 ist die zweite „8“ des verwendeten Gutenberg-Digitaltexts und wurde fortlaufend nummeriert. Als Nächstes: III-14 „Von der grossen Sehnsucht“; die Anrede an die Seele aus dem schweigenden Ende von III-13 aufnehmen und die Wiederholungen bis zur Schlussfrage bewahren. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. Teil II liegt mit allen 22 Kapiteln vollständig als Rohfassung vor und ist im README verlinkt. Teil III beginnt mit dem Motto aus I-08; III-01 bis III-14 liegen als Rohfassungen vor; III-12 „Von alten und neuen Tafeln“ umfasst alle 30 Abschnitte mit einem gemeinsamen Nachklang. § 9 ist die zweite „8“ des verwendeten Gutenberg-Digitaltexts und wurde fortlaufend nummeriert. Als Nächstes: III-15 „Das andere Tanzlied“, mit allen drei Abschnitten; Tanz, Gespräch und Mitternachtslied unterscheidbar halten. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -268,3 +268,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung III-13
 
 [Originaltext: Der Genesende](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Aufruf und der Sturz, die sieben Tage und die wechselnden Stimmen sind getrennt. Das Leierlied der Tiere bleibt von Zarathustras Würgen und von der Rede unterschieden, die sie ihm für den Fall seines Todes zuschreiben. Der eigene Bezug zur Hirtenvision ist im Nachklang als Bildanschluss beschrieben, nicht als endgültige Auflösung. Beim Lautlesen prüfen, ob der Einsatz des hypothetischen Ichs und die Rückkehr zur Erzählerstimme auch ohne Anführungszeichen hörbar bleiben.
+
+### Selbstprüfung III-14
+
+[Originaltext: Von der grossen Sehnsucht](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Die Anrufung führt durch Befreiung, Fülle, die Frage des Dankes und den Übergang von Tränen zu Gesang. Die blaue Glocke, das Winzermesser und das goldene Boot bleiben als eigene Bilder erhalten. Bei der Lautprobe die wiederholte Anrede nicht beschleunigen und die beiden Dankfragen hörbar unterscheiden. Der namenlose Winzer bleibt namenlos.

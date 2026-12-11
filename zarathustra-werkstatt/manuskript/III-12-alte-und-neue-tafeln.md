@@ -109,3 +109,115 @@ Aber der Tauwind predigt dagegen. Er ist ein Stier, nur keiner, der pflügt. Ein
 Meine Brüder, ist jetzt nicht alles im Fluss? Sind die Geländer und Stege nicht ins Wasser gefallen? Wer hielte sich da noch an Gut und Böse fest?
 
 „Wehe uns! Heil uns! Der Tauwind weht!“ So predigt durch alle Gassen, meine Brüder.
+
+### 9
+
+Ein alter Wahn trägt den Namen Gut und Böse. Sein Rad hat sich bisher um Wahrsager und Sterndeuter gedreht.
+
+Einst glaubte man den Sterndeutern und Wahrsagern. Darum hieß es: Alles ist Schicksal. Du sollst, weil du musst.
+
+Dann traute man keinem Wahrsager und keinem Sterndeuter mehr. Jetzt hieß es: Alles ist Freiheit. Du kannst, weil du willst.
+
+Meine Brüder, bisher haben die Menschen manches über die Sterne und die Zukunft geglaubt und nichts darüber gewusst. So haben sie auch von Gut und Böse bisher geglaubt, nicht gewusst.
+
+### 10
+
+Raub nicht. Töte nicht. Solche Worte nannte man einst heilig. Vor ihnen zog man die Schuhe aus, senkte den Kopf und ging auf die Knie.
+
+Aber wo, fragt Zarathustra, hat es je kühnere Räuber und Totschläger gegeben als diese heiligen Worte selbst?
+
+Er fragt, ob im Leben selber nicht schon Raub und Töten stecken. Hat man die Wahrheit totgeschlagen, als man solche Worte heilig nannte? War es eine Predigt des Todes, heiligzusprechen, was dem Leben widerspricht und von ihm abrät?
+
+Meine Brüder, zerbrecht mir die alten Tafeln! Zerbrecht sie!
+
+### 11
+
+Das Vergangene tut mir leid. Es ist ausgeliefert. Jedes Geschlecht, das kommt, hat es in der Hand. Seine Gnade, sein Geist und sein Wahnsinn entscheiden, welche Brücke es sich aus dem baut, was war.
+
+Ein großer Gewaltherrscher könnte kommen, ein schlauer Unhold. Mit Gnade und Ungnade könnte er die ganze Vergangenheit so lange pressen und zurechtbiegen, bis sie ihm als Brücke dient. Bis alles Vergangene zu seinem Vorzeichen wird, zu seinem Ausrufer und seinem Hahnenschrei.
+
+Eine andere Gefahr macht mir ebenso zu schaffen. Was der Pöbel vom Vergangenen weiß, reicht bis zum Großvater. Beim Großvater hört für ihn die Zeit auf. Wenn der Pöbel eines Tages herrscht, könnte er alle Zeit in seichtem Wasser ertränken.
+
+Darum brauchen wir einen neuen Adel, meine Brüder. Einen Gegner des Pöbels und der Gewaltherrscher. Auf neue Tafeln muss er neu schreiben, was edel sein heißt.
+
+Viele Edle braucht es dafür, und vielerlei Edle. So wie ich es einst im Gleichnis von den Göttern sagte: Göttlich ist gerade, dass es viele Götter gibt und keinen einzigen, der allein Gott ist.
+
+### 12
+
+Meine Brüder, ich weihe euch zu einem neuen Adel und weise euch den Weg dorthin. Ihr sollt Zukunft zeugen, heranziehen und aussäen. Keinen Adel meine ich, wie ihn Händler für ihr Gold kaufen können. Was sich mit einem Preis versehen lässt, ist wenig wert.
+
+Eure Ehre soll nicht mehr davon kommen, wo ihr herkommt. Sie soll davon kommen, wohin ihr geht. Euer Wille und euer Fuß, der über euch hinauswill, sollen euch Ehre machen.
+
+Nicht der Dienst bei einem Fürsten. Was liegt noch an Fürsten? Auch nicht, dass ihr euch als Stütze vor etwas gestellt habt, das schon stand, damit es noch fester steht.
+
+Und nicht, dass euer Geschlecht bei Hofe höfisch wurde. Dass ihr gelernt habt, bunt wie Flamingos stundenlang in flachen Teichen zu stehen. Stehen zu können ist ein Verdienst für Hofleute. Der Lohn nach dem Tod ist in ihren Augen wohl, endlich sitzen zu dürfen.
+
+Auch kein Geist, den sie heilig nennen, hat euren Ahnen Ehre gebracht, indem er sie in gelobte Länder führte. Ich lobe das Land nicht, in dem der schlimmste Baum wuchs: das Kreuz. Wohin dieser heilige Geist seine Ritter auch führte, vorneweg liefen immer Ziegen und Gänse, Kreuzköpfe und Querköpfe.
+
+Euer Adel soll nicht zurückschauen, meine Brüder, sondern hinaus. Lasst euch aus den Ländern eurer Väter und Vorväter vertreiben. Das Land eurer Kinder sollt ihr lieben. Diese Liebe sei euer neuer Adel. Noch liegt das Land unentdeckt im feinsten Meer. Dorthin schickt eure Segel. Sucht, und hört nicht auf zu suchen.
+
+Bei euren Kindern sollt ihr wiedergutmachen, dass ihr die Kinder eurer Väter seid. Auf diese Weise sollt ihr die Vergangenheit erlösen. Diese neue Tafel stelle ich über euch.
+
+### 13
+
+„Wozu leben? Alles ist eitel! Leben heißt, leeres Stroh zu dreschen. Leben heißt, sich zu verbrennen und davon nicht einmal warm zu werden.“
+
+So altes Geschwätz gilt noch immer als Weisheit. Gerade weil es alt ist und dumpf riecht, hält man es in Ehren. Auch Moder kann anscheinend adeln.
+
+Kinder durften so reden. Sie scheuen das Feuer, weil es sie einmal verbrannt hat. In den alten Weisheitsbüchern steckt viel Kinderei.
+
+Wer selbst immer nur leeres Stroh drischt, wie kommt der dazu, über das Dreschen zu schimpfen? So einem Narren müsste man den Mund zubinden!
+
+Diese Leute setzen sich zu Tisch und bringen nichts mit. Nicht einmal guten Hunger. Dann lästern sie, alles sei eitel.
+
+Gut zu essen und gut zu trinken, meine Brüder, ist keine eitle Kunst. Zerbrecht mir die Tafeln derer, die sich nie freuen!
+
+### 14
+
+Das Volk sagt: Für den Reinen ist alles rein. Ich sage euch: Für die Schweine wird alles Schwein.
+
+So predigen die Schwärmer, die den Kopf hängen lassen und deren Herz gleich mit herunterhängt: Die Welt sei ein Ungeheuer voll Mist.
+
+Sie alle sind unsauber im Geist. Vor allem die, die keine Ruhe geben, bis sie diese Welt von hinten sehen: die Hinterweltler.
+
+Ich sage ihnen ins Gesicht, auch wenn es nicht lieblich klingt: In einem Punkt gleicht die Welt dem Menschen. Sie hat einen Hintern. Das ist wahr. Und es gibt viel Mist auf der Welt. Auch das ist wahr. Aber darum ist die Welt noch lange kein mistiges Ungeheuer.
+
+Es liegt sogar Weisheit darin, dass vieles auf der Welt übel riecht. Der Ekel treibt einem Flügel. Er lässt einen ahnen, wo es eine Quelle gibt.
+
+Selbst am Besten ist noch etwas, das einen ekeln kann. Und selbst der Beste ist noch etwas, das überwunden werden muss. Meine Brüder, darin liegt viel Weisheit: dass es in der Welt viel Mist gibt.
+
+### 15
+
+Solche Sprüche hörte ich fromme Hinterweltler zu ihrem Gewissen sagen, ohne Arg und in der besten Absicht. Dabei gibt es in der Welt nichts Falscheres und nichts Schlimmeres.
+
+„Lass die Welt doch Welt sein. Rühr keinen Finger gegen sie.“
+
+„Wenn Leute einander würgen und stechen, schneiden und schaben, lass sie nur. Rühr keinen Finger dagegen. So lernen sie noch, der Welt abzusagen.“
+
+„Deine eigene Vernunft aber würg du selber ab. Sie ist eine Vernunft von dieser Welt. So lernst auch du, der Welt abzusagen.“
+
+Meine Brüder, zerbrecht mir diese alten Tafeln der Frommen. Zerredet die Sprüche derer, die die Welt verleumden!
+
+### 16
+
+„Wer viel lernt, verlernt das heftige Begehren.“ Das wird heute in allen dunklen Gassen geflüstert.
+
+„Weisheit macht müde. Nichts lohnt sich. Du sollst nichts begehren.“ Diese neue Tafel sah ich sogar offen auf dem Markt hängen.
+
+Zerbrecht mir auch diese neue Tafel, meine Brüder! Die Weltmüden und die Prediger des Todes haben sie aufgehängt, und die Zuchtmeister gleich mit. Hört doch, was da gepredigt wird: Knechtschaft.
+
+Diese Leute haben schlecht gelernt und das Beste ganz ausgelassen. Sie haben alles zu früh und viel zu hastig hinuntergeschlungen. Vom schlechten Essen haben sie sich den Magen verdorben.
+
+Ein verdorbener Magen ist ihr Geist. Der rät dann zum Tod. Denn der Geist, meine Brüder, ist ein Magen.
+
+Das Leben ist eine Quelle der Lust. Aber wer durch einen verdorbenen Magen spricht, dem Vater der Trübsal, für den sind alle Quellen vergiftet.
+
+Erkennen ist eine Lust für den, der den Willen eines Löwen hat. Wer aber müde geworden ist, wird nur noch gewollt. Mit dem treiben die Wellen ihr Spiel. Solche Menschen verlieren sich auf ihren Wegen. Am Ende fragt ihre Müdigkeit: Warum sind wir überhaupt je losgegangen? Es ist doch alles gleich.
+
+Wie lieblich klingt ihnen die Predigt, dass sich nichts lohnt und sie nichts wollen sollen. Aber es bleibt eine Predigt zur Knechtschaft.
+
+Meine Brüder, Zarathustra kommt als frischer, brausender Wind zu denen, die auf ihren Wegen müde wurden. Viele Nasen wird er noch zum Niesen bringen! Mein freier Atem bläst auch durch Mauern, hinein in Gefängnisse und zu gefangenen Geistern.
+
+Wollen befreit, denn im Wollen schafft einer. Das lehre ich. Um zu schaffen, sollt ihr lernen.
+
+Und auch das Lernen sollt ihr erst von mir lernen: richtig zu lernen! Wer Ohren hat, soll hören.

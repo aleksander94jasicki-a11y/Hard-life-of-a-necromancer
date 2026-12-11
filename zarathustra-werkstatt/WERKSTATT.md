@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | I | Vorrede (§§ 1–10), danach die Reden in Originalreihenfolge | I-03 bis I-23 Rohfassungen; I-02 vollständig gegengelesen; Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang |
 | II | Kapitel von „Das Kind mit dem Spiegel“ bis „Die stillste Stunde“ | II-01 bis II-22 vollständig als Rohfassungen mit Nachklang; Lesereihenfolge im README verlinkt |
-| III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Motto sowie III-01 bis III-07 als Rohfassungen mit Nachklang |
+| III | Von „Der Wanderer“ bis „Die sieben Siegel“ | Motto sowie III-01 bis III-08 als Rohfassungen mit Nachklang |
 | IV | Vom „Honig-Opfer“ bis „Das Zeichen“ | Quellengliederung übernehmen |
 
 Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein Ersatz für die spätere vollständige Kapitelkarte. In der Vorrede die zehn nummerierten Abschnitte lückenlos erfassen; in den Teilen II–IV verschachtelte Abschnitte erhalten.
@@ -23,10 +23,10 @@ Diese Zeilen sind eine Arbeitsgliederung, keine Thesenzusammenfassung und kein E
 
 Bilder bleiben, wenn sie sich im Erzählen erschließen. Spröde Bilder dürfen ersetzt werden, sofern Funktion, Ton und spätere Anschlussstellen erhalten bleiben. Erst das vertraute Bild im Satz wirken lassen, dann im Nachklang knapp sagen, was das Original tat und was die Übertragung verändert. Die Erzählung darf befremden. Keine Aktualität um jeden Preis, keine Selbsthilfeformeln und keine versteckten Deutungen als Nietzsche-Zitate. Heikle oder mehrdeutige Stellen werden nicht still entschärft.
 
-## Checkpoint 0.56
+## Checkpoint 0.57
 
 - I-02 „Die drei Verwandlungen“ vollständig am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) gegengelesen: eigene Belastungsproben, Drache als ehemaliger Gott, heiliges Nein und heiliges Ja, Spiel und Wiederholung am Schluss erhalten. Hörprobe und letzte stilistische Revision stehen aus.
-- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. Teil II liegt mit allen 22 Kapiteln vollständig als Rohfassung vor und ist im README verlinkt. Teil III beginnt mit dem Motto aus I-08; III-01 bis III-07 liegen als Rohfassungen vor (III-02 mit beiden Abschnitten). Als Nächstes: III-08 „Von den Abtrünnigen“, beide Abschnitte; die bitteren Bilder der Rückkehr zur Frömmigkeit und den Götterwitz am Ende in ihrer jeweiligen Tonlage erzählen. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
+- I-01 Vorrede §§ 1–10 als vollständige Rohfassung mit Nachklang. Zweite Hälfte am [deutschen Originaltext](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm) erarbeitet; die doppelte 8 im Digitaltext meint hier §§ 8 und 9. I-03 bis I-23 liegen als Rohfassungen mit Nachklang vor. Teil II liegt mit allen 22 Kapiteln vollständig als Rohfassung vor und ist im README verlinkt. Teil III beginnt mit dem Motto aus I-08; III-01 bis III-08 liegen als Rohfassungen vor (III-02 mit beiden Abschnitten). Als Nächstes: III-09 „Die Heimkehr“; die Stimme der Einsamkeit und Zarathustras Antwort hörbar unterscheiden. Die Vorrede ist vollständig als Entwurf, nicht fertig lektoriert.
 - Der Drache behält als Werkstattentscheidung seine goldenen Schuppen statt neu erfundener Goldtafeln; damit bleibt das beschriftete Tier mit den späteren Wertetafeln verwandt, ohne dass beides dasselbe Bild wird.
 
 ### Selbstprüfung I-02
@@ -232,3 +232,7 @@ Das Kamel wählt seine Last, der Löwe kämpft gegen etwas, das er einst verehrt
 ### Selbstprüfung III-07
 
 [Originaltext: Vom Vorübergehen](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Der Auftritt am Tor, die wachsende Beschimpfung, Zarathustras Unterbrechung und die lange Pause vor seiner zweiten Rede folgen dem Original. Der Narr greift die Dienstformel aus III-05 auf und ahmt Zarathustras Klang nach; sein Aufruf zur Umkehr und Zarathustras Vorübergehen bleiben unterschiedliche Handlungen. Der Feuerwunsch bleibt als Rede der Figur stehen und wird im Nachklang weder als Auftrag noch als aufgelöster Widerspruch behandelt. Bei der Lautprobe die ähnlich klingenden Stimmen durch Satzrhythmus und Erzählpausen unterscheiden.
+
+### Selbstprüfung III-08
+
+[Originaltext: Von den Abtrünnigen](https://www.gutenberg.org/files/7205/7205-h/7205-h.htm). Beide Abschnitte sind in Reihenfolge erfasst. Wiese und welke Blätter, der Walfisch als Selbstfrage, die Nachtjagd, die fünf Redebeiträge der Nachtwächter und das Gelächter der Götter bleiben einzeln hörbar. Die Bunte Kuh wird wie im Original erst am Schluss genannt. Bei der Lautprobe den doppeldeutigen Spruch über den Glauben an Gott und den Wechsel vom bissigen Spott zur Vorfreude auf die Heimkehr prüfen.

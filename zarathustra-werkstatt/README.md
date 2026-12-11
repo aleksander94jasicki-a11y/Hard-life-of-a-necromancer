@@ -62,6 +62,7 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Von den Abtrünnigen](manuskript/III-08-von-den-abtruennigen.md)
 - [Die Heimkehr](manuskript/III-09-die-heimkehr.md)
 - [Von den drei Bösen](manuskript/III-10-von-den-drei-boesen.md)
+- [Vom Geist der Schwere](manuskript/III-11-geist-der-schwere.md)
 
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 

@@ -53,6 +53,10 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Von der Menschen-Klugheit](manuskript/II-21-menschen-klugheit.md)
 - [Die stillste Stunde](manuskript/II-22-stillste-stunde.md)
 
+## Teil III · Rohfassungen in Arbeit
+
+- [Vor Sonnen-Aufgang](manuskript/III-04-vor-sonnen-aufgang.md)
+
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 
 - [Buchplan und nächster Schritt](WERKSTATT.md)

@@ -56,6 +56,7 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 ## Teil III · Rohfassungen in Arbeit
 
 - [Vor Sonnen-Aufgang](manuskript/III-04-vor-sonnen-aufgang.md)
+- [Von der verkleinernden Tugend](manuskript/III-05-verkleinernde-tugend.md)
 
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 

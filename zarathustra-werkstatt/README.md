@@ -60,6 +60,7 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Auf dem Ölberge](manuskript/III-06-auf-dem-oelberge.md)
 - [Vom Vorübergehen](manuskript/III-07-vom-voruebergehen.md)
 - [Von den Abtrünnigen](manuskript/III-08-von-den-abtruennigen.md)
+- [Die Heimkehr](manuskript/III-09-die-heimkehr.md)
 
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 

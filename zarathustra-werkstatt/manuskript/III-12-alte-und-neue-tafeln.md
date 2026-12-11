@@ -221,3 +221,93 @@ Meine Brüder, Zarathustra kommt als frischer, brausender Wind zu denen, die auf
 Wollen befreit, denn im Wollen schafft einer. Das lehre ich. Um zu schaffen, sollt ihr lernen.
 
 Und auch das Lernen sollt ihr erst von mir lernen: richtig zu lernen! Wer Ohren hat, soll hören.
+
+### 17
+
+Da liegt das Boot. Vielleicht geht es hinüber ins große Nichts. Aber wer will in dieses Vielleicht einsteigen?
+
+Keiner von euch will in das Totenboot, sagt Zarathustra. Wie kommt ihr dann dazu, euch weltmüde zu nennen? Von der Erde seid ihr noch lange nicht los. Ich fand euch immer noch begierig auf sie, verliebt sogar in die eigene Müdigkeit an ihr. An eurer herabhängenden Lippe hängt noch ein kleiner Wunsch nach der Erde. Und im Auge schwimmt euch noch eine kleine Wolke von Lust, die ihr nicht vergessen habt.
+
+Auf der Erde sind viele gute Dinge erfunden worden. Manche sind nützlich, andere angenehm. Schon dafür ist die Erde liebenswert. Manche sind so gut erfunden, dass sie beides sind, sagt Zarathustra, und nennt als Vergleich die Brust einer Frau.
+
+Doch für seine Weltmüden, seine Erdenfaulen, verlangt er die Rute: Sie solle ihnen wieder muntere Beine machen. Er nennt sie verbrauchte Kranke, deren die Erde müde ist, oder schlaue Faultiere und verkrochene Naschkatzen. Wenn sie nicht wieder laufen wollten, sollten sie eben dahinfahren. An Unheilbaren solle man sich nicht als Arzt versuchen.
+
+Aber ein Ende zu machen, sagt er, braucht mehr Mut als einen weiteren Vers. Das wissen Ärzte und Dichter.
+
+### 18
+
+Meine Brüder, manche Tafeln kommen aus Müdigkeit, andere aus fauliger Faulheit. Sie sagen manchmal dasselbe. Trotzdem sollt ihr sie nicht gleich hören.
+
+Seht den da im Staub. Nur noch eine Handbreit vom Ziel entfernt hat er sich hingelegt. Trotzig vor Müdigkeit, dieser Tapfere! Er gähnt seinen Weg an, die Erde, sein Ziel und sich selbst. Keinen Schritt will er mehr gehen.
+
+Die Sonne glüht auf ihn herab. Hunde lecken ihm den Schweiß ab. Er bleibt liegen. Lieber will er eine Handbreit vor seinem Ziel verschmachten. Am Ende, so sieht es aus, müsst ihr diesen Helden an den Haaren in seinen Himmel ziehen.
+
+Besser, ihr lasst ihn liegen, wo er liegt. Der Schlaf soll ihm kommen wie ein kühlender Regen. Lasst ihn liegen, bis er von selbst erwacht und von selbst widerruft, was die Müdigkeit aus ihm gesprochen hat.
+
+Nur die Hunde scheucht fort, meine Brüder, die faulen Schleicher, und das ganze Gewimmel um ihn herum. All die sogenannten Gebildeten, die sich am Schweiß eines Helden gütlich tun.
+
+### 19
+
+Ich ziehe Kreise um mich und mache ihre Grenzen heilig. Auf die immer höheren Berge steigen immer weniger mit mir. Aus immer heiligeren Bergen baue ich ein Gebirge.
+
+So hoch ihr auch mit mir steigt, meine Brüder: Seht zu, dass kein Schmarotzer mitsteigt.
+
+Ich nenne ihn ein kriechendes, anschmiegsames Gewürm. Fett werden will er an euren wunden Winkeln. Seine Kunst ist es, einer aufsteigenden Seele anzumerken, wo sie müde wird. In eurer Trauer, eurem Unmut und eurer zarten Scham richtet er sich ein. Wo ein Starker schwach wird, wo ein Edler zu nachsichtig ist, baut der Schmarotzer sein Nest.
+
+Was ist das Höchste unter allem, was ist, und was das Geringste? Der Schmarotzer steht ganz unten. Doch gerade das Höchste nährt die meisten Schmarotzer.
+
+Wie sollte es anders sein bei einer Seele mit der längsten Leiter, die am tiefsten hinuntersteigen kann? Die weiteste Seele läuft und irrt und schweift am weitesten in sich umher. Diejenige, die am meisten aus Notwendigkeit ist, stürzt sich aus Vergnügen in den Zufall.
+
+Sie ist und taucht doch ins Werden. Sie hat und will doch ins Wollen und Verlangen hinein. Sie flieht vor sich selber und holt sich im weitesten Kreis wieder ein. Sie ist so weise, dass gerade die Narrheit ihr am süßesten zuredet.
+
+Sie liebt sich selbst am meisten. In ihr haben alle Dinge ihr Hin und Her, ihre Ebbe und ihre Flut. Wie sollte gerade die höchste Seele nicht die schlimmsten Schmarotzer haben?
+
+### 20
+
+„Bin ich denn grausam, meine Brüder?“, fragt Zarathustra. Dann behauptet er: Was schon fällt, dem soll man noch einen Stoß geben.
+
+Alles Heutige sieht er fallen und verfallen. Wer wolle es noch halten? Er jedenfalls wolle es stoßen. Er fragt, ob seine Brüder das Vergnügen kennen, Steine in steile Tiefen rollen zu lassen. So sieht er die Menschen seiner Gegenwart in seine eigenen Tiefen rollen.
+
+Ein Vorspiel nennt er sich, ein Beispiel für bessere Spieler. Er verlangt, dass sie es ihm nachmachen. Wem sie das Fliegen nicht beibringen könnten, dem sollten sie eben beibringen, schneller zu fallen.
+
+### 21
+
+Ich liebe die Tapferen. Aber ein Haudegen sein reicht nicht. Man muss auch wissen, wen man überhaupt vor sich hat, ehe man dreinhaut.
+
+Manchmal gehört mehr Mut dazu, sich zurückzuhalten und vorbeizugehen. So spart man sich für einen würdigeren Feind auf. Das habe ich euch schon einmal gelehrt: Habt Feinde, die ihr hassen könnt, ohne sie verachten zu müssen. Auf euren Feind müsst ihr stolz sein können.
+
+Darum geht an vielem vorbei, meine Freunde. Besonders an all denen, die euch mit ihrem Gerede über Volk und Völker in den Ohren liegen. Haltet euer Auge frei von ihrem Für und Wider. Viel Recht ist da, viel Unrecht. Wer zusieht, wird zornig. Dort liegt zwischen Hinschauen und Zuschlagen kaum ein Schritt. Geht lieber in die Wälder und legt euer Schwert schlafen.
+
+Geht eure Wege und lasst die Völker die ihren gehen. Dunkle Wege sind das, ohne auch nur einen Blitz von Hoffnung.
+
+Sollen Händler dort herrschen, wo nichts mehr glänzt als ihr Gold. Die Zeit der Könige ist vorbei. Was sich heute Volk nennt, verdient keine Könige. Die Völker tun ja selbst wie die Krämer: Noch aus dem Kehricht lesen sie den kleinsten Vorteil auf. Sie lauern einander auf und horchen einander aus und nennen das gute Nachbarschaft.
+
+Ausgerechnet hier schwärmt Zarathustra von der fernen Zeit, da ein Volk offen den Wunsch ausgesprochen habe, über andere Völker zu herrschen. Das Beste, sagt er, solle herrschen und wolle es auch. Wo man etwas anderes lehre, fehle es am Besten.
+
+### 22
+
+Wenn diese Leute ihr Brot umsonst hätten, wehe! Wonach würden sie dann erst schreien? Dass sie ihren Unterhalt zusammenkriegen müssen, ist doch ihre eigentliche Unterhaltung. Schwer soll es ihnen fallen, meint Zarathustra.
+
+Er nennt sie Raubtiere. In dem, was sie Arbeiten nennen, stecke noch Raub. In dem, was sie Verdienen nennen, noch Überlistung. Darum solle es ihnen schwerfallen. Feinere, klügere und menschenähnlichere Raubtiere sollten sie werden. Denn der Mensch sei das beste Raubtier.
+
+Allen Tieren hat der Mensch schon ihre Tugenden geraubt. Er hat es, sagt Zarathustra, von allen Tieren am schwersten gehabt. Nur die Vögel sind noch über ihm. Und wenn er auch noch fliegen lernt: Wie hoch würde seine Raublust dann erst steigen?
+
+### 23
+
+So will Zarathustra Mann und Frau sehen: ihn fähig zum Krieg, sie zum Gebären. Beide aber sollen tanzen können, mit dem Kopf und mit den Beinen.
+
+Verloren nennt er den Tag ohne einen einzigen Tanz. Und falsch jede Wahrheit, bei der es nichts zu lachen gab.
+
+### 24
+
+Achtet darauf, was ihr da schließt, wenn ihr eine Ehe schließt. Ihr habt zu schnell geschlossen. Kein Wunder, wenn die Ehe dann bricht.
+
+Und lieber eine Ehe brechen, als sie zurechtbiegen und eine Lüge daraus machen. Eine Frau sagte einmal zu mir: Ja, ich habe die Ehe gebrochen. Aber zuerst hat die Ehe mich gebrochen.
+
+Die am schlimmsten Verpaarten habe ich immer für die Rachsüchtigsten gehalten. Sie lassen es die ganze Welt entgelten, dass sie nicht mehr einzeln laufen.
+
+Darum sollen ehrliche Menschen einander sagen: Wir lieben uns. Jetzt wollen wir sehen, ob wir einander lieb behalten können. Oder soll unser Versprechen sich als Versehen erweisen?
+
+Gebt uns eine Frist, eine kleine Ehe, damit wir sehen, ob wir zur großen taugen. Immer zu zweit zu sein ist eine große Sache.
+
+Das rate ich ehrlichen Menschen. Was wäre meine Liebe zum Übermenschen und zu allem, was kommen soll, wenn ich ihnen anders riete? Der Garten der Ehe soll euch dabei helfen, euch nicht bloß fortzupflanzen, meine Brüder, sondern hinauf.

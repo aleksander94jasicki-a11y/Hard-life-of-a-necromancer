@@ -80,6 +80,7 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Der Blutegel](manuskript/IV-04-der-blutegel.md)
 - [Der Zauberer](manuskript/IV-05-der-zauberer.md)
 - [Außer Dienst](manuskript/IV-06-ausser-dienst.md)
+- [Der hässlichste Mensch](manuskript/IV-07-der-haesslichste-mensch.md)
 
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 

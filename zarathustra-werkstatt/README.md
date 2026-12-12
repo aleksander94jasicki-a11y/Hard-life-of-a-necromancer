@@ -66,6 +66,7 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Von alten und neuen Tafeln](manuskript/III-12-alte-und-neue-tafeln.md) (alle 30 Abschnitte)
 - [Der Genesende](manuskript/III-13-der-genesende.md)
 - [Von der großen Sehnsucht](manuskript/III-14-von-der-grossen-sehnsucht.md)
+- [Das andere Tanzlied](manuskript/III-15-das-andere-tanzlied.md)
 
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 

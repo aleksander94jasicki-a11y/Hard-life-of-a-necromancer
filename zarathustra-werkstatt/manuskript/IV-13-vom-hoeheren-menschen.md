@@ -103,3 +103,129 @@ Wollt ihr hoch hinaus, benutzt eure eigenen Beine. Lasst euch nicht hinauftragen
 Du aber bist aufs Pferd gestiegen? Du reitest schnell hinauf zu deinem Ziel? Na gut, mein Freund. Dein lahmer Fuß sitzt mit auf dem Pferd.
 
 Wenn du am Ziel bist und vom Pferd springst, dann gerade auf deiner Höhe, du höherer Mensch, wirst du stolpern!
+
+## 11
+
+Ihr höheren Menschen, die ihr etwas schafft: Was ihr austragt, ist euer eigenes Kind.
+
+Lasst euch nichts einreden. Wer ist denn euer Nächster? Ihr könnt für ihn handeln. Aber was ihr schafft, schafft ihr nicht für ihn.
+
+Gewöhnt euch dieses kleine „für“ ab. Verstopft euch die Ohren, wenn euch einer mit „für“, „um zu“ und „weil“ kommt. Eure Tugend verlangt etwas anderes. Bei den kleinen Leuten gilt: Du für mich, ich für dich. Da wäscht eine Hand die andere. Auf euren Eigennutz haben sie kein Recht. Und sie hätten nicht die Kraft dazu.
+
+Denn euer Eigennutz sorgt vor wie eine Schwangere. Was noch kein Auge gesehen hat, das schirmt und schont und nährt eure ganze Liebe.
+
+Wo eure Liebe ganz ist, bei diesem Kind, da ist auch eure Tugend ganz. Euer Werk, euer Wille: Das ist euer Nächster. Lasst euch nichts anderes einreden!
+
+## 12
+
+Ihr Schaffenden, ihr höheren Menschen! Wer gebären muss, ist krank, sage ich. Und wer geboren hat, ist unrein.
+
+Fragt die Frauen. Aus Spaß bringt keine ein Kind zur Welt. Vor Schmerz gackern die Hühner. Und auch die Dichter.
+
+Viel Unreines ist an euch, weil ihr Mütter sein musstet. Ein neues Kind ist da. Und wie viel neuer Schmutz ist mit ihm zur Welt gekommen! Tretet beiseite. Wer geboren hat, wasche sich die Seele.
+
+## 13
+
+Versucht nicht, tugendhafter zu sein, als ihr könnt. Verlangt von euch nichts, wofür alle Wahrscheinlichkeit gegen euch spricht.
+
+Tretet in die Fußspuren eurer Väter, wo ihre Tugend einst vorangegangen ist. Wie solltet ihr hoch steigen, wenn ihr Wille nicht mit euch steigt?
+
+Wer der Erste sein will, gebe acht, dass er nicht auch der Letzte bleibt. Und gerade dort, wo eure Väter ihre Laster hatten, spielt nicht die Heiligen.
+
+Frauen, starker Wein, Wildschweine: Wenn seine Väter hinter solchen Dingen her waren, was wäre es für ein Unsinn, wenn einer von sich Keuschheit verlangte! Viel wäre es schon, sage ich euch, wenn er der Mann von einer, zwei oder drei Frauen wäre.
+
+Er mag Klöster gründen und über den Eingang schreiben: Hier geht es zur Heiligkeit. Wozu? Eine neue Torheit. Er hat sich eine Strafanstalt gebaut und nennt sie Zuflucht. Wohl bekomm’s. Ich glaube nicht daran.
+
+In der Einsamkeit wächst, was einer mitbringt. Auch das Vieh in ihm. Darum rate ich vielen von der Einsamkeit ab. Gab es je Schmutzigere als die Heiligen in der Wüste? Bei denen war nicht nur der Teufel los. Da war auch das Schwein los.
+
+## 14
+
+Wie ein Tiger, der danebengesprungen ist, schleicht ihr davon: scheu, beschämt, unbeholfen. Ein Wurf ist euch misslungen.
+
+Na und, ihr Würfelspieler? Ihr habt nie richtig spielen und spotten gelernt. Dabei sitzen wir doch die ganze Zeit an einem Tisch, an dem gespielt und gespottet wird.
+
+Etwas Großes ist euch misslungen. Seid ihr deshalb selber misslungen? Und wenn ihr misslungen seid, ist deshalb der Mensch misslungen? Und wenn selbst der Mensch misslungen ist? Na dann: auf!
+
+## 15
+
+Je höher etwas seiner Art nach steht, desto seltener gelingt es. Ihr höheren Menschen hier: Seid ihr nicht alle missraten?
+
+Nur Mut. Was macht das schon? Was ist nicht alles noch möglich! Lernt über euch selbst zu lachen. Richtig zu lachen!
+
+Ihr seid halb gelungen, halb zerbrochen. Was wundert euch das? In euch drängt sich die Zukunft des Menschen. Sein Fernstes, sein Tiefstes, seine ungeheure Kraft bis hinauf zu den Sternen: Alles schäumt gegeneinander in eurem Topf. Kein Wunder, dass ein Topf dabei zerspringt.
+
+Lernt über euch zu lachen, ihr höheren Menschen. Was ist nicht alles noch möglich!
+
+Und wie viel ist schon gelungen! Diese Erde ist voll von kleinen, guten Dingen, denen nichts fehlt. Umgebt euch mit ihnen. Ihre goldene Reife tut dem Herzen gut. Was gelungen ist, lehrt hoffen.
+
+## 16
+
+Was war bisher die größte Sünde auf Erden? War es nicht der Ausspruch von dem, der den Lachenden ein Wehe zurief?
+
+Hat er auf dieser Erde keinen Grund gefunden, zu lachen? Dann hat er schlecht gesucht. Ein Kind findet hier genug davon.
+
+Er hat nicht genug geliebt, sage ich. Sonst hätte er auch uns geliebt, die lachen. Stattdessen hasste und verhöhnte er uns. Er verhieß uns nur Geheul und Zähneklappern.
+
+Muss man denn gleich verfluchen, was man nicht liebt? Schlechter Geschmack. Aber so tat dieser Unbedingte. Er kam aus dem Pöbel.
+
+Auch ihm hat es an Liebe gefehlt. Sonst hätte ihn die ausbleibende Liebe nicht so erzürnt. Große Liebe verlangt nicht, wiedergeliebt zu werden. Sie will mehr.
+
+Macht einen Bogen um solche Menschen, für die immer alles unbedingt gelten muss. Eine arme, kranke Art, Pöbelart. Sie sehen dieses Leben mit bösem Blick an, diese Erde. Geht ihnen aus dem Weg. Die Füße sind ihnen schwer und das Herz ist dumpf. Sie können nicht tanzen. Wie sollte ihnen die Erde leicht sein?
+
+## 17
+
+Kein gutes Ding kommt schnurgerade ans Ziel. Es macht einen Buckel wie eine Katze. Man hört es kaum, wie es vor lauter Glück in sich hinein schnurrt. Alle guten Dinge lachen.
+
+Am Schritt seht ihr, ob einer schon auf seinem eigenen Weg ist. Seht mir beim Gehen zu! Wer seinem Ziel nahe kommt, fängt an zu tanzen.
+
+Aus mir ist kein Denkmal geworden. Ich stehe nicht mit einem steinernen Gesicht herum wie eine Säule. Ich laufe gern schnell.
+
+Gewiss, auf Erden gibt es Moor, und die Trübsal klebt zäh. Aber leichte Füße laufen noch über den Schlamm. Sie tanzen darüber wie über blank gefegtes Eis.
+
+Die Herzen hoch, meine Brüder! Höher! Und die Beine, vergesst mir die Beine nicht! Hebt sie, ihr Tänzer. Noch besser: Steht auf dem Kopf!
+
+## 18
+
+Die Krone für den, der lacht, diesen Kranz aus Rosen: Den habe ich mir selber aufgesetzt. Mein Lachen habe ich selbst für heilig erklärt. Ich fand heute niemanden, der stark genug dazu gewesen wäre.
+
+Zarathustra, der Tänzer! Der Leichte, der mit den Flügeln winkt und den Vögeln zuwinkt. Zum Auffliegen bereit, glückselig in seiner Leichtfertigkeit.
+
+Zarathustra, der Wahrsager! Der die Wahrheit lacht! Keiner, der drängt. Keiner, für den alles unbedingt gelten muss. Einer, der Sprünge liebt und auch die Sprünge zur Seite. Ich habe mich selbst gekrönt!
+
+## 19
+
+Die Herzen hoch, meine Brüder! Höher! Und die Beine, vergesst mir die Beine nicht! Hebt sie, ihr Tänzer. Noch besser: Steht auf dem Kopf!
+
+Auch im Glück gibt es schwerfälliges Getier. Manche haben von Geburt an plumpe Füße. Es ist wunderlich, ihnen zuzusehen, wenn sie sich abmühen wie ein Elefant, der auf dem Kopf stehen will.
+
+Aber lieber närrisch vor Glück als närrisch vor Unglück. Lieber plump tanzen als lahm gehen. Lernt mir das ab: Selbst das schlimmste Ding hat zwei gute Kehrseiten.
+
+Selbst das schlimmste Ding hat Beine, mit denen es tanzen kann. Also stellt euch selbst auf die richtigen Beine, ihr höheren Menschen!
+
+Gewöhnt euch die Trübsal ab und die ganze Traurigkeit des Pöbels. Sogar seine Spaßmacher finde ich heute traurig. Doch dieses Heute gehört dem Pöbel.
+
+## 20
+
+Macht es dem Wind nach. Wenn er aus seinen Höhlen in den Bergen stürzt, tanzt er nach seiner eigenen Pfeife. Unter seinen Schritten zittern die Meere und hüpfen.
+
+Er schenkt den Eseln Flügel und melkt die Löwinnen. Gelobt sei dieser gute, unbändige Geist. Er kommt über das Heute und seinen Pöbel wie der Sturm.
+
+Er fährt in die Disteln und durch die Köpfe, die sich in Kleinigkeiten verbeißen, durch dürres Laub und wucherndes Kraut. Gelobt sei der wilde, freie Wind, der auf Moor und Trübsal tanzt wie auf einer Wiese!
+
+Er hasst die Betrüger des Pöbels und die ganze missratene, finstere Brut. Gelobt sei der Geist aller freien Geister. Der Sturm, der lacht und den Schwarzsehern und Schwermütigen den Staub in die Augen bläst!
+
+Ihr höheren Menschen, euer schlimmster Fehler ist nicht, dass ihr misslungen seid. Ihr könnt nicht so tanzen, wie man tanzen muss: über euch selbst hinweg! Was liegt denn daran, dass ihr misslungen seid?
+
+Was ist nicht alles noch möglich! Lernt, über euch selbst hinweg zu lachen. Die Herzen hoch, ihr Tänzer! Höher! Und vergesst mir das gute Lachen nicht.
+
+Diese Krone für den, der lacht, diesen Kranz aus Rosen: Euch werfe ich ihn zu, meine Brüder. Ich habe das Lachen für heilig erklärt. Jetzt lernt lachen, ihr höheren Menschen!“
+
+## Nachklang
+
+Auf dem Marktplatz sprach Zarathustra zu allen und erreichte niemanden. Jetzt wendet er sich an Menschen, die in seiner Höhle Zuflucht gefunden haben. Er nennt sie höher, aber nicht Übermenschen. Sie sind für ihn weder das Ziel noch der Beweis, dass sein Weg ans Ziel führt. Er sieht in ihnen Möglichkeiten und misslungene Versuche zugleich.
+
+Auch sein Ton kippt. Erst misst er Mut daran, ob einer ohne Zeugen wagt. Dann will er die anderen mit seinem Blitz blenden. Er verlangt Redlichkeit und misstraut doch Leuten, die gar nicht lügen können. Die Rede lässt diese Gegensätze stehen. Ebenso wenig sind seine Urteile über Frauen, Geburt und den „Pöbel“ Wahrheiten, die der Erzähler für uns bestätigt. Es ist Zarathustra, der da spricht und zwischen Zärtlichkeit und Verachtung wechselt.
+
+Die Schwangere schützt im Gleichnis ein Werk, das noch keiner gesehen hat. Darum ist dieser Eigennutz etwas anderes als Bequemlichkeit: Er verlangt Liebe zu etwas, das gerade erst entsteht. Dass Zarathustra gleich darauf vom Schmutz der Geburt redet, nimmt dem Bild jeden Glanz einer sauberen Heldengeschichte.
+
+Am Ende hilft kein Pferd und erst recht kein Sockel. Es helfen die eigenen Beine, selbst wenn der erste Tanz aussieht wie der Kopfstand eines Elefanten. Zarathustra setzt sich die Krone selbst auf und wirft sie zum Schluss den anderen zu. Aber er hat ihnen das Lachen damit nicht abgenommen. Ob sie es gelernt haben, ist noch offen.

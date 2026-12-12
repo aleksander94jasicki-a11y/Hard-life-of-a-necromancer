@@ -72,6 +72,10 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Das andere Tanzlied](manuskript/III-15-das-andere-tanzlied.md)
 - [Die sieben Siegel](manuskript/III-16-die-sieben-siegel.md)
 
+## Teil IV · Rohfassungen in Arbeit
+
+- [Das Honig-Opfer (mit Motto)](manuskript/IV-01-das-honig-opfer.md)
+
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 
 - [Buchplan und nächster Schritt](WERKSTATT.md)

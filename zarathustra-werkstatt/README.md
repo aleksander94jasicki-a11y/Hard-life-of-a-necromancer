@@ -92,6 +92,7 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Unter Töchtern der Wüste](manuskript/IV-16-unter-toechtern-der-wueste.md)
 - [Die Erweckung](manuskript/IV-17-die-erweckung.md)
 - [Das Eselsfest](manuskript/IV-18-das-eselsfest.md)
+- [Das Nachtwandler-Lied](manuskript/IV-19-das-nachtwandler-lied.md)
 
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 

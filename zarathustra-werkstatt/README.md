@@ -75,6 +75,7 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 ## Teil IV · Rohfassungen in Arbeit
 
 - [Das Honig-Opfer (mit Motto)](manuskript/IV-01-das-honig-opfer.md)
+- [Der Notschrei](manuskript/IV-02-der-notschrei.md)
 
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 

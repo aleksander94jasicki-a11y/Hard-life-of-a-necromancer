@@ -88,6 +88,7 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Das Abendmahl](manuskript/IV-12-das-abendmahl.md)
 - [Vom höheren Menschen](manuskript/IV-13-vom-hoeheren-menschen.md)
 - [Das Lied der Schwermut](manuskript/IV-14-das-lied-der-schwermut.md)
+- [Von der Wissenschaft](manuskript/IV-15-von-der-wissenschaft.md)
 
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 

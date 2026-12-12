@@ -1,6 +1,6 @@
 # Also sprach Zarathustra · Werkstattfassung
 
-Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Buch in vier Teilen, als erzählte, laut lesbare Fassung mit einem Nachklang am Ende jedes Kapitels. **Teile I und II liegen vollständig als Rohfassungen vor.** Der Text ist noch nicht fertig lektoriert oder eingesprochen.
+Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Buch in vier Teilen, als erzählte, laut lesbare Fassung mit einem Nachklang am Ende jedes Kapitels. **Teile I, II und III liegen vollständig als Rohfassungen vor.** Der Text ist noch nicht fertig lektoriert oder eingesprochen.
 
 ## Teil I · Lesen in Originalreihenfolge
 
@@ -53,8 +53,11 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Von der Menschen-Klugheit](manuskript/II-21-menschen-klugheit.md)
 - [Die stillste Stunde](manuskript/II-22-stillste-stunde.md)
 
-## Teil III · Rohfassungen in Arbeit
+## Teil III · Lesen in Originalreihenfolge
 
+- [Der Wanderer (mit Motto)](manuskript/III-01-wanderer.md)
+- [Vom Gesicht und Rätsel](manuskript/III-02-gesicht-und-raetsel.md)
+- [Von der Seligkeit wider Willen](manuskript/III-03-seligkeit-wider-willen.md)
 - [Vor Sonnen-Aufgang](manuskript/III-04-vor-sonnen-aufgang.md)
 - [Von der verkleinernden Tugend](manuskript/III-05-verkleinernde-tugend.md)
 - [Auf dem Ölberge](manuskript/III-06-auf-dem-oelberge.md)
@@ -67,6 +70,7 @@ Eine moderne deutsche Neufassung nach Friedrich Nietzsche. Ziel ist das ganze Bu
 - [Der Genesende](manuskript/III-13-der-genesende.md)
 - [Von der großen Sehnsucht](manuskript/III-14-von-der-grossen-sehnsucht.md)
 - [Das andere Tanzlied](manuskript/III-15-das-andere-tanzlied.md)
+- [Die sieben Siegel](manuskript/III-16-die-sieben-siegel.md)
 
 **Zum Reinschnuppern:** [Die drei Verwandlungen](manuskript/I-02-drei-verwandlungen.md) sind am Original gegengelesen. **Für Rückmeldungen:** Im Chat reichen Kapitel und eine Stelle, etwa „I-02: Der Unterschied zwischen Löwe und Kind ist beim Hören noch nicht klar“.
 
